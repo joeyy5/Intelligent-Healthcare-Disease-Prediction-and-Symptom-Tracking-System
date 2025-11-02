@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitality - Health Tracking Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #8b5cf6;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding-bottom: 2rem;
+        }
+
+        /* Glassmorphism Navbar */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 1rem 0;
+        }
+
+        .glass-nav .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white !important;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .glass-nav .nav-link {
+            color: rgba(255, 255, 255, 0.9) !important;
+            font-weight: 500;
+            padding: 0.5rem 1rem !important;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .glass-nav .nav-link:hover,
+        .glass-nav .nav-link.active {
+            background: rgba(255, 255, 255, 0.2);
+            color: white !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 3rem 0 2rem;
+            color: white;
+        }
+
+        .hero-section h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-section p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .btn-gradient {
+            background: white;
+            color: var(--primary);
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            color: var(--secondary);
+        }
+
+        /* Modern Cards */
+        .modern-card {
+            background: white;
+            border-radius: 20px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            border: none;
+            transition: all 0.3s;
+            height: 100%;
+        }
+
+        .modern-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Stat Cards */
+        .stat-card {
+            background: white;
+            border-radius: 16px;
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+        }
+
+        .stat-card-1::before { background: var(--gradient-1); }
+        .stat-card-2::before { background: var(--gradient-4); }
+        .stat-card-3::before { background: var(--gradient-2); }
+        .stat-card-4::before { background: var(--gradient-3); }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-icon-1 { background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%); color: #667eea; }
+        .stat-icon-2 { background: linear-gradient(135deg, rgba(67, 233, 123, 0.1) 0%, rgba(56, 249, 215, 0.1) 100%); color: #43e97b; }
+        .stat-icon-3 { background: linear-gradient(135deg, rgba(240, 147, 251, 0.1) 0%, rgba(245, 87, 108, 0.1) 100%); color: #f093fb; }
+        .stat-icon-4 { background: linear-gradient(135deg, rgba(79, 172, 254, 0.1) 0%, rgba(0, 242, 254, 0.1) 100%); color: #4facfe; }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin: 0;
+        }
+
+        /* Setup Card */
+        .setup-card {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            max-width: 500px;
+            margin: 2rem auto;
+        }
+
+        .setup-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient-1);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: white;
+            margin: 0 auto 1.5rem;
+        }
+
+        /* Modern Form Controls */
+        .form-control,
+        .form-select {
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 0.75rem 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Pills/Tags */
+        .symptom-pill {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .symptom-pill .remove-btn {
+            background: rgba(255, 255, 255, 0.3);
+            border: none;
+            color: white;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .symptom-pill .remove-btn:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Log Entry */
+        .log-entry {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 1rem;
+            margin-bottom: 0.75rem;
+            border-left: 4px solid var(--primary);
+            transition: all 0.3s;
+        }
+
+        .log-entry:hover {
+            background: #f1f5f9;
+            transform: translateX(4px);
+        }
+
+        .log-date {
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .severity-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .severity-low { background: #d1fae5; color: #065f46; }
+        .severity-medium { background: #fef3c7; color: #92400e; }
+        .severity-high { background: #fee2e2; color: #991b1b; }
+
+        /* Modal Styling */
+        .modal-content {
+            border-radius: 20px;
+            border: none;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal-header {
+            background: var(--gradient-1);
+            color: white;
+            border-radius: 20px 20px 0 0;
+            padding: 1.5rem;
+            border: none;
+        }
+
+        .modal-header .btn-close {
+            filter: brightness(0) invert(1);
+        }
+
+        /* Range Slider */
+        .form-range {
+            height: 8px;
+        }
+
+        .form-range::-webkit-slider-thumb {
+            width: 20px;
+            height: 20px;
+            background: var(--gradient-1);
+            border: 3px solid white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        .empty-state i {
+            font-size: 4rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .empty-state h5 {
+            color: var(--dark);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .empty-state p {
+            color: #64748b;
+        }
+
+        /* Chart containers */
+        .chart-card {
+            background: white;
+            border-radius: 20px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            height: 100%;
+        }
+
+        .chart-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #f1f5f9;
+        }
+
+        .chart-header i {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.25rem;
+        }
+
+        .chart-header h5 {
+            margin: 0;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        /* Buttons */
+        .btn-modern {
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            font-weight: 600;
+            border: none;
+            transition: all 0.3s;
+        }
+
+        .btn-modern-primary {
+            background: var(--gradient-1);
+            color: white;
+        }
+
+        .btn-modern-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+            color: white;
+        }
+
+        .btn-modern-outline {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-modern-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Latest Prediction Card */
+        .prediction-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.9) 100%);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .prediction-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-1);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+            
+            .stat-value {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Glassmorphism Navigation -->
+    <nav class="navbar navbar-expand-lg glass-nav">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-heart-pulse"></i>
+                Vitality
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="border-color: rgba(255,255,255,0.3);">
+                <span class="navbar-toggler-icon" style="filter: brightness(0) invert(1);"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/dashboard">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fas fa-bell"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1>Welcome to Your Health Hub</h1>
+                    <p>Monitor, track, and understand your health journey with intelligent insights</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <button class="btn btn-gradient" data-bs-toggle="modal" data-bs-target="#logSymptomModal">
+                        <i class="fas fa-plus me-2"></i>Add New Entry
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- User Setup -->
+        <div id="user-setup">
+            <div class="setup-card">
+                <div class="setup-icon">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <h2 class="text-center mb-2" style="font-weight: 700; color: var(--dark);">Let's Get Started</h2>
+                <p class="text-center text-muted mb-4">Create your profile to begin tracking your health</p>
+                <form id="userSetupForm">
+                    <div class="mb-4">
+                        <label for="setupUserId" class="form-label">Enter Your User ID</label>
+                        <input type="text" class="form-control" id="setupUserId" 
+                            placeholder="e.g., john_doe_2024" required>
+                        <small class="text-muted">Choose a unique identifier for your account</small>
+                    </div>
+                    <button type="submit" class="btn btn-modern btn-modern-primary w-100">
+                        <i class="fas fa-arrow-right me-2"></i>Continue to Dashboard
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Dashboard Content -->
+        <div id="dashboard-content" style="display: none;">
+            <!-- Latest Analysis -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="modern-card prediction-card">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <div class="d-flex align-items-center gap-3 mb-2">
+                                    <div class="prediction-icon">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; font-weight: 700; color: var(--dark);">AI Health Analysis</h4>
+                                        <small class="text-muted" id="latestPredDate">Ready for your first analysis</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="latestPredictionBlock">
+                            <div class="empty-state py-3">
+                                <p class="mb-0 text-muted">Add symptoms to receive personalized health insights</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="row g-3 mb-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="stat-card stat-card-1">
+                        <div class="stat-icon stat-icon-1">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <div class="stat-label">Total Entries</div>
+                        <h2 class="stat-value" id="totalLogs">0</h2>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="stat-card stat-card-2">
+                        <div class="stat-icon stat-icon-2">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="stat-label">Avg Severity</div>
+                        <h2 class="stat-value" id="avgSeverity">0</h2>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="stat-card stat-card-3">
+                        <div class="stat-icon stat-icon-3">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <div class="stat-label">High Severity</div>
+                        <h2 class="stat-value" id="highSeverityDays">0</h2>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="stat-card stat-card-4">
+                        <div class="stat-icon stat-icon-4">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-label">Days Tracked</div>
+                        <h2 class="stat-value" id="daysTracked">0</h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="row g-4 mb-4">
+                <div class="col-lg-8">
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h5>Severity Timeline</h5>
+                        </div>
+                        <div id="severityChart" style="height: 350px;"></div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <i class="fas fa-chart-pie"></i>
+                            <h5>Symptom Overview</h5>
+                        </div>
+                        <div id="symptomChart" style="height: 350px;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Logs -->
+            <div class="row">
+                <div class="col-12">
+                    <div class="modern-card">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div class="chart-header" style="border: none; padding: 0; margin: 0;">
+                                <i class="fas fa-history"></i>
+                                <h5>Activity History</h5>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-modern btn-modern-outline btn-sm" onclick="exportData()">
+                                    <i class="fas fa-download me-1"></i>Export
+                                </button>
+                                <button class="btn btn-modern btn-modern-primary btn-sm" data-bs-toggle="modal" data-bs-target="#logSymptomModal">
+                                    <i class="fas fa-plus me-1"></i>Add Entry
+                                </button>
+                            </div>
+                        </div>
+                        <div id="recentLogs">
+                            <div class="empty-state">
+                                <i class="fas fa-notes-medical"></i>
+                                <h5>No Entries Yet</h5>
+                                <p>Start tracking your symptoms to see your health journey unfold here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Log Symptom Modal -->
+    <div class="modal fade" id="logSymptomModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">
+                        <i class="fas fa-plus-circle me-2"></i>Add Health Entry
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="logSymptomForm">
+                        <div class="mb-4">
+                            <label for="logSymptomInput" class="form-label">Select Symptoms</label>
+                            <input class="form-control mb-3" id="logSymptomInput" list="symptomOptionsDashboard" placeholder="Type and press Enter to add symptoms">
+                            <datalist id="symptomOptionsDashboard"></datalist>
+                            <div id="selectedLogSymptoms" class="d-flex flex-wrap gap-2 mb-2"></div>
+                            <textarea class="form-control" id="logSymptoms" rows="2" 
+                                placeholder="Or enter comma-separated symptoms"></textarea>
+                        </div>
+                        <div class="mb-4">
+                            <label for="logSeverity" class="form-label">Severity Level</label>
+                            <div class="d-flex align-items-center gap-3">
+                                <span class="text-muted" style="font-size: 0.875rem;">Mild</span>
+                                <input type="range" class="form-range flex-grow-1" id="logSeverity" 
+                                    min="0" max="10" value="5" step="1">
+                                <span class="text-muted" style="font-size: 0.875rem;">Severe</span>
+                            </div>
+                            <div class="text-center mt-3">
+                                <span class="badge" id="logSeverityValue" style="background: var(--gradient-1); font-size: 1rem; padding: 0.5rem 1rem; border-radius: 20px;">5</span>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="logNotes" class="form-label">Additional Notes</label>
+                            <textarea class="form-control" id="logNotes" rows="3" 
+                                placeholder="Any additional observations, triggers, or context..."></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer" style="border: none; padding: 1.5rem;">
+                    <button type="button" class="btn btn-modern btn-modern-outline" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-modern btn-modern-primary" onclick="submitSymptomLog()">
+                        <i class="fas fa-save me-2"></i>Save Entry
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

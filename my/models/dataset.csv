@@ -1,0 +1,2001 @@
+Disease,Symptom_1,Symptom_2,Symptom_3,Symptom_4,Symptom_5,Symptom_6,Symptom_7
+Acute Bronchitis Disorder,weakness,burning urination,wheezing,cold intolerance,vomiting blood,,
+Acute Bronchitis Disorder,back pain,nausea after meals,fever,skin bruising,hoarseness,,
+Acute Bronchitis Disorder,calf pain,tooth pain,constipation,bad breath,increased appetite,malaise,sneezing
+Acute Bronchitis Disorder,gas,black stools,puffy eyes,facial pain,,,
+Acute Bronchitis Disorder,productive cough,chest pain,tremor,loss of interest,rash,,
+Acute Bronchitis Disorder,heartburn,ear ringing,chest pain,increased appetite,weight gain,,
+Acute Bronchitis Disorder,night sweats,easy bleeding,mild fever,abdominal pain,,,
+Acute Bronchitis Disorder,cough,skin bruising,neck stiffness,facial pain,irritability,,
+Acute Bronchitis Disorder,loss of interest,sleep problems,wheezing,runny nose,,,
+Acute Bronchitis Disorder,ear pain,puffy eyes,night sweats,,,,
+Acute Bronchitis Type A,sneezing,sensitivity to light,post nasal drip,,,,
+Acute Bronchitis Type A,sneezing,chest pain,bad breath,yellowing eyes,,,
+Acute Bronchitis Type A,sore throat,black stools,heartburn,night sweats,constipation,restlessness,joint swelling
+Acute Bronchitis Type A,chest tightness,restlessness,tooth pain,sore throat,,,
+Acute Bronchitis Type A,shortness of breath,cough,sneezing,,,,
+Acute Bronchitis Type A,itchy eyes,muscle pain,vomiting,calf pain,chest pain,joint pain,mild fever
+Acute Bronchitis Type A,nausea,weight gain,tearing,nausea after meals,runny nose,joint pain,sneezing
+Acute Bronchitis Type A,increased appetite,chills,sweating,irritability,severe headache,sore throat,dry mouth
+Acute Bronchitis Type A,joint swelling,difficulty swallowing,hoarseness,runny nose,diarrhea,facial pain,tooth pain
+Acute Bronchitis Type A,chest pain,double vision,runny nose,,,,
+Acute Cardiomyopathy Condition,bitter taste,headache,lightheadedness,hearing loss,,,
+Acute Cardiomyopathy Condition,skin bruising,gas,scaling,vomiting blood,,,
+Acute Cardiomyopathy Condition,sore eyes,scaling,frequent urination,,,,
+Acute Cardiomyopathy Condition,vomiting blood,easy bleeding,gum bleeding,,,,
+Acute Cardiomyopathy Condition,leg swelling,restlessness,shortness of breath,tingling,hives,dry cough,
+Acute Cardiomyopathy Condition,appetite changes,fatigue,pelvic pain,hearing loss,chills,itchy eyes,
+Acute Cardiomyopathy Condition,wheezing,leg swelling,tingling,mild fever,,,
+Acute Cardiomyopathy Condition,bloating,heat intolerance,sore throat,,,,
+Acute Cardiomyopathy Condition,bad breath,gas,diarrhea,facial pain,,,
+Acute Cardiomyopathy Condition,ear pain,weakness,heartburn,skin bruising,increased appetite,restlessness,
+Acute Cardiomyopathy Type A,yellowing skin,fatigue,night sweats,,,,
+Acute Cardiomyopathy Type A,runny nose,weakness,confusion,,,,
+Acute Cardiomyopathy Type A,nausea,dizziness,increased appetite,,,,
+Acute Cardiomyopathy Type A,low mood,diarrhea,post nasal drip,,,,
+Acute Cardiomyopathy Type A,chills,muscle pain,runny nose,body aches,sinus pressure,,
+Acute Cardiomyopathy Type A,body aches,anxiety,eye redness,palpitations,weight gain,,
+Acute Cardiomyopathy Type A,vomiting blood,confusion,mild fever,sinus pressure,double vision,pelvic pain,
+Acute Cardiomyopathy Type A,sneezing,mouth ulcers,burning urination,yellowing eyes,sensitivity to light,,
+Acute Cardiomyopathy Type A,leg swelling,palpitations,bitter taste,neck stiffness,acid reflux,,
+Acute Cardiomyopathy Type A,sinus pressure,body aches,weight gain,nausea,shortness of breath,palpitations,
+Acute Dermatitis Syndrome,confusion,leg swelling,palpitations,nausea,tremor,scaling,
+Acute Dermatitis Syndrome,hives,red patches,dry skin,sore eyes,skin bruising,bloating,
+Acute Dermatitis Syndrome,dry mouth,irritability,nausea,hair loss,appetite changes,sore eyes,
+Acute Dermatitis Syndrome,itchy skin,fever,dry skin,easy bleeding,,,
+Acute Dermatitis Syndrome,rash,dry skin,acid reflux,weakness,blood in urine,red patches,itchy eyes
+Acute Dermatitis Syndrome,puffy eyes,night sweats,itchy eyes,sensitivity to sound,,,
+Acute Dermatitis Syndrome,easy bleeding,heat intolerance,dry mouth,,,,
+Acute Dermatitis Syndrome,gum bleeding,low mood,fatigue,yellowing skin,loss of interest,fever,hoarseness
+Acute Dermatitis Syndrome,dry skin,burning urination,cough,calf pain,malaise,,
+Acute Dermatitis Syndrome,cough,red patches,ear pain,mild fever,,,
+Acute Encephalopathy Complex,nasal congestion,wheezing,sleep problems,ear pain,fever,ear ringing,rash
+Acute Encephalopathy Complex,dry mouth,weight loss,malaise,puffy eyes,,,
+Acute Encephalopathy Complex,numbness,sensitivity to light,blurred vision,acid reflux,,,
+Acute Encephalopathy Complex,increased appetite,heat intolerance,confusion,bad breath,vomiting blood,,
+Acute Encephalopathy Complex,burning urination,bitter taste,joint pain,muscle pain,puffy eyes,cold intolerance,
+Acute Encephalopathy Complex,vomiting blood,blood in urine,double vision,memory issues,hearing loss,nausea,night sweats
+Acute Encephalopathy Complex,gum bleeding,tooth pain,ear ringing,muscle pain,heartburn,mild fever,balance issues
+Acute Encephalopathy Complex,vomiting blood,cough,diarrhea,,,,
+Acute Encephalopathy Complex,cloudy urine,confusion,black stools,,,,
+Acute Encephalopathy Complex,headache,puffy eyes,irritability,,,,
+Acute Encephalopathy Syndrome,dizziness,red patches,rash,,,,
+Acute Encephalopathy Syndrome,black stools,dizziness,ear pain,severe headache,nasal congestion,skin bruising,
+Acute Encephalopathy Syndrome,heartburn,low mood,numbness,tooth pain,,,
+Acute Encephalopathy Syndrome,black stools,confusion,eye redness,sensitivity to light,,,
+Acute Encephalopathy Syndrome,tremor,heat intolerance,increased appetite,ear ringing,headache,double vision,memory issues
+Acute Encephalopathy Syndrome,bloating,back pain,heat intolerance,eye redness,dry cough,body aches,
+Acute Encephalopathy Syndrome,muscle pain,anxiety,sensitivity to sound,sleep problems,memory issues,sensitivity to light,confusion
+Acute Encephalopathy Syndrome,numbness,tremor,confusion,mouth ulcers,night sweats,irritability,blood in urine
+Acute Encephalopathy Syndrome,headache,excessive thirst,body aches,cold intolerance,heat intolerance,,
+Acute Encephalopathy Syndrome,ear pain,vomiting blood,sinus pressure,low mood,high fever,excessive thirst,
+Acute Hepatitis Complex,body aches,sensitivity to sound,sweating,skin bruising,abdominal pain,,
+Acute Hepatitis Complex,hives,bad breath,joint swelling,nausea after meals,itchy eyes,heartburn,balance issues
+Acute Hepatitis Complex,loss of interest,vomiting,heartburn,post nasal drip,body aches,,
+Acute Hepatitis Complex,shortness of breath,productive cough,easy bleeding,acid reflux,headache,diarrhea,sore throat
+Acute Hepatitis Complex,hives,body aches,sneezing,,,,
+Acute Hepatitis Complex,vomiting,ear pain,productive cough,headache,irritability,hoarseness,
+Acute Hepatitis Complex,loss of interest,gas,varicose veins,itchy skin,swollen lymph nodes,sore throat,
+Acute Hepatitis Complex,sensitivity to light,sore throat,eye redness,severe headache,dry cough,,
+Acute Hepatitis Complex,dry skin,easy bleeding,mouth ulcers,,,,
+Acute Hepatitis Complex,sweating,heat intolerance,irritability,eye pain,scaling,frequent urination,
+Acute Hepatitis Disorder,swollen lymph nodes,wheezing,difficulty swallowing,gas,sore eyes,,
+Acute Hepatitis Disorder,back pain,runny nose,productive cough,skin bruising,gas,night sweats,
+Acute Hepatitis Disorder,itchy eyes,appetite changes,joint pain,mouth ulcers,,,
+Acute Hepatitis Disorder,swollen lymph nodes,heat intolerance,joint swelling,,,,
+Acute Hepatitis Disorder,acid reflux,chest tightness,swollen lymph nodes,weight loss,black stools,sensitivity to light,
+Acute Hepatitis Disorder,eye redness,post nasal drip,neck stiffness,sore throat,sore eyes,,
+Acute Hepatitis Disorder,gas,excessive thirst,rash,sensitivity to light,swollen lymph nodes,appetite changes,bitter taste
+Acute Hepatitis Disorder,yellowing skin,restlessness,heartburn,blood in urine,nausea,,
+Acute Hepatitis Disorder,high fever,post nasal drip,tooth pain,,,,
+Acute Hepatitis Disorder,eye pain,bad breath,frequent urination,,,,
+Acute Neuropathy Type B,chills,loss of interest,mild fever,severe headache,confusion,black stools,
+Acute Neuropathy Type B,neck stiffness,dizziness,tooth pain,chest tightness,increased appetite,dry mouth,
+Acute Neuropathy Type B,pelvic pain,tingling,high fever,dry skin,loss of interest,,
+Acute Neuropathy Type B,high fever,fatigue,nasal congestion,,,,
+Acute Neuropathy Type B,productive cough,hives,ear ringing,yellowing skin,sore eyes,body aches,
+Acute Neuropathy Type B,mild fever,mouth ulcers,yellowing skin,ear pain,weight loss,numbness,
+Acute Neuropathy Type B,abdominal pain,sweating,sensitivity to sound,weight loss,tingling,,
+Acute Neuropathy Type B,sleep problems,tingling,sensitivity to light,difficulty swallowing,severe headache,constipation,
+Acute Neuropathy Type B,neck stiffness,post nasal drip,runny nose,numbness,,,
+Acute Neuropathy Type B,night sweats,tingling,neck stiffness,ear ringing,,,
+Acute Otitis Condition,appetite changes,frequent urination,calf pain,tremor,eye redness,heartburn,
+Acute Otitis Condition,calf pain,lightheadedness,wheezing,joint swelling,,,
+Acute Otitis Condition,sneezing,double vision,skin bruising,increased appetite,shortness of breath,,
+Acute Otitis Condition,sinus pressure,hoarseness,bitter taste,runny nose,difficulty swallowing,,
+Acute Otitis Condition,weight loss,shortness of breath,fever,sensitivity to sound,acid reflux,leg swelling,
+Acute Otitis Condition,frequent urination,runny nose,dry cough,gum bleeding,neck stiffness,fever,
+Acute Otitis Condition,hoarseness,nausea,weakness,excessive thirst,,,
+Acute Otitis Condition,diarrhea,balance issues,sleep problems,tremor,easy bleeding,hearing loss,calf pain
+Acute Otitis Condition,easy bleeding,itchy eyes,blood in urine,,,,
+Acute Otitis Condition,calf pain,hives,palpitations,runny nose,weakness,headache,restlessness
+Acute Pharyngitis Complex,tearing,neck stiffness,sleep problems,mouth ulcers,,,
+Acute Pharyngitis Complex,appetite changes,frequent urination,hives,weakness,sore throat,,
+Acute Pharyngitis Complex,wheezing,fever,tingling,,,,
+Acute Pharyngitis Complex,balance issues,dry skin,weight loss,vomiting blood,skin bruising,,
+Acute Pharyngitis Complex,numbness,nausea after meals,mild fever,,,,
+Acute Pharyngitis Complex,bad breath,facial pain,yellowing eyes,,,,
+Acute Pharyngitis Complex,constipation,sneezing,loss of interest,mild fever,sinus pressure,difficulty swallowing,sensitivity to light
+Acute Pharyngitis Complex,abdominal pain,sweating,chest tightness,calf pain,dry mouth,confusion,palpitations
+Acute Pharyngitis Complex,burning urination,fever,severe headache,,,,
+Acute Pharyngitis Complex,eye pain,cloudy urine,bad breath,runny nose,leg swelling,scaling,increased appetite
+Acute Pharyngitis Condition,joint pain,blurred vision,itchy skin,weakness,back pain,,
+Acute Pharyngitis Condition,ear ringing,neck stiffness,appetite changes,yellowing skin,sore eyes,heartburn,blurred vision
+Acute Pharyngitis Condition,bitter taste,bloating,nasal congestion,balance issues,ear ringing,neck stiffness,
+Acute Pharyngitis Condition,puffy eyes,frequent urination,mouth ulcers,ear pain,itchy skin,heartburn,sinus pressure
+Acute Pharyngitis Condition,sore throat,neck stiffness,scaling,,,,
+Acute Pharyngitis Condition,heartburn,tingling,headache,sleep problems,,,
+Acute Pharyngitis Condition,hearing loss,bloating,heat intolerance,palpitations,frequent urination,chest tightness,
+Acute Pharyngitis Condition,bitter taste,sneezing,blood in urine,blurred vision,restlessness,sinus pressure,
+Acute Pharyngitis Condition,balance issues,weight gain,low mood,palpitations,hair loss,swollen lymph nodes,vomiting blood
+Acute Pharyngitis Condition,swollen lymph nodes,puffy eyes,weight loss,memory issues,eye redness,low mood,
+Acute Pharyngitis Type B,chest tightness,irritability,sore throat,fatigue,,,
+Acute Pharyngitis Type B,fever,sensitivity to light,malaise,skin bruising,sore throat,wheezing,shortness of breath
+Acute Pharyngitis Type B,palpitations,loss of interest,muscle pain,night sweats,productive cough,anxiety,dry mouth
+Acute Pharyngitis Type B,varicose veins,facial pain,cloudy urine,calf pain,numbness,,
+Acute Pharyngitis Type B,chest pain,nausea after meals,appetite changes,,,,
+Acute Pharyngitis Type B,cough,heartburn,facial pain,gas,red patches,severe headache,malaise
+Acute Pharyngitis Type B,tearing,chest tightness,runny nose,,,,
+Acute Pharyngitis Type B,palpitations,dry mouth,night sweats,,,,
+Acute Pharyngitis Type B,muscle pain,headache,cough,joint pain,facial pain,blurred vision,
+Acute Pharyngitis Type B,irritability,palpitations,back pain,gum bleeding,muscle pain,abdominal pain,easy bleeding
+Acute Respiratory Syndrome,shortness of breath,sensitivity to sound,ear pain,calf pain,,,
+Acute Respiratory Syndrome,severe headache,cold intolerance,hair loss,runny nose,leg swelling,sore throat,
+Acute Respiratory Syndrome,black stools,sweating,bad breath,anxiety,vomiting,,
+Acute Respiratory Syndrome,nasal congestion,muscle pain,runny nose,hearing loss,burning urination,,
+Acute Respiratory Syndrome,wheezing,cloudy urine,vomiting,,,,
+Acute Respiratory Syndrome,sore eyes,vomiting,blood in urine,sore throat,dizziness,nasal congestion,
+Acute Respiratory Syndrome,bloating,swollen lymph nodes,sensitivity to sound,diarrhea,shortness of breath,black stools,night sweats
+Acute Respiratory Syndrome,loss of interest,tremor,fatigue,scaling,sneezing,skin bruising,cough
+Acute Respiratory Syndrome,dry cough,cloudy urine,chest tightness,shortness of breath,,,
+Acute Respiratory Syndrome,cold intolerance,shortness of breath,joint swelling,,,,
+Acute Rhinitis Condition,scaling,hoarseness,varicose veins,malaise,night sweats,nausea after meals,sore throat
+Acute Rhinitis Condition,chills,bitter taste,increased appetite,facial pain,easy bleeding,,
+Acute Rhinitis Condition,gas,black stools,itchy eyes,,,,
+Acute Rhinitis Condition,balance issues,sneezing,bloating,,,,
+Acute Rhinitis Condition,nausea after meals,joint pain,increased appetite,,,,
+Acute Rhinitis Condition,weakness,restlessness,back pain,tingling,memory issues,constipation,nasal congestion
+Acute Rhinitis Condition,chills,bitter taste,body aches,tingling,gum bleeding,red patches,joint swelling
+Acute Rhinitis Condition,back pain,rash,yellowing eyes,joint swelling,,,
+Acute Rhinitis Condition,cloudy urine,headache,excessive thirst,hives,frequent urination,neck stiffness,sinus pressure
+Acute Rhinitis Condition,bitter taste,blurred vision,puffy eyes,eye pain,runny nose,,
+Acute Sinusitis Syndrome,swollen lymph nodes,eye redness,memory issues,calf pain,fatigue,weight loss,post nasal drip
+Acute Sinusitis Syndrome,burning urination,puffy eyes,black stools,low mood,neck stiffness,eye redness,
+Acute Sinusitis Syndrome,palpitations,sneezing,red patches,numbness,,,
+Acute Sinusitis Syndrome,bloating,palpitations,itchy skin,acid reflux,excessive thirst,weight gain,fatigue
+Acute Sinusitis Syndrome,confusion,yellowing skin,chest tightness,easy bleeding,severe headache,joint pain,
+Acute Sinusitis Syndrome,sneezing,tearing,appetite changes,eye redness,scaling,calf pain,gas
+Acute Sinusitis Syndrome,cold intolerance,post nasal drip,nasal congestion,tooth pain,,,
+Acute Sinusitis Syndrome,back pain,frequent urination,rash,weight loss,muscle pain,runny nose,
+Acute Sinusitis Syndrome,difficulty swallowing,double vision,weight loss,sensitivity to sound,tooth pain,cold intolerance,
+Acute Sinusitis Syndrome,yellowing eyes,hives,dry skin,gas,leg swelling,weight gain,sinus pressure
+Acute Urticaria Complex,chest tightness,dry skin,palpitations,sweating,malaise,blurred vision,sneezing
+Acute Urticaria Complex,excessive thirst,scaling,ear ringing,,,,
+Acute Urticaria Complex,chills,hoarseness,vomiting blood,double vision,irritability,gas,anxiety
+Acute Urticaria Complex,heartburn,headache,heat intolerance,,,,
+Acute Urticaria Complex,headache,appetite changes,vomiting,,,,
+Acute Urticaria Complex,severe headache,chest pain,excessive thirst,sneezing,productive cough,,
+Acute Urticaria Complex,scaling,irritability,nausea after meals,tooth pain,,,
+Acute Urticaria Complex,dry skin,sneezing,loss of interest,,,,
+Acute Urticaria Complex,lightheadedness,body aches,excessive thirst,facial pain,bad breath,hives,sinus pressure
+Acute Urticaria Complex,bitter taste,sneezing,itchy eyes,loss of interest,night sweats,mild fever,
+Allergic Arthropathy Complex,excessive thirst,abdominal pain,hair loss,mouth ulcers,,,
+Allergic Arthropathy Complex,post nasal drip,bloating,wheezing,bitter taste,,,
+Allergic Arthropathy Complex,low mood,severe headache,itchy skin,anxiety,sweating,bad breath,hearing loss
+Allergic Arthropathy Complex,dry skin,acid reflux,severe headache,gas,runny nose,,
+Allergic Arthropathy Complex,sensitivity to light,restlessness,fatigue,,,,
+Allergic Arthropathy Complex,gas,fever,palpitations,,,,
+Allergic Arthropathy Complex,wheezing,itchy eyes,confusion,calf pain,red patches,vomiting,
+Allergic Arthropathy Complex,eye pain,bad breath,diarrhea,,,,
+Allergic Arthropathy Complex,facial pain,eye redness,high fever,,,,
+Allergic Arthropathy Complex,itchy eyes,back pain,pelvic pain,easy bleeding,sore throat,balance issues,post nasal drip
+Allergic Bronchitis Syndrome,chest pain,heartburn,tingling,sensitivity to light,tooth pain,,
+Allergic Bronchitis Syndrome,frequent urination,constipation,red patches,headache,skin bruising,dry skin,
+Allergic Bronchitis Syndrome,runny nose,bloating,nasal congestion,,,,
+Allergic Bronchitis Syndrome,memory issues,facial pain,blood in urine,puffy eyes,,,
+Allergic Bronchitis Syndrome,irritability,runny nose,cloudy urine,hoarseness,increased appetite,,
+Allergic Bronchitis Syndrome,neck stiffness,hoarseness,pelvic pain,sinus pressure,bitter taste,,
+Allergic Bronchitis Syndrome,hair loss,skin bruising,rash,weight loss,chest pain,nausea,
+Allergic Bronchitis Syndrome,back pain,bloating,shortness of breath,headache,heartburn,muscle pain,
+Allergic Bronchitis Syndrome,chills,itchy eyes,hair loss,increased appetite,bloating,chest pain,heartburn
+Allergic Bronchitis Syndrome,post nasal drip,dry cough,calf pain,scaling,joint swelling,,
+Allergic Cardiomyopathy Disorder,tooth pain,calf pain,sensitivity to light,puffy eyes,dizziness,nausea,
+Allergic Cardiomyopathy Disorder,diarrhea,chest pain,bloating,cough,red patches,yellowing skin,
+Allergic Cardiomyopathy Disorder,pelvic pain,rash,lightheadedness,excessive thirst,eye pain,,
+Allergic Cardiomyopathy Disorder,rash,varicose veins,nausea after meals,shortness of breath,,,
+Allergic Cardiomyopathy Disorder,double vision,yellowing eyes,severe headache,dry mouth,joint pain,gum bleeding,mild fever
+Allergic Cardiomyopathy Disorder,shortness of breath,lightheadedness,nasal congestion,blood in urine,facial pain,yellowing skin,
+Allergic Cardiomyopathy Disorder,leg swelling,sensitivity to light,skin bruising,black stools,weight loss,numbness,
+Allergic Cardiomyopathy Disorder,itchy eyes,leg swelling,chest pain,sleep problems,mild fever,nausea after meals,
+Allergic Cardiomyopathy Disorder,hives,tooth pain,balance issues,chest pain,,,
+Allergic Cardiomyopathy Disorder,facial pain,cloudy urine,varicose veins,double vision,,,
+Allergic Conjunctivitis Disorder,tearing,sneezing,dry mouth,nausea after meals,lightheadedness,burning urination,eye pain
+Allergic Conjunctivitis Disorder,blood in urine,numbness,muscle pain,mild fever,confusion,night sweats,tooth pain
+Allergic Conjunctivitis Disorder,sneezing,low mood,sinus pressure,appetite changes,balance issues,,
+Allergic Conjunctivitis Disorder,ear pain,difficulty swallowing,mouth ulcers,neck stiffness,appetite changes,tearing,low mood
+Allergic Conjunctivitis Disorder,itchy eyes,sinus pressure,puffy eyes,excessive thirst,black stools,,
+Allergic Conjunctivitis Disorder,cloudy urine,hives,itchy eyes,,,,
+Allergic Conjunctivitis Disorder,nausea,eye redness,red patches,runny nose,sore throat,,
+Allergic Conjunctivitis Disorder,chest pain,headache,mild fever,fatigue,itchy eyes,ear pain,
+Allergic Conjunctivitis Disorder,chest tightness,bad breath,vomiting blood,sore eyes,,,
+Allergic Conjunctivitis Disorder,dry mouth,sore throat,cloudy urine,frequent urination,mouth ulcers,facial pain,
+Allergic Cystitis Type A,itchy eyes,joint swelling,irritability,ear pain,,,
+Allergic Cystitis Type A,blood in urine,hearing loss,increased appetite,,,,
+Allergic Cystitis Type A,confusion,fever,balance issues,itchy eyes,,,
+Allergic Cystitis Type A,dry skin,acid reflux,body aches,calf pain,dry mouth,hair loss,
+Allergic Cystitis Type A,frequent urination,hearing loss,memory issues,cloudy urine,malaise,black stools,
+Allergic Cystitis Type A,hives,low mood,sleep problems,neck stiffness,nausea,burning urination,blood in urine
+Allergic Cystitis Type A,sensitivity to sound,eye redness,vomiting,restlessness,cloudy urine,,
+Allergic Cystitis Type A,headache,back pain,bad breath,rash,shortness of breath,itchy skin,chest pain
+Allergic Cystitis Type A,burning urination,varicose veins,eye redness,hearing loss,nausea after meals,sneezing,mild fever
+Allergic Cystitis Type A,skin bruising,joint swelling,puffy eyes,ear pain,shortness of breath,fever,pelvic pain
+Allergic Gastrointestinal Disorder,memory issues,severe headache,rash,numbness,acid reflux,hives,
+Allergic Gastrointestinal Disorder,malaise,rash,loss of interest,chest pain,nausea,mouth ulcers,sneezing
+Allergic Gastrointestinal Disorder,skin bruising,diarrhea,malaise,productive cough,,,
+Allergic Gastrointestinal Disorder,abdominal pain,excessive thirst,chest tightness,productive cough,,,
+Allergic Gastrointestinal Disorder,itchy eyes,nasal congestion,hives,sore eyes,red patches,puffy eyes,
+Allergic Gastrointestinal Disorder,constipation,eye pain,numbness,joint pain,easy bleeding,chest pain,varicose veins
+Allergic Gastrointestinal Disorder,leg swelling,palpitations,sore throat,numbness,severe headache,,
+Allergic Gastrointestinal Disorder,muscle pain,cold intolerance,diarrhea,loss of interest,constipation,,
+Allergic Gastrointestinal Disorder,runny nose,pelvic pain,numbness,hives,high fever,,
+Allergic Gastrointestinal Disorder,vomiting,scaling,dizziness,bloating,night sweats,gas,wheezing
+Allergic Gastrointestinal Type A,weakness,severe headache,dry cough,dry mouth,puffy eyes,,
+Allergic Gastrointestinal Type A,varicose veins,nausea after meals,restlessness,constipation,sleep problems,,
+Allergic Gastrointestinal Type A,vomiting,palpitations,blurred vision,mouth ulcers,loss of interest,,
+Allergic Gastrointestinal Type A,anxiety,tooth pain,cough,diarrhea,,,
+Allergic Gastrointestinal Type A,hearing loss,rash,black stools,,,,
+Allergic Gastrointestinal Type A,abdominal pain,lightheadedness,vomiting,headache,,,
+Allergic Gastrointestinal Type A,hoarseness,confusion,weight gain,easy bleeding,nausea after meals,tooth pain,
+Allergic Gastrointestinal Type A,neck stiffness,cough,restlessness,,,,
+Allergic Gastrointestinal Type A,tremor,chest tightness,sweating,,,,
+Allergic Gastrointestinal Type A,vomiting,acid reflux,skin bruising,runny nose,,,
+Allergic Hepatitis Disorder,vomiting,weight gain,tooth pain,sore eyes,,,
+Allergic Hepatitis Disorder,eye pain,nausea,varicose veins,,,,
+Allergic Hepatitis Disorder,excessive thirst,yellowing eyes,loss of interest,itchy eyes,vomiting,,
+Allergic Hepatitis Disorder,itchy eyes,constipation,body aches,cold intolerance,irritability,ear ringing,diarrhea
+Allergic Hepatitis Disorder,severe headache,memory issues,runny nose,cold intolerance,sore throat,,
+Allergic Hepatitis Disorder,sleep problems,joint swelling,bloating,post nasal drip,constipation,chest tightness,
+Allergic Hepatitis Disorder,vomiting,abdominal pain,hearing loss,increased appetite,ear pain,,
+Allergic Hepatitis Disorder,eye redness,restlessness,acid reflux,palpitations,rash,,
+Allergic Hepatitis Disorder,post nasal drip,irritability,cloudy urine,,,,
+Allergic Hepatitis Disorder,varicose veins,swollen lymph nodes,runny nose,pelvic pain,nausea,vomiting blood,frequent urination
+Allergic Laryngitis Complex,dizziness,chest pain,cloudy urine,runny nose,,,
+Allergic Laryngitis Complex,headache,rash,tremor,scaling,sinus pressure,sleep problems,runny nose
+Allergic Laryngitis Complex,sweating,bloating,hoarseness,rash,black stools,malaise,balance issues
+Allergic Laryngitis Complex,tingling,diarrhea,loss of interest,cloudy urine,sneezing,hives,productive cough
+Allergic Laryngitis Complex,itchy eyes,tingling,hives,balance issues,chest pain,heat intolerance,muscle pain
+Allergic Laryngitis Complex,irritability,sinus pressure,red patches,hearing loss,sleep problems,runny nose,malaise
+Allergic Laryngitis Complex,hives,rash,loss of interest,,,,
+Allergic Laryngitis Complex,vomiting,bitter taste,varicose veins,,,,
+Allergic Laryngitis Complex,excessive thirst,confusion,chest pain,,,,
+Allergic Laryngitis Complex,headache,tearing,increased appetite,tremor,hair loss,black stools,
+Allergic Myopathy Disorder,chest pain,sore eyes,burning urination,yellowing skin,heat intolerance,chest tightness,weight loss
+Allergic Myopathy Disorder,runny nose,wheezing,hoarseness,,,,
+Allergic Myopathy Disorder,hives,hair loss,dizziness,itchy eyes,chest tightness,constipation,swollen lymph nodes
+Allergic Myopathy Disorder,appetite changes,pelvic pain,nausea after meals,,,,
+Allergic Myopathy Disorder,dry cough,bitter taste,nasal congestion,,,,
+Allergic Myopathy Disorder,nasal congestion,rash,bad breath,runny nose,hearing loss,double vision,
+Allergic Myopathy Disorder,runny nose,sensitivity to sound,chest pain,yellowing skin,,,
+Allergic Myopathy Disorder,skin bruising,restlessness,facial pain,muscle pain,,,
+Allergic Myopathy Disorder,dry cough,sweating,yellowing eyes,joint swelling,high fever,,
+Allergic Myopathy Disorder,bitter taste,weakness,sweating,tooth pain,nausea after meals,,
+Allergic Otitis Disorder,malaise,bad breath,gas,palpitations,hearing loss,lightheadedness,
+Allergic Otitis Disorder,high fever,eye pain,confusion,low mood,dry cough,double vision,
+Allergic Otitis Disorder,sinus pressure,tremor,malaise,weight loss,,,
+Allergic Otitis Disorder,lightheadedness,hearing loss,dry skin,fever,black stools,irritability,headache
+Allergic Otitis Disorder,restlessness,constipation,ear ringing,productive cough,nasal congestion,sweating,confusion
+Allergic Otitis Disorder,restlessness,malaise,itchy eyes,sweating,facial pain,weight gain,acid reflux
+Allergic Otitis Disorder,weight gain,burning urination,yellowing skin,itchy eyes,,,
+Allergic Otitis Disorder,rash,puffy eyes,hearing loss,double vision,,,
+Allergic Otitis Disorder,sensitivity to light,headache,lightheadedness,gas,dry skin,,
+Allergic Otitis Disorder,swollen lymph nodes,irritability,shortness of breath,rash,runny nose,eye pain,constipation
+Allergic Pharyngitis Condition,hives,mild fever,difficulty swallowing,chest tightness,ear pain,,
+Allergic Pharyngitis Condition,mouth ulcers,hives,chills,fatigue,headache,sneezing,joint pain
+Allergic Pharyngitis Condition,dry skin,sleep problems,weight loss,night sweats,itchy eyes,,
+Allergic Pharyngitis Condition,runny nose,frequent urination,chest pain,loss of interest,,,
+Allergic Pharyngitis Condition,tremor,loss of interest,numbness,balance issues,,,
+Allergic Pharyngitis Condition,sneezing,black stools,shortness of breath,,,,
+Allergic Pharyngitis Condition,scaling,high fever,sneezing,,,,
+Allergic Pharyngitis Condition,bitter taste,cloudy urine,double vision,itchy eyes,,,
+Allergic Pharyngitis Condition,nausea after meals,post nasal drip,nausea,,,,
+Allergic Pharyngitis Condition,pelvic pain,acid reflux,lightheadedness,high fever,anxiety,runny nose,
+Allergic Rhinitis,wheezing,acid reflux,sinus pressure,post nasal drip,shortness of breath,tingling,body aches
+Allergic Rhinitis,leg swelling,dry cough,neck stiffness,,,,
+Allergic Rhinitis,skin bruising,ear pain,heat intolerance,headache,hives,,
+Allergic Rhinitis,dry mouth,rash,eye pain,sneezing,black stools,yellowing skin,nausea after meals
+Allergic Rhinitis,blood in urine,hearing loss,memory issues,,,,
+Allergic Rhinitis,night sweats,rash,bloating,,,,
+Allergic Rhinitis,numbness,fever,wheezing,weight loss,swollen lymph nodes,tooth pain,
+Allergic Rhinitis,difficulty swallowing,sore throat,tearing,itchy eyes,,,
+Allergic Rhinitis,varicose veins,productive cough,ear ringing,,,,
+Allergic Rhinitis,memory issues,appetite changes,varicose veins,facial pain,weight gain,muscle pain,runny nose
+Anxiety Disorder,vomiting,ear ringing,low mood,malaise,sore eyes,palpitations,
+Anxiety Disorder,eye redness,scaling,calf pain,yellowing eyes,puffy eyes,itchy eyes,weight loss
+Anxiety Disorder,blood in urine,dizziness,bitter taste,,,,
+Anxiety Disorder,sensitivity to light,weight gain,gum bleeding,scaling,appetite changes,dry mouth,yellowing skin
+Anxiety Disorder,difficulty swallowing,low mood,gas,cold intolerance,mouth ulcers,gum bleeding,
+Anxiety Disorder,ear ringing,dizziness,bitter taste,dry skin,hair loss,shortness of breath,chest tightness
+Anxiety Disorder,excessive thirst,blurred vision,abdominal pain,eye pain,gas,dry skin,
+Anxiety Disorder,bloating,heat intolerance,low mood,joint pain,,,
+Anxiety Disorder,anxiety,fever,blood in urine,,,,
+Anxiety Disorder,severe headache,sweating,acid reflux,headache,sensitivity to light,puffy eyes,lightheadedness
+Asthma,nasal congestion,cloudy urine,gum bleeding,chest pain,,,
+Asthma,dry mouth,chest pain,confusion,excessive thirst,facial pain,,
+Asthma,gas,weight gain,runny nose,,,,
+Asthma,nausea,constipation,body aches,eye pain,weight gain,fatigue,
+Asthma,hair loss,sweating,hoarseness,hives,sneezing,palpitations,nasal congestion
+Asthma,eye redness,weight gain,cough,facial pain,wheezing,,
+Asthma,ear ringing,runny nose,joint pain,nasal congestion,diarrhea,,
+Asthma,ear pain,skin bruising,gas,vomiting blood,constipation,yellowing skin,
+Asthma,red patches,mild fever,weight loss,increased appetite,,,
+Asthma,hoarseness,ear ringing,runny nose,sneezing,,,
+Autoimmune Cardiomyopathy Syndrome,palpitations,chest pain,eye pain,dry mouth,chills,high fever,
+Autoimmune Cardiomyopathy Syndrome,black stools,yellowing eyes,irritability,hair loss,joint swelling,tremor,
+Autoimmune Cardiomyopathy Syndrome,lightheadedness,severe headache,fatigue,tingling,leg swelling,night sweats,
+Autoimmune Cardiomyopathy Syndrome,body aches,dry cough,palpitations,,,,
+Autoimmune Cardiomyopathy Syndrome,night sweats,bad breath,yellowing eyes,palpitations,,,
+Autoimmune Cardiomyopathy Syndrome,weight loss,facial pain,severe headache,blurred vision,body aches,difficulty swallowing,
+Autoimmune Cardiomyopathy Syndrome,loss of interest,pelvic pain,diarrhea,frequent urination,hoarseness,palpitations,productive cough
+Autoimmune Cardiomyopathy Syndrome,fatigue,anxiety,body aches,high fever,,,
+Autoimmune Cardiomyopathy Syndrome,burning urination,vomiting blood,chest pain,,,,
+Autoimmune Cardiomyopathy Syndrome,fatigue,severe headache,leg swelling,eye redness,blood in urine,,
+Autoimmune Dermatitis Syndrome,eye redness,excessive thirst,severe headache,burning urination,sneezing,numbness,
+Autoimmune Dermatitis Syndrome,varicose veins,red patches,itchy skin,loss of interest,,,
+Autoimmune Dermatitis Syndrome,malaise,weight gain,double vision,heartburn,constipation,,
+Autoimmune Dermatitis Syndrome,hearing loss,red patches,swollen lymph nodes,hives,heat intolerance,abdominal pain,
+Autoimmune Dermatitis Syndrome,difficulty swallowing,runny nose,severe headache,bitter taste,,,
+Autoimmune Dermatitis Syndrome,sensitivity to sound,leg swelling,gas,,,,
+Autoimmune Dermatitis Syndrome,hoarseness,dry skin,sore throat,lightheadedness,,,
+Autoimmune Dermatitis Syndrome,muscle pain,nausea,mild fever,fever,sneezing,,
+Autoimmune Dermatitis Syndrome,confusion,post nasal drip,sensitivity to sound,tremor,mild fever,palpitations,eye pain
+Autoimmune Dermatitis Syndrome,eye pain,constipation,rash,itchy skin,,,
+Autoimmune Dermatitis Type B,muscle pain,memory issues,high fever,itchy eyes,lightheadedness,tremor,
+Autoimmune Dermatitis Type B,low mood,itchy skin,chest pain,eye pain,,,
+Autoimmune Dermatitis Type B,nausea after meals,sore throat,weakness,irritability,cough,hair loss,
+Autoimmune Dermatitis Type B,itchy skin,itchy eyes,rash,hearing loss,sneezing,increased appetite,black stools
+Autoimmune Dermatitis Type B,sensitivity to light,dizziness,appetite changes,,,,
+Autoimmune Dermatitis Type B,lightheadedness,cold intolerance,increased appetite,restlessness,,,
+Autoimmune Dermatitis Type B,loss of interest,burning urination,calf pain,scaling,skin bruising,gas,
+Autoimmune Dermatitis Type B,runny nose,hives,difficulty swallowing,,,,
+Autoimmune Dermatitis Type B,body aches,skin bruising,restlessness,excessive thirst,yellowing skin,hives,
+Autoimmune Dermatitis Type B,sore eyes,blood in urine,sore throat,calf pain,sensitivity to sound,,
+Autoimmune Gastrointestinal Type A,shortness of breath,low mood,easy bleeding,pelvic pain,,,
+Autoimmune Gastrointestinal Type A,calf pain,blood in urine,confusion,constipation,anxiety,fatigue,
+Autoimmune Gastrointestinal Type A,malaise,calf pain,wheezing,dizziness,lightheadedness,,
+Autoimmune Gastrointestinal Type A,yellowing eyes,neck stiffness,bitter taste,weakness,scaling,tremor,yellowing skin
+Autoimmune Gastrointestinal Type A,palpitations,blood in urine,body aches,ear pain,,,
+Autoimmune Gastrointestinal Type A,restlessness,nausea after meals,heat intolerance,lightheadedness,,,
+Autoimmune Gastrointestinal Type A,muscle pain,eye redness,bad breath,severe headache,runny nose,,
+Autoimmune Gastrointestinal Type A,increased appetite,diarrhea,vomiting,eye redness,weakness,dry skin,
+Autoimmune Gastrointestinal Type A,swollen lymph nodes,sneezing,bitter taste,,,,
+Autoimmune Gastrointestinal Type A,nasal congestion,palpitations,sore throat,sensitivity to sound,facial pain,weight loss,
+Autoimmune Hepatitis Syndrome,itchy eyes,excessive thirst,dry skin,low mood,,,
+Autoimmune Hepatitis Syndrome,malaise,increased appetite,eye redness,post nasal drip,,,
+Autoimmune Hepatitis Syndrome,back pain,nausea,sore eyes,,,,
+Autoimmune Hepatitis Syndrome,burning urination,sweating,heat intolerance,,,,
+Autoimmune Hepatitis Syndrome,yellowing skin,hearing loss,yellowing eyes,,,,
+Autoimmune Hepatitis Syndrome,tearing,ear ringing,sweating,swollen lymph nodes,,,
+Autoimmune Hepatitis Syndrome,night sweats,double vision,frequent urination,,,,
+Autoimmune Hepatitis Syndrome,bad breath,nausea,red patches,scaling,,,
+Autoimmune Hepatitis Syndrome,night sweats,productive cough,abdominal pain,increased appetite,calf pain,difficulty swallowing,
+Autoimmune Hepatitis Syndrome,abdominal pain,productive cough,skin bruising,yellowing eyes,hearing loss,calf pain,
+Autoimmune Myopathy Complex,difficulty swallowing,bloating,sinus pressure,,,,
+Autoimmune Myopathy Complex,excessive thirst,tearing,calf pain,,,,
+Autoimmune Myopathy Complex,neck stiffness,pelvic pain,bitter taste,low mood,,,
+Autoimmune Myopathy Complex,neck stiffness,heat intolerance,red patches,nasal congestion,chest pain,hair loss,post nasal drip
+Autoimmune Myopathy Complex,bloating,blurred vision,scaling,mild fever,,,
+Autoimmune Myopathy Complex,fatigue,heat intolerance,shortness of breath,dizziness,neck stiffness,double vision,
+Autoimmune Myopathy Complex,mouth ulcers,muscle pain,severe headache,post nasal drip,sore throat,neck stiffness,ear pain
+Autoimmune Myopathy Complex,muscle pain,cold intolerance,gum bleeding,night sweats,severe headache,sinus pressure,difficulty swallowing
+Autoimmune Myopathy Complex,blurred vision,itchy skin,mouth ulcers,leg swelling,wheezing,yellowing eyes,
+Autoimmune Myopathy Complex,burning urination,sweating,malaise,fever,pelvic pain,,
+Autoimmune Nephropathy Complex,weakness,runny nose,acid reflux,black stools,difficulty swallowing,bad breath,
+Autoimmune Nephropathy Complex,weakness,fever,double vision,,,,
+Autoimmune Nephropathy Complex,runny nose,gum bleeding,frequent urination,nausea after meals,joint swelling,burning urination,black stools
+Autoimmune Nephropathy Complex,itchy eyes,cloudy urine,shortness of breath,,,,
+Autoimmune Nephropathy Complex,ear ringing,memory issues,runny nose,neck stiffness,nausea,dry cough,headache
+Autoimmune Nephropathy Complex,balance issues,blood in urine,heartburn,hives,,,
+Autoimmune Nephropathy Complex,balance issues,numbness,neck stiffness,chest tightness,acid reflux,burning urination,anxiety
+Autoimmune Nephropathy Complex,weakness,itchy skin,scaling,post nasal drip,calf pain,blurred vision,
+Autoimmune Nephropathy Complex,puffy eyes,blurred vision,tingling,easy bleeding,headache,,
+Autoimmune Nephropathy Complex,bitter taste,post nasal drip,low mood,bloating,heat intolerance,eye redness,irritability
+Autoimmune Neuropathy Type A,confusion,cloudy urine,severe headache,tingling,numbness,body aches,restlessness
+Autoimmune Neuropathy Type A,bad breath,sweating,dizziness,,,,
+Autoimmune Neuropathy Type A,frequent urination,tremor,confusion,weight gain,back pain,severe headache,
+Autoimmune Neuropathy Type A,difficulty swallowing,double vision,tremor,eye redness,skin bruising,mild fever,
+Autoimmune Neuropathy Type A,joint pain,tingling,confusion,,,,
+Autoimmune Neuropathy Type A,wheezing,vomiting blood,black stools,hoarseness,dry skin,sneezing,eye redness
+Autoimmune Neuropathy Type A,hives,frequent urination,ear pain,severe headache,runny nose,dizziness,gum bleeding
+Autoimmune Neuropathy Type A,yellowing skin,sensitivity to sound,restlessness,lightheadedness,severe headache,chills,
+Autoimmune Neuropathy Type A,anxiety,low mood,numbness,rash,acid reflux,eye redness,
+Autoimmune Neuropathy Type A,sore eyes,restlessness,body aches,leg swelling,dizziness,itchy skin,
+Autoimmune Otitis Condition,wheezing,calf pain,ear pain,,,,
+Autoimmune Otitis Condition,varicose veins,tingling,joint pain,,,,
+Autoimmune Otitis Condition,hives,runny nose,memory issues,itchy skin,nausea after meals,,
+Autoimmune Otitis Condition,bitter taste,malaise,heat intolerance,weight loss,dizziness,dry mouth,
+Autoimmune Otitis Condition,vomiting,gum bleeding,sleep problems,excessive thirst,hives,,
+Autoimmune Otitis Condition,bitter taste,cough,severe headache,mild fever,,,
+Autoimmune Otitis Condition,blurred vision,hives,excessive thirst,burning urination,,,
+Autoimmune Otitis Condition,weight loss,constipation,excessive thirst,dry mouth,body aches,,
+Autoimmune Otitis Condition,sinus pressure,ear ringing,productive cough,mouth ulcers,,,
+Autoimmune Otitis Condition,sneezing,eye pain,bloating,double vision,,,
+Autoimmune Sinusitis Type B,hair loss,bad breath,easy bleeding,sleep problems,cloudy urine,,
+Autoimmune Sinusitis Type B,sore throat,loss of interest,lightheadedness,bloating,blurred vision,shortness of breath,
+Autoimmune Sinusitis Type B,acid reflux,sneezing,yellowing eyes,,,,
+Autoimmune Sinusitis Type B,constipation,headache,post nasal drip,vomiting blood,,,
+Autoimmune Sinusitis Type B,memory issues,dry cough,skin bruising,,,,
+Autoimmune Sinusitis Type B,yellowing skin,confusion,neck stiffness,,,,
+Autoimmune Sinusitis Type B,bloating,sore eyes,sinus pressure,burning urination,,,
+Autoimmune Sinusitis Type B,bad breath,vomiting,heat intolerance,rash,itchy eyes,frequent urination,
+Autoimmune Sinusitis Type B,cloudy urine,diarrhea,confusion,ear ringing,tingling,appetite changes,
+Autoimmune Sinusitis Type B,nasal congestion,neck stiffness,irritability,tearing,hives,black stools,frequent urination
+Autoimmune Urticaria Condition,diarrhea,swollen lymph nodes,leg swelling,night sweats,shortness of breath,severe headache,
+Autoimmune Urticaria Condition,sensitivity to sound,gum bleeding,low mood,itchy eyes,tremor,joint pain,
+Autoimmune Urticaria Condition,ear ringing,anxiety,nausea,back pain,skin bruising,eye pain,
+Autoimmune Urticaria Condition,lightheadedness,sensitivity to light,yellowing skin,weight loss,blurred vision,numbness,
+Autoimmune Urticaria Condition,lightheadedness,severe headache,runny nose,scaling,weakness,,
+Autoimmune Urticaria Condition,sneezing,sensitivity to sound,frequent urination,sleep problems,skin bruising,cold intolerance,memory issues
+Autoimmune Urticaria Condition,tremor,appetite changes,rash,weakness,loss of interest,,
+Autoimmune Urticaria Condition,weakness,sneezing,sensitivity to sound,weight loss,joint swelling,cold intolerance,back pain
+Autoimmune Urticaria Condition,double vision,dizziness,loss of interest,,,,
+Autoimmune Urticaria Condition,fever,nausea after meals,sinus pressure,,,,
+Bacterial Colitis Complex,post nasal drip,vomiting,skin bruising,dry cough,abdominal pain,,
+Bacterial Colitis Complex,palpitations,blurred vision,bloating,itchy skin,facial pain,back pain,productive cough
+Bacterial Colitis Complex,low mood,ear pain,dry mouth,wheezing,puffy eyes,headache,
+Bacterial Colitis Complex,nausea,calf pain,weight loss,palpitations,vomiting,runny nose,
+Bacterial Colitis Complex,nausea after meals,sinus pressure,eye redness,puffy eyes,,,
+Bacterial Colitis Complex,bloating,puffy eyes,vomiting blood,vomiting,fatigue,,
+Bacterial Colitis Complex,acid reflux,mild fever,vomiting,weight loss,constipation,leg swelling,varicose veins
+Bacterial Colitis Complex,ear pain,bad breath,excessive thirst,dry skin,,,
+Bacterial Colitis Complex,skin bruising,nausea after meals,productive cough,,,,
+Bacterial Colitis Complex,hearing loss,diarrhea,constipation,appetite changes,double vision,,
+Bacterial Enteritis Disorder,post nasal drip,acid reflux,hearing loss,,,,
+Bacterial Enteritis Disorder,weight loss,tearing,high fever,eye redness,joint pain,bitter taste,
+Bacterial Enteritis Disorder,sensitivity to sound,lightheadedness,red patches,confusion,hearing loss,shortness of breath,
+Bacterial Enteritis Disorder,dizziness,dry skin,weakness,,,,
+Bacterial Enteritis Disorder,ear ringing,tingling,burning urination,,,,
+Bacterial Enteritis Disorder,joint pain,tooth pain,bitter taste,,,,
+Bacterial Enteritis Disorder,yellowing eyes,tingling,numbness,gum bleeding,nausea,loss of interest,frequent urination
+Bacterial Enteritis Disorder,black stools,cold intolerance,chills,,,,
+Bacterial Enteritis Disorder,productive cough,puffy eyes,diarrhea,dizziness,constipation,acid reflux,malaise
+Bacterial Enteritis Disorder,body aches,eye pain,headache,double vision,neck stiffness,mild fever,
+Bacterial Gastrointestinal Type A,bitter taste,confusion,nausea,wheezing,,,
+Bacterial Gastrointestinal Type A,sneezing,dry cough,fever,hives,nausea after meals,balance issues,
+Bacterial Gastrointestinal Type A,fatigue,eye pain,facial pain,chest tightness,acid reflux,heartburn,diarrhea
+Bacterial Gastrointestinal Type A,leg swelling,body aches,palpitations,bitter taste,nausea after meals,,
+Bacterial Gastrointestinal Type A,gas,restlessness,constipation,appetite changes,fever,joint pain,weight loss
+Bacterial Gastrointestinal Type A,lightheadedness,constipation,dry mouth,gas,sweating,acid reflux,
+Bacterial Gastrointestinal Type A,tooth pain,sensitivity to sound,nausea after meals,memory issues,bloating,restlessness,chest tightness
+Bacterial Gastrointestinal Type A,weight loss,severe headache,bloating,hair loss,,,
+Bacterial Gastrointestinal Type A,cloudy urine,skin bruising,blurred vision,malaise,dry skin,puffy eyes,
+Bacterial Gastrointestinal Type A,balance issues,leg swelling,joint swelling,,,,
+Bacterial Hepatitis Complex,joint swelling,varicose veins,acid reflux,productive cough,memory issues,,
+Bacterial Hepatitis Complex,blurred vision,chest tightness,malaise,mouth ulcers,weight loss,blood in urine,
+Bacterial Hepatitis Complex,low mood,blood in urine,ear pain,,,,
+Bacterial Hepatitis Complex,tearing,swollen lymph nodes,dry cough,neck stiffness,low mood,hives,chills
+Bacterial Hepatitis Complex,chest pain,muscle pain,productive cough,appetite changes,tingling,eye redness,
+Bacterial Hepatitis Complex,bad breath,increased appetite,dry mouth,gas,,,
+Bacterial Hepatitis Complex,skin bruising,ear ringing,dry skin,itchy eyes,productive cough,,
+Bacterial Hepatitis Complex,wheezing,diarrhea,easy bleeding,,,,
+Bacterial Hepatitis Complex,sensitivity to sound,excessive thirst,rash,mouth ulcers,bloating,heat intolerance,
+Bacterial Hepatitis Complex,restlessness,scaling,swollen lymph nodes,skin bruising,itchy eyes,chest tightness,
+Bacterial Laryngitis Complex,puffy eyes,hair loss,severe headache,joint swelling,malaise,,
+Bacterial Laryngitis Complex,confusion,sneezing,sore eyes,double vision,,,
+Bacterial Laryngitis Complex,bad breath,fever,constipation,gas,irritability,hearing loss,
+Bacterial Laryngitis Complex,pelvic pain,dizziness,irritability,,,,
+Bacterial Laryngitis Complex,cloudy urine,swollen lymph nodes,mild fever,fatigue,chest tightness,tooth pain,
+Bacterial Laryngitis Complex,ear pain,gum bleeding,chest tightness,,,,
+Bacterial Laryngitis Complex,sensitivity to sound,cough,difficulty swallowing,dizziness,constipation,night sweats,joint swelling
+Bacterial Laryngitis Complex,increased appetite,burning urination,cold intolerance,,,,
+Bacterial Laryngitis Complex,diarrhea,muscle pain,weakness,,,,
+Bacterial Laryngitis Complex,hearing loss,frequent urination,facial pain,dizziness,irritability,,
+Bacterial Neuropathy Syndrome,skin bruising,headache,blurred vision,leg swelling,pelvic pain,sore throat,fever
+Bacterial Neuropathy Syndrome,nausea after meals,ear ringing,body aches,bitter taste,yellowing eyes,numbness,sweating
+Bacterial Neuropathy Syndrome,numbness,weakness,night sweats,confusion,joint pain,,
+Bacterial Neuropathy Syndrome,tingling,severe headache,sensitivity to light,malaise,,,
+Bacterial Neuropathy Syndrome,post nasal drip,restlessness,numbness,yellowing skin,dizziness,,
+Bacterial Neuropathy Syndrome,headache,sensitivity to light,mouth ulcers,yellowing skin,skin bruising,eye pain,
+Bacterial Neuropathy Syndrome,productive cough,night sweats,increased appetite,vomiting blood,,,
+Bacterial Neuropathy Syndrome,joint pain,sore eyes,sneezing,tearing,confusion,,
+Bacterial Neuropathy Syndrome,increased appetite,sensitivity to light,red patches,,,,
+Bacterial Neuropathy Syndrome,sensitivity to light,confusion,pelvic pain,facial pain,blood in urine,gas,scaling
+Bacterial Neuropathy Type B,hearing loss,tingling,frequent urination,mouth ulcers,hives,,
+Bacterial Neuropathy Type B,increased appetite,swollen lymph nodes,mouth ulcers,,,,
+Bacterial Neuropathy Type B,black stools,tingling,itchy skin,sore eyes,gas,ear pain,balance issues
+Bacterial Neuropathy Type B,chest tightness,cough,hearing loss,mouth ulcers,,,
+Bacterial Neuropathy Type B,chills,sweating,confusion,bloating,fever,yellowing eyes,
+Bacterial Neuropathy Type B,numbness,abdominal pain,dry mouth,sensitivity to sound,confusion,,
+Bacterial Neuropathy Type B,itchy eyes,sensitivity to light,blood in urine,nausea,,,
+Bacterial Neuropathy Type B,headache,weight gain,gas,back pain,constipation,gum bleeding,
+Bacterial Neuropathy Type B,tingling,scaling,joint swelling,,,,
+Bacterial Neuropathy Type B,post nasal drip,neck stiffness,dizziness,,,,
+Bacterial Pharyngitis Type A,excessive thirst,blood in urine,joint pain,easy bleeding,balance issues,,
+Bacterial Pharyngitis Type A,ear ringing,ear pain,red patches,,,,
+Bacterial Pharyngitis Type A,joint swelling,heartburn,post nasal drip,burning urination,yellowing skin,irritability,scaling
+Bacterial Pharyngitis Type A,weakness,tremor,gum bleeding,diarrhea,,,
+Bacterial Pharyngitis Type A,cough,anxiety,joint pain,burning urination,,,
+Bacterial Pharyngitis Type A,frequent urination,neck stiffness,sensitivity to sound,,,,
+Bacterial Pharyngitis Type A,bad breath,yellowing skin,night sweats,neck stiffness,anxiety,post nasal drip,headache
+Bacterial Pharyngitis Type A,burning urination,dry cough,productive cough,cough,pelvic pain,abdominal pain,
+Bacterial Pharyngitis Type A,numbness,night sweats,dry mouth,mouth ulcers,burning urination,sneezing,
+Bacterial Pharyngitis Type A,joint pain,nasal congestion,dry skin,,,,
+Bacterial Sinusitis Condition,itchy eyes,muscle pain,sensitivity to sound,,,,
+Bacterial Sinusitis Condition,wheezing,fatigue,headache,chest tightness,loss of interest,tooth pain,pelvic pain
+Bacterial Sinusitis Condition,eye redness,abdominal pain,palpitations,tremor,sneezing,night sweats,
+Bacterial Sinusitis Condition,weakness,sensitivity to light,bitter taste,puffy eyes,,,
+Bacterial Sinusitis Condition,neck stiffness,high fever,wheezing,dry cough,bad breath,,
+Bacterial Sinusitis Condition,swollen lymph nodes,sore eyes,fatigue,numbness,,,
+Bacterial Sinusitis Condition,restlessness,bloating,scaling,back pain,sore throat,neck stiffness,
+Bacterial Sinusitis Condition,eye pain,tingling,weight gain,dry cough,,,
+Bacterial Sinusitis Condition,frequent urination,eye redness,blurred vision,,,,
+Bacterial Sinusitis Condition,weight loss,dry mouth,gum bleeding,sore eyes,severe headache,nausea after meals,
+Bacterial Urticaria Disorder,burning urination,rash,balance issues,vomiting blood,,,
+Bacterial Urticaria Disorder,body aches,tooth pain,itchy eyes,mouth ulcers,,,
+Bacterial Urticaria Disorder,constipation,hearing loss,gum bleeding,appetite changes,rash,sneezing,
+Bacterial Urticaria Disorder,itchy eyes,joint pain,tearing,hives,,,
+Bacterial Urticaria Disorder,ear pain,fatigue,rash,,,,
+Bacterial Urticaria Disorder,sensitivity to light,mild fever,malaise,wheezing,post nasal drip,fatigue,joint pain
+Bacterial Urticaria Disorder,blurred vision,post nasal drip,dry skin,gum bleeding,puffy eyes,heartburn,sneezing
+Bacterial Urticaria Disorder,tearing,nausea,acid reflux,vomiting,itchy skin,irritability,itchy eyes
+Bacterial Urticaria Disorder,black stools,itchy skin,dry mouth,weight loss,,,
+Bacterial Urticaria Disorder,joint pain,malaise,headache,,,,
+Bronchitis,bloating,increased appetite,nasal congestion,blurred vision,,,
+Bronchitis,increased appetite,calf pain,lightheadedness,productive cough,body aches,heat intolerance,
+Bronchitis,mild fever,sneezing,shortness of breath,wheezing,nausea,swollen lymph nodes,lightheadedness
+Bronchitis,weight gain,frequent urination,balance issues,diarrhea,itchy eyes,nasal congestion,
+Bronchitis,nausea after meals,runny nose,fever,hoarseness,blurred vision,post nasal drip,abdominal pain
+Bronchitis,sore eyes,wheezing,ear pain,loss of interest,red patches,,
+Bronchitis,tooth pain,joint swelling,sneezing,,,,
+Bronchitis,burning urination,neck stiffness,constipation,vomiting blood,hearing loss,itchy eyes,
+Bronchitis,runny nose,body aches,heartburn,vomiting blood,,,
+Bronchitis,chest pain,tooth pain,itchy eyes,nausea,loss of interest,wheezing,abdominal pain
+Chronic Arthropathy Complex,loss of interest,heartburn,mild fever,,,,
+Chronic Arthropathy Complex,sensitivity to sound,tremor,palpitations,chills,skin bruising,blood in urine,nausea after meals
+Chronic Arthropathy Complex,tearing,itchy eyes,gas,wheezing,tremor,restlessness,dry cough
+Chronic Arthropathy Complex,weight loss,high fever,burning urination,headache,productive cough,,
+Chronic Arthropathy Complex,ear ringing,productive cough,sweating,puffy eyes,vomiting blood,muscle pain,confusion
+Chronic Arthropathy Complex,puffy eyes,pelvic pain,varicose veins,burning urination,productive cough,wheezing,cloudy urine
+Chronic Arthropathy Complex,post nasal drip,excessive thirst,body aches,fever,irritability,memory issues,palpitations
+Chronic Arthropathy Complex,palpitations,tingling,joint swelling,swollen lymph nodes,headache,acid reflux,
+Chronic Arthropathy Complex,anxiety,chest tightness,palpitations,,,,
+Chronic Arthropathy Complex,dry mouth,severe headache,yellowing eyes,palpitations,,,
+Chronic Bronchitis Type A,sore throat,rash,ear pain,sensitivity to sound,,,
+Chronic Bronchitis Type A,frequent urination,irritability,night sweats,,,,
+Chronic Bronchitis Type A,sweating,sensitivity to light,mouth ulcers,difficulty swallowing,sinus pressure,sleep problems,ear pain
+Chronic Bronchitis Type A,vomiting blood,hair loss,weight loss,,,,
+Chronic Bronchitis Type A,wheezing,balance issues,scaling,cough,sore throat,,
+Chronic Bronchitis Type A,sore eyes,varicose veins,restlessness,palpitations,severe headache,low mood,
+Chronic Bronchitis Type A,constipation,scaling,cough,itchy eyes,yellowing eyes,black stools,weight loss
+Chronic Bronchitis Type A,calf pain,back pain,ear ringing,dry skin,cloudy urine,sore throat,abdominal pain
+Chronic Bronchitis Type A,runny nose,chest tightness,chills,eye redness,bad breath,weakness,
+Chronic Bronchitis Type A,sore throat,ear ringing,shortness of breath,malaise,black stools,rash,leg swelling
+Chronic Cardiomyopathy Type B,leg swelling,severe headache,chest pain,low mood,,,
+Chronic Cardiomyopathy Type B,blood in urine,difficulty swallowing,diarrhea,fatigue,gum bleeding,cough,
+Chronic Cardiomyopathy Type B,leg swelling,yellowing skin,sinus pressure,weight loss,abdominal pain,numbness,heartburn
+Chronic Cardiomyopathy Type B,tremor,double vision,back pain,swollen lymph nodes,gas,severe headache,burning urination
+Chronic Cardiomyopathy Type B,leg swelling,dry skin,tremor,sinus pressure,fever,,
+Chronic Cardiomyopathy Type B,high fever,bad breath,tingling,confusion,leg swelling,weakness,chills
+Chronic Cardiomyopathy Type B,leg swelling,nausea after meals,constipation,neck stiffness,cough,post nasal drip,sneezing
+Chronic Cardiomyopathy Type B,leg swelling,productive cough,wheezing,sensitivity to sound,,,
+Chronic Cardiomyopathy Type B,restlessness,chest pain,increased appetite,,,,
+Chronic Cardiomyopathy Type B,back pain,bloating,confusion,dry skin,black stools,,
+Chronic Conjunctivitis Type A,tremor,hair loss,high fever,gum bleeding,,,
+Chronic Conjunctivitis Type A,acid reflux,palpitations,leg swelling,neck stiffness,nasal congestion,,
+Chronic Conjunctivitis Type A,back pain,sore throat,fever,itchy skin,ear pain,post nasal drip,muscle pain
+Chronic Conjunctivitis Type A,sensitivity to light,heartburn,gum bleeding,numbness,increased appetite,,
+Chronic Conjunctivitis Type A,diarrhea,runny nose,shortness of breath,sore throat,ear ringing,nausea,ear pain
+Chronic Conjunctivitis Type A,weight gain,acid reflux,sweating,chest pain,bad breath,,
+Chronic Conjunctivitis Type A,mouth ulcers,leg swelling,weakness,ear ringing,runny nose,tooth pain,eye redness
+Chronic Conjunctivitis Type A,tooth pain,sore eyes,calf pain,cold intolerance,muscle pain,dry cough,
+Chronic Conjunctivitis Type A,cold intolerance,shortness of breath,sore throat,,,,
+Chronic Conjunctivitis Type A,hives,loss of interest,ear pain,balance issues,blurred vision,restlessness,itchy eyes
+Chronic Cystitis Type B,eye pain,numbness,confusion,double vision,bitter taste,,
+Chronic Cystitis Type B,ear pain,heartburn,nasal congestion,dry cough,,,
+Chronic Cystitis Type B,burning urination,low mood,shortness of breath,weight gain,chills,ear ringing,sensitivity to light
+Chronic Cystitis Type B,dizziness,eye redness,pelvic pain,ear ringing,hives,hearing loss,
+Chronic Cystitis Type B,hoarseness,blood in urine,night sweats,black stools,dry mouth,,
+Chronic Cystitis Type B,tearing,cloudy urine,puffy eyes,nasal congestion,,,
+Chronic Cystitis Type B,tearing,sneezing,muscle pain,,,,
+Chronic Cystitis Type B,low mood,runny nose,cloudy urine,appetite changes,double vision,tingling,leg swelling
+Chronic Cystitis Type B,eye redness,cold intolerance,scaling,puffy eyes,,,
+Chronic Cystitis Type B,burning urination,itchy eyes,bloating,fatigue,acid reflux,,
+Chronic Encephalopathy Type A,sore eyes,severe headache,nasal congestion,cold intolerance,,,
+Chronic Encephalopathy Type A,chest tightness,cold intolerance,mild fever,mouth ulcers,tearing,chills,scaling
+Chronic Encephalopathy Type A,back pain,sensitivity to light,dizziness,dry skin,double vision,,
+Chronic Encephalopathy Type A,leg swelling,severe headache,gum bleeding,tremor,,,
+Chronic Encephalopathy Type A,back pain,numbness,body aches,,,,
+Chronic Encephalopathy Type A,numbness,dry cough,sensitivity to light,malaise,loss of interest,fever,frequent urination
+Chronic Encephalopathy Type A,numbness,sneezing,itchy skin,frequent urination,tooth pain,joint pain,eye redness
+Chronic Encephalopathy Type A,itchy eyes,irritability,nausea after meals,joint pain,chest tightness,,
+Chronic Encephalopathy Type A,dizziness,lightheadedness,ear ringing,chills,,,
+Chronic Encephalopathy Type A,frequent urination,restlessness,burning urination,dizziness,,,
+Chronic Kidney Disease,productive cough,hives,high fever,cloudy urine,burning urination,,
+Chronic Kidney Disease,anxiety,bad breath,malaise,chest pain,nausea after meals,balance issues,
+Chronic Kidney Disease,burning urination,chills,varicose veins,joint pain,gum bleeding,weight loss,nausea after meals
+Chronic Kidney Disease,vomiting blood,cloudy urine,mouth ulcers,hives,increased appetite,,
+Chronic Kidney Disease,skin bruising,memory issues,sensitivity to light,sinus pressure,,,
+Chronic Kidney Disease,nasal congestion,irritability,calf pain,pelvic pain,,,
+Chronic Kidney Disease,mild fever,bitter taste,fatigue,burning urination,acid reflux,joint swelling,
+Chronic Kidney Disease,pelvic pain,skin bruising,malaise,chest pain,tooth pain,low mood,swollen lymph nodes
+Chronic Kidney Disease,irritability,blurred vision,hoarseness,burning urination,nasal congestion,sleep problems,tooth pain
+Chronic Kidney Disease,itchy skin,eye redness,back pain,joint swelling,confusion,shortness of breath,
+Chronic Laryngitis Complex,fatigue,sinus pressure,tremor,sneezing,low mood,headache,
+Chronic Laryngitis Complex,increased appetite,difficulty swallowing,sweating,ear pain,tearing,,
+Chronic Laryngitis Complex,dry cough,abdominal pain,runny nose,acid reflux,leg swelling,joint swelling,
+Chronic Laryngitis Complex,night sweats,post nasal drip,easy bleeding,fever,chest pain,neck stiffness,
+Chronic Laryngitis Complex,dry cough,lightheadedness,malaise,nausea,yellowing skin,,
+Chronic Laryngitis Complex,scaling,headache,severe headache,increased appetite,fatigue,low mood,
+Chronic Laryngitis Complex,yellowing eyes,malaise,sensitivity to light,gum bleeding,calf pain,,
+Chronic Laryngitis Complex,runny nose,heat intolerance,post nasal drip,,,,
+Chronic Laryngitis Complex,blood in urine,joint pain,severe headache,sinus pressure,,,
+Chronic Laryngitis Complex,post nasal drip,puffy eyes,chest tightness,weight loss,abdominal pain,blood in urine,chills
+Chronic Nephropathy Type B,headache,bitter taste,cold intolerance,bloating,back pain,frequent urination,yellowing eyes
+Chronic Nephropathy Type B,neck stiffness,double vision,weight gain,balance issues,scaling,chest tightness,increased appetite
+Chronic Nephropathy Type B,cloudy urine,night sweats,shortness of breath,,,,
+Chronic Nephropathy Type B,cloudy urine,sensitivity to sound,itchy skin,pelvic pain,mouth ulcers,,
+Chronic Nephropathy Type B,eye redness,night sweats,wheezing,,,,
+Chronic Nephropathy Type B,yellowing skin,scaling,excessive thirst,,,,
+Chronic Nephropathy Type B,gas,cloudy urine,acid reflux,post nasal drip,varicose veins,lightheadedness,
+Chronic Nephropathy Type B,tremor,excessive thirst,weight gain,difficulty swallowing,mild fever,chills,varicose veins
+Chronic Nephropathy Type B,abdominal pain,chest tightness,itchy eyes,low mood,irritability,excessive thirst,blurred vision
+Chronic Nephropathy Type B,weight gain,sweating,severe headache,lightheadedness,palpitations,weight loss,joint pain
+Chronic Neuropathy Complex,sensitivity to light,weight gain,high fever,heat intolerance,,,
+Chronic Neuropathy Complex,sweating,irritability,double vision,gum bleeding,severe headache,cough,productive cough
+Chronic Neuropathy Complex,headache,fatigue,malaise,red patches,double vision,,
+Chronic Neuropathy Complex,blurred vision,post nasal drip,skin bruising,black stools,vomiting,,
+Chronic Neuropathy Complex,excessive thirst,difficulty swallowing,mouth ulcers,confusion,sensitivity to light,vomiting,
+Chronic Neuropathy Complex,itchy skin,constipation,scaling,tearing,,,
+Chronic Neuropathy Complex,dizziness,sneezing,sore eyes,frequent urination,,,
+Chronic Neuropathy Complex,calf pain,bloating,weakness,,,,
+Chronic Neuropathy Complex,nausea after meals,sensitivity to light,leg swelling,back pain,hoarseness,neck stiffness,
+Chronic Neuropathy Complex,tingling,sweating,malaise,dry cough,confusion,sensitivity to light,
+Chronic Neuropathy Condition,dry skin,difficulty swallowing,muscle pain,balance issues,shortness of breath,itchy eyes,low mood
+Chronic Neuropathy Condition,fatigue,sweating,sensitivity to sound,hives,burning urination,leg swelling,easy bleeding
+Chronic Neuropathy Condition,acid reflux,difficulty swallowing,muscle pain,,,,
+Chronic Neuropathy Condition,frequent urination,sweating,confusion,dry skin,ear pain,,
+Chronic Neuropathy Condition,fatigue,confusion,high fever,heat intolerance,sensitivity to light,gas,headache
+Chronic Neuropathy Condition,confusion,chest pain,muscle pain,double vision,blurred vision,easy bleeding,
+Chronic Neuropathy Condition,malaise,sore throat,constipation,severe headache,,,
+Chronic Neuropathy Condition,increased appetite,acid reflux,hearing loss,chest tightness,,,
+Chronic Neuropathy Condition,loss of interest,excessive thirst,itchy eyes,dizziness,sweating,bad breath,body aches
+Chronic Neuropathy Condition,bitter taste,sinus pressure,irritability,night sweats,,,
+Chronic Neuropathy Disorder,sensitivity to light,double vision,fever,malaise,skin bruising,eye redness,
+Chronic Neuropathy Disorder,calf pain,swollen lymph nodes,weight gain,cough,mild fever,numbness,
+Chronic Neuropathy Disorder,wheezing,dry skin,eye redness,joint swelling,,,
+Chronic Neuropathy Disorder,tingling,gas,dry skin,neck stiffness,chest tightness,cold intolerance,
+Chronic Neuropathy Disorder,hearing loss,nausea after meals,headache,tooth pain,bloating,,
+Chronic Neuropathy Disorder,dizziness,facial pain,easy bleeding,dry skin,palpitations,,
+Chronic Neuropathy Disorder,tingling,sensitivity to light,vomiting blood,rash,itchy eyes,,
+Chronic Neuropathy Disorder,headache,confusion,anxiety,sensitivity to light,palpitations,vomiting blood,
+Chronic Neuropathy Disorder,diarrhea,headache,blurred vision,,,,
+Chronic Neuropathy Disorder,low mood,appetite changes,headache,sensitivity to sound,blood in urine,dry cough,
+Chronic Otitis Syndrome,black stools,vomiting,gum bleeding,difficulty swallowing,,,
+Chronic Otitis Syndrome,heat intolerance,burning urination,leg swelling,cloudy urine,appetite changes,,
+Chronic Otitis Syndrome,sweating,eye pain,increased appetite,wheezing,lightheadedness,,
+Chronic Otitis Syndrome,loss of interest,calf pain,weakness,leg swelling,mouth ulcers,,
+Chronic Otitis Syndrome,nausea,nausea after meals,loss of interest,itchy skin,night sweats,ear ringing,
+Chronic Otitis Syndrome,irritability,diarrhea,bloating,excessive thirst,heartburn,,
+Chronic Otitis Syndrome,easy bleeding,abdominal pain,skin bruising,sore throat,,,
+Chronic Otitis Syndrome,ear pain,lightheadedness,post nasal drip,irritability,sensitivity to light,,
+Chronic Otitis Syndrome,abdominal pain,heat intolerance,ear ringing,difficulty swallowing,acid reflux,,
+Chronic Otitis Syndrome,cold intolerance,tearing,heat intolerance,double vision,puffy eyes,,
+Chronic Pharyngitis Complex,sleep problems,diarrhea,black stools,nausea,joint pain,shortness of breath,
+Chronic Pharyngitis Complex,sinus pressure,palpitations,dry skin,restlessness,skin bruising,hair loss,sweating
+Chronic Pharyngitis Complex,calf pain,blurred vision,hoarseness,hives,,,
+Chronic Pharyngitis Complex,itchy eyes,excessive thirst,chest pain,weight loss,anxiety,wheezing,ear pain
+Chronic Pharyngitis Complex,puffy eyes,red patches,difficulty swallowing,chest pain,,,
+Chronic Pharyngitis Complex,diarrhea,heartburn,severe headache,itchy skin,fever,productive cough,
+Chronic Pharyngitis Complex,eye redness,sore eyes,weakness,,,,
+Chronic Pharyngitis Complex,dry mouth,hair loss,loss of interest,,,,
+Chronic Pharyngitis Complex,confusion,sore eyes,sinus pressure,sleep problems,,,
+Chronic Pharyngitis Complex,wheezing,puffy eyes,gas,,,,
+Chronic Pharyngitis Condition,double vision,yellowing skin,confusion,red patches,bloating,numbness,
+Chronic Pharyngitis Condition,increased appetite,pelvic pain,easy bleeding,eye pain,,,
+Chronic Pharyngitis Condition,restlessness,lightheadedness,body aches,,,,
+Chronic Pharyngitis Condition,nausea after meals,confusion,tingling,sore throat,diarrhea,blurred vision,
+Chronic Pharyngitis Condition,eye pain,chills,dry skin,body aches,shortness of breath,abdominal pain,
+Chronic Pharyngitis Condition,memory issues,post nasal drip,pelvic pain,,,,
+Chronic Pharyngitis Condition,frequent urination,bloating,chills,blood in urine,,,
+Chronic Pharyngitis Condition,eye redness,weight loss,runny nose,balance issues,fever,chest tightness,lightheadedness
+Chronic Pharyngitis Condition,burning urination,dizziness,yellowing eyes,,,,
+Chronic Pharyngitis Condition,sinus pressure,heat intolerance,confusion,pelvic pain,fatigue,,
+Chronic Pneumonitis Syndrome,double vision,back pain,runny nose,mouth ulcers,,,
+Chronic Pneumonitis Syndrome,runny nose,confusion,constipation,fever,sensitivity to sound,dry skin,sore throat
+Chronic Pneumonitis Syndrome,chills,memory issues,increased appetite,sneezing,malaise,hoarseness,shortness of breath
+Chronic Pneumonitis Syndrome,hair loss,confusion,anxiety,sore throat,shortness of breath,difficulty swallowing,restlessness
+Chronic Pneumonitis Syndrome,sneezing,confusion,puffy eyes,severe headache,chest pain,ear ringing,heat intolerance
+Chronic Pneumonitis Syndrome,burning urination,malaise,black stools,sore throat,chest pain,,
+Chronic Pneumonitis Syndrome,cough,leg swelling,blurred vision,,,,
+Chronic Pneumonitis Syndrome,pelvic pain,headache,joint swelling,numbness,nasal congestion,bad breath,cough
+Chronic Pneumonitis Syndrome,acid reflux,vomiting,post nasal drip,,,,
+Chronic Pneumonitis Syndrome,itchy skin,pelvic pain,frequent urination,,,,
+Chronic Urticaria Type B,sleep problems,severe headache,balance issues,nausea,leg swelling,restlessness,
+Chronic Urticaria Type B,bloating,dizziness,lightheadedness,body aches,dry mouth,,
+Chronic Urticaria Type B,constipation,lightheadedness,dry skin,night sweats,confusion,scaling,
+Chronic Urticaria Type B,runny nose,sensitivity to light,malaise,palpitations,puffy eyes,heat intolerance,
+Chronic Urticaria Type B,cold intolerance,constipation,high fever,,,,
+Chronic Urticaria Type B,pelvic pain,lightheadedness,nasal congestion,vomiting,tingling,,
+Chronic Urticaria Type B,yellowing skin,fatigue,headache,scaling,hives,restlessness,nausea
+Chronic Urticaria Type B,low mood,headache,malaise,runny nose,frequent urination,hoarseness,weight gain
+Chronic Urticaria Type B,restlessness,yellowing eyes,mouth ulcers,,,,
+Chronic Urticaria Type B,chest pain,tearing,abdominal pain,yellowing eyes,double vision,fatigue,scaling
+Common Cold,varicose veins,itchy skin,malaise,low mood,bloating,,
+Common Cold,fatigue,calf pain,gas,mild fever,difficulty swallowing,skin bruising,
+Common Cold,malaise,low mood,cough,,,,
+Common Cold,rash,shortness of breath,chills,,,,
+Common Cold,skin bruising,blood in urine,nausea after meals,appetite changes,sinus pressure,gas,sensitivity to sound
+Common Cold,facial pain,skin bruising,hearing loss,swollen lymph nodes,sweating,,
+Common Cold,runny nose,sore throat,vomiting,nasal congestion,,,
+Common Cold,bad breath,leg swelling,eye pain,memory issues,eye redness,puffy eyes,
+Common Cold,bad breath,red patches,gum bleeding,high fever,,,
+Common Cold,malaise,bloating,heartburn,severe headache,chest tightness,eye redness,irritability
+Conjunctivitis,loss of interest,dry cough,hair loss,,,,
+Conjunctivitis,sensitivity to sound,burning urination,chest pain,low mood,irritability,night sweats,
+Conjunctivitis,low mood,yellowing skin,joint pain,difficulty swallowing,,,
+Conjunctivitis,sensitivity to sound,excessive thirst,vomiting,bloating,numbness,,
+Conjunctivitis,fever,confusion,facial pain,numbness,sensitivity to sound,chills,
+Conjunctivitis,nasal congestion,yellowing eyes,heartburn,chest pain,back pain,,
+Conjunctivitis,constipation,gas,scaling,sore throat,,,
+Conjunctivitis,restlessness,dizziness,nasal congestion,,,,
+Conjunctivitis,swollen lymph nodes,skin bruising,acid reflux,pelvic pain,,,
+Conjunctivitis,easy bleeding,increased appetite,eye redness,,,,
+Coronary Artery Disease,cough,lightheadedness,runny nose,loss of interest,nausea,yellowing skin,pelvic pain
+Coronary Artery Disease,frequent urination,tooth pain,leg swelling,,,,
+Coronary Artery Disease,chills,ear ringing,severe headache,nasal congestion,bad breath,,
+Coronary Artery Disease,bitter taste,numbness,palpitations,,,,
+Coronary Artery Disease,sore throat,anxiety,sore eyes,neck stiffness,difficulty swallowing,,
+Coronary Artery Disease,joint pain,productive cough,tooth pain,increased appetite,mild fever,bloating,
+Coronary Artery Disease,joint pain,hives,varicose veins,anxiety,,,
+Coronary Artery Disease,tremor,excessive thirst,itchy eyes,restlessness,,,
+Coronary Artery Disease,fatigue,fever,neck stiffness,,,,
+Coronary Artery Disease,yellowing skin,weight loss,dry skin,bitter taste,,,
+Dermatitis,sweating,tearing,sensitivity to sound,appetite changes,loss of interest,,
+Dermatitis,double vision,fever,heartburn,chest pain,red patches,,
+Dermatitis,weight gain,nasal congestion,nausea after meals,double vision,dry mouth,chills,weight loss
+Dermatitis,facial pain,loss of interest,diarrhea,chest pain,low mood,severe headache,sore throat
+Dermatitis,puffy eyes,tingling,tooth pain,high fever,tearing,,
+Dermatitis,palpitations,malaise,cloudy urine,bitter taste,,,
+Dermatitis,vomiting blood,burning urination,eye redness,sweating,rash,runny nose,sore throat
+Dermatitis,weight gain,excessive thirst,red patches,shortness of breath,nausea,rash,
+Dermatitis,scaling,body aches,cough,restlessness,,,
+Dermatitis,nausea,muscle pain,nausea after meals,mild fever,double vision,anxiety,bloating
+Diabetes Mellitus,chest tightness,sweating,heat intolerance,neck stiffness,cold intolerance,frequent urination,
+Diabetes Mellitus,chest tightness,constipation,appetite changes,sensitivity to sound,acid reflux,excessive thirst,
+Diabetes Mellitus,difficulty swallowing,numbness,constipation,cough,cold intolerance,weight loss,
+Diabetes Mellitus,tingling,hives,eye pain,heat intolerance,double vision,frequent urination,
+Diabetes Mellitus,mild fever,sore eyes,puffy eyes,,,,
+Diabetes Mellitus,mouth ulcers,runny nose,malaise,irritability,tooth pain,shortness of breath,
+Diabetes Mellitus,burning urination,heat intolerance,tooth pain,tingling,dry cough,joint swelling,yellowing eyes
+Diabetes Mellitus,leg swelling,irritability,nausea,,,,
+Diabetes Mellitus,confusion,heartburn,tremor,,,,
+Diabetes Mellitus,heat intolerance,gum bleeding,nasal congestion,balance issues,itchy skin,,
+Eczema,increased appetite,numbness,blood in urine,itchy skin,,,
+Eczema,scaling,vomiting,post nasal drip,chest pain,,,
+Eczema,facial pain,anxiety,increased appetite,tingling,tearing,sore throat,
+Eczema,dry skin,rash,tooth pain,,,,
+Eczema,rash,calf pain,burning urination,hives,,,
+Eczema,blood in urine,rash,red patches,wheezing,mild fever,,
+Eczema,hair loss,headache,scaling,tremor,,,
+Eczema,sore throat,sneezing,cloudy urine,chest tightness,runny nose,bad breath,eye redness
+Eczema,easy bleeding,constipation,tingling,weight gain,abdominal pain,runny nose,
+Eczema,increased appetite,sore eyes,loss of interest,,,,
+Functional Arthropathy Complex,muscle pain,irritability,cough,,,,
+Functional Arthropathy Complex,hives,heat intolerance,muscle pain,abdominal pain,tearing,dry skin,
+Functional Arthropathy Complex,skin bruising,constipation,cold intolerance,bad breath,fever,chest pain,appetite changes
+Functional Arthropathy Complex,sneezing,ear ringing,varicose veins,bad breath,hearing loss,cold intolerance,palpitations
+Functional Arthropathy Complex,numbness,productive cough,low mood,lightheadedness,weight loss,runny nose,facial pain
+Functional Arthropathy Complex,bloating,easy bleeding,gas,,,,
+Functional Arthropathy Complex,skin bruising,runny nose,sore eyes,balance issues,hoarseness,burning urination,
+Functional Arthropathy Complex,eye pain,hearing loss,constipation,cough,bad breath,,
+Functional Arthropathy Complex,red patches,nausea,yellowing eyes,hoarseness,pelvic pain,vomiting,wheezing
+Functional Arthropathy Complex,heartburn,sore throat,dry cough,memory issues,nausea,,
+Functional Arthropathy Type B,nasal congestion,itchy eyes,red patches,irritability,,,
+Functional Arthropathy Type B,tearing,difficulty swallowing,ear ringing,cold intolerance,,,
+Functional Arthropathy Type B,anxiety,nausea,burning urination,,,,
+Functional Arthropathy Type B,shortness of breath,yellowing skin,headache,eye pain,,,
+Functional Arthropathy Type B,sinus pressure,cough,nausea after meals,post nasal drip,double vision,balance issues,excessive thirst
+Functional Arthropathy Type B,eye pain,abdominal pain,post nasal drip,fatigue,red patches,nasal congestion,appetite changes
+Functional Arthropathy Type B,confusion,sneezing,varicose veins,increased appetite,,,
+Functional Arthropathy Type B,shortness of breath,nausea after meals,increased appetite,nasal congestion,tingling,joint swelling,
+Functional Arthropathy Type B,hoarseness,skin bruising,vomiting,bad breath,joint swelling,,
+Functional Arthropathy Type B,rash,excessive thirst,leg swelling,constipation,pelvic pain,sinus pressure,tingling
+Functional Colitis Syndrome,back pain,burning urination,sneezing,easy bleeding,fatigue,,
+Functional Colitis Syndrome,sneezing,lightheadedness,facial pain,malaise,swollen lymph nodes,rash,numbness
+Functional Colitis Syndrome,pelvic pain,diarrhea,balance issues,tearing,fatigue,,
+Functional Colitis Syndrome,confusion,dry cough,bloating,sensitivity to sound,sensitivity to light,,
+Functional Colitis Syndrome,hearing loss,acid reflux,hives,,,,
+Functional Colitis Syndrome,body aches,easy bleeding,hives,swollen lymph nodes,dry cough,ear pain,scaling
+Functional Colitis Syndrome,skin bruising,vomiting,nausea,,,,
+Functional Colitis Syndrome,cold intolerance,acid reflux,frequent urination,swollen lymph nodes,,,
+Functional Colitis Syndrome,abdominal pain,vomiting,neck stiffness,,,,
+Functional Colitis Syndrome,swollen lymph nodes,ear pain,tingling,black stools,restlessness,puffy eyes,abdominal pain
+Functional Cystitis Complex,nausea,cloudy urine,cold intolerance,dry skin,leg swelling,,
+Functional Cystitis Complex,numbness,difficulty swallowing,burning urination,blood in urine,weight gain,low mood,
+Functional Cystitis Complex,cloudy urine,eye redness,easy bleeding,,,,
+Functional Cystitis Complex,vomiting blood,sensitivity to sound,loss of interest,chest pain,,,
+Functional Cystitis Complex,mouth ulcers,easy bleeding,hearing loss,body aches,hives,,
+Functional Cystitis Complex,blood in urine,bad breath,hearing loss,,,,
+Functional Cystitis Complex,pelvic pain,tearing,mouth ulcers,numbness,,,
+Functional Cystitis Complex,muscle pain,dry skin,sinus pressure,post nasal drip,night sweats,itchy skin,
+Functional Cystitis Complex,loss of interest,blood in urine,shortness of breath,pelvic pain,blurred vision,ear pain,
+Functional Cystitis Complex,high fever,weakness,burning urination,tearing,difficulty swallowing,facial pain,
+Functional Cystitis Disorder,pelvic pain,nausea after meals,sensitivity to sound,tearing,,,
+Functional Cystitis Disorder,hoarseness,bitter taste,blurred vision,increased appetite,sore eyes,double vision,
+Functional Cystitis Disorder,mild fever,body aches,blood in urine,skin bruising,severe headache,,
+Functional Cystitis Disorder,lightheadedness,black stools,dry mouth,high fever,mild fever,,
+Functional Cystitis Disorder,muscle pain,joint swelling,wheezing,facial pain,,,
+Functional Cystitis Disorder,cloudy urine,pelvic pain,headache,wheezing,loss of interest,,
+Functional Cystitis Disorder,leg swelling,confusion,numbness,black stools,vomiting,,
+Functional Cystitis Disorder,sleep problems,blood in urine,mild fever,easy bleeding,blurred vision,heat intolerance,ear pain
+Functional Cystitis Disorder,bitter taste,blurred vision,sinus pressure,runny nose,fatigue,increased appetite,
+Functional Cystitis Disorder,blood in urine,sinus pressure,tearing,,,,
+Functional Cystitis Type A,restlessness,neck stiffness,hearing loss,,,,
+Functional Cystitis Type A,fever,malaise,chills,pelvic pain,dry skin,,
+Functional Cystitis Type A,sensitivity to sound,numbness,tremor,vomiting,pelvic pain,tingling,yellowing eyes
+Functional Cystitis Type A,abdominal pain,yellowing eyes,gas,burning urination,dry skin,fever,low mood
+Functional Cystitis Type A,abdominal pain,loss of interest,wheezing,,,,
+Functional Cystitis Type A,sore throat,sore eyes,confusion,,,,
+Functional Cystitis Type A,fever,dry skin,fatigue,frequent urination,lightheadedness,palpitations,hoarseness
+Functional Cystitis Type A,lightheadedness,sneezing,eye pain,gum bleeding,,,
+Functional Cystitis Type A,yellowing skin,night sweats,burning urination,bitter taste,acid reflux,,
+Functional Cystitis Type A,night sweats,wheezing,burning urination,body aches,shortness of breath,sore throat,
+Functional Enteritis Type A,vomiting,mild fever,headache,frequent urination,shortness of breath,eye pain,cold intolerance
+Functional Enteritis Type A,memory issues,lightheadedness,sore eyes,constipation,hoarseness,gas,
+Functional Enteritis Type A,loss of interest,acid reflux,appetite changes,hives,facial pain,memory issues,weight gain
+Functional Enteritis Type A,blurred vision,puffy eyes,yellowing eyes,,,,
+Functional Enteritis Type A,heartburn,bad breath,tooth pain,bitter taste,high fever,,
+Functional Enteritis Type A,night sweats,itchy skin,loss of interest,,,,
+Functional Enteritis Type A,anxiety,easy bleeding,sensitivity to light,heartburn,itchy eyes,heat intolerance,rash
+Functional Enteritis Type A,excessive thirst,wheezing,dizziness,burning urination,palpitations,malaise,
+Functional Enteritis Type A,productive cough,leg swelling,appetite changes,heartburn,calf pain,,
+Functional Enteritis Type A,nausea,difficulty swallowing,red patches,,,,
+Functional Gastrointestinal Syndrome,difficulty swallowing,bad breath,increased appetite,,,,
+Functional Gastrointestinal Syndrome,cough,mouth ulcers,difficulty swallowing,diarrhea,restlessness,,
+Functional Gastrointestinal Syndrome,chest pain,malaise,body aches,heartburn,sinus pressure,diarrhea,post nasal drip
+Functional Gastrointestinal Syndrome,chest tightness,itchy eyes,acid reflux,yellowing eyes,weight gain,memory issues,
+Functional Gastrointestinal Syndrome,sneezing,red patches,frequent urination,eye redness,,,
+Functional Gastrointestinal Syndrome,productive cough,calf pain,loss of interest,sore eyes,anxiety,diarrhea,
+Functional Gastrointestinal Syndrome,anxiety,heartburn,hives,,,,
+Functional Gastrointestinal Syndrome,red patches,restlessness,irritability,eye redness,palpitations,heartburn,
+Functional Gastrointestinal Syndrome,itchy eyes,hair loss,difficulty swallowing,severe headache,,,
+Functional Gastrointestinal Syndrome,neck stiffness,weight gain,nausea after meals,acid reflux,varicose veins,muscle pain,
+Functional Gastrointestinal Type B,mild fever,nausea,diarrhea,difficulty swallowing,sinus pressure,constipation,
+Functional Gastrointestinal Type B,fatigue,scaling,rash,productive cough,loss of interest,chest tightness,ear pain
+Functional Gastrointestinal Type B,dry mouth,abdominal pain,acid reflux,bloating,,,
+Functional Gastrointestinal Type B,bitter taste,bloating,heartburn,constipation,dry mouth,cold intolerance,
+Functional Gastrointestinal Type B,mouth ulcers,anxiety,malaise,,,,
+Functional Gastrointestinal Type B,vomiting blood,nasal congestion,palpitations,bloating,,,
+Functional Gastrointestinal Type B,bloating,nausea after meals,tremor,lightheadedness,weight loss,tingling,numbness
+Functional Gastrointestinal Type B,dizziness,nausea,back pain,heartburn,yellowing skin,,
+Functional Gastrointestinal Type B,numbness,nausea,scaling,cough,sensitivity to sound,diarrhea,
+Functional Gastrointestinal Type B,facial pain,ear pain,appetite changes,,,,
+Functional Hepatitis Complex,cloudy urine,bitter taste,wheezing,cough,headache,,
+Functional Hepatitis Complex,blurred vision,lightheadedness,heartburn,nausea,blood in urine,high fever,
+Functional Hepatitis Complex,blood in urine,bitter taste,memory issues,dry cough,hives,,
+Functional Hepatitis Complex,chest pain,neck stiffness,vomiting blood,numbness,dry mouth,productive cough,
+Functional Hepatitis Complex,malaise,joint pain,vomiting blood,increased appetite,hearing loss,sore eyes,
+Functional Hepatitis Complex,lightheadedness,abdominal pain,weight gain,,,,
+Functional Hepatitis Complex,body aches,lightheadedness,yellowing skin,eye redness,ear ringing,bad breath,
+Functional Hepatitis Complex,fever,sore throat,eye redness,,,,
+Functional Hepatitis Complex,scaling,ear pain,constipation,low mood,weight loss,night sweats,
+Functional Hepatitis Complex,post nasal drip,tooth pain,nasal congestion,fatigue,black stools,,
+Functional Hepatitis Condition,red patches,calf pain,constipation,rash,mild fever,irritability,
+Functional Hepatitis Condition,shortness of breath,nausea after meals,irritability,,,,
+Functional Hepatitis Condition,weight loss,acid reflux,facial pain,eye redness,rash,headache,
+Functional Hepatitis Condition,sinus pressure,numbness,high fever,palpitations,,,
+Functional Hepatitis Condition,chest pain,memory issues,vomiting,appetite changes,chest tightness,numbness,increased appetite
+Functional Hepatitis Condition,back pain,productive cough,calf pain,cold intolerance,balance issues,eye redness,sinus pressure
+Functional Hepatitis Condition,muscle pain,sneezing,balance issues,skin bruising,body aches,mild fever,
+Functional Hepatitis Condition,diarrhea,sinus pressure,heartburn,skin bruising,yellowing eyes,numbness,excessive thirst
+Functional Hepatitis Condition,lightheadedness,excessive thirst,weight loss,constipation,back pain,cloudy urine,bitter taste
+Functional Hepatitis Condition,calf pain,hearing loss,productive cough,low mood,heat intolerance,,
+Functional Otitis Condition,back pain,blurred vision,sore throat,nasal congestion,sensitivity to sound,acid reflux,irritability
+Functional Otitis Condition,abdominal pain,vomiting,productive cough,,,,
+Functional Otitis Condition,tingling,headache,shortness of breath,scaling,palpitations,confusion,nasal congestion
+Functional Otitis Condition,high fever,dizziness,cloudy urine,productive cough,mouth ulcers,red patches,nasal congestion
+Functional Otitis Condition,nausea,severe headache,facial pain,,,,
+Functional Otitis Condition,low mood,confusion,yellowing eyes,,,,
+Functional Otitis Condition,nasal congestion,sweating,yellowing eyes,,,,
+Functional Otitis Condition,diarrhea,sensitivity to light,night sweats,dry skin,cold intolerance,sinus pressure,pelvic pain
+Functional Otitis Condition,itchy eyes,chest tightness,varicose veins,bad breath,frequent urination,diarrhea,
+Functional Otitis Condition,eye redness,sinus pressure,runny nose,back pain,red patches,,
+Functional Rhinitis Complex,confusion,severe headache,itchy eyes,body aches,tingling,red patches,nasal congestion
+Functional Rhinitis Complex,hives,runny nose,tingling,dizziness,blurred vision,,
+Functional Rhinitis Complex,blurred vision,runny nose,sweating,hair loss,,,
+Functional Rhinitis Complex,black stools,muscle pain,balance issues,hoarseness,,,
+Functional Rhinitis Complex,varicose veins,increased appetite,hearing loss,chest pain,,,
+Functional Rhinitis Complex,night sweats,wheezing,diarrhea,calf pain,,,
+Functional Rhinitis Complex,balance issues,chest tightness,sore eyes,irritability,constipation,gum bleeding,tearing
+Functional Rhinitis Complex,cloudy urine,shortness of breath,weakness,tingling,memory issues,loss of interest,double vision
+Functional Rhinitis Complex,sore eyes,itchy eyes,yellowing skin,muscle pain,sneezing,dry skin,
+Functional Rhinitis Complex,runny nose,dry cough,fatigue,mild fever,tingling,mouth ulcers,
+Functional Sinusitis Type A,tremor,tingling,headache,back pain,,,
+Functional Sinusitis Type A,red patches,itchy eyes,hearing loss,gas,skin bruising,post nasal drip,
+Functional Sinusitis Type A,high fever,dizziness,malaise,,,,
+Functional Sinusitis Type A,post nasal drip,hair loss,cough,,,,
+Functional Sinusitis Type A,ear ringing,night sweats,bloating,irritability,excessive thirst,,
+Functional Sinusitis Type A,sore throat,restlessness,anxiety,high fever,sensitivity to light,tearing,
+Functional Sinusitis Type A,cold intolerance,swollen lymph nodes,nausea,productive cough,abdominal pain,nasal congestion,
+Functional Sinusitis Type A,tingling,eye pain,appetite changes,heartburn,dry mouth,weakness,
+Functional Sinusitis Type A,malaise,constipation,post nasal drip,nasal congestion,eye redness,vomiting blood,itchy skin
+Functional Sinusitis Type A,tingling,blurred vision,frequent urination,nasal congestion,fever,,
+Functional Sinusitis Type B,neck stiffness,puffy eyes,loss of interest,sensitivity to sound,,,
+Functional Sinusitis Type B,yellowing eyes,dizziness,blurred vision,irritability,,,
+Functional Sinusitis Type B,swollen lymph nodes,post nasal drip,runny nose,scaling,easy bleeding,tooth pain,irritability
+Functional Sinusitis Type B,dry skin,balance issues,fatigue,itchy skin,lightheadedness,burning urination,
+Functional Sinusitis Type B,palpitations,joint swelling,ear pain,nasal congestion,sinus pressure,weakness,shortness of breath
+Functional Sinusitis Type B,cold intolerance,tearing,bloating,,,,
+Functional Sinusitis Type B,tooth pain,ear pain,weight gain,blurred vision,dry skin,post nasal drip,
+Functional Sinusitis Type B,chest pain,cough,weight gain,anxiety,heartburn,pelvic pain,
+Functional Sinusitis Type B,increased appetite,hearing loss,restlessness,anxiety,,,
+Functional Sinusitis Type B,balance issues,swollen lymph nodes,dizziness,weakness,,,
+Gastroenteritis,gas,ear ringing,nausea,dry mouth,low mood,,
+Gastroenteritis,sneezing,headache,double vision,bloating,sensitivity to sound,chest tightness,diarrhea
+Gastroenteritis,eye redness,difficulty swallowing,sore eyes,blurred vision,dizziness,weakness,
+Gastroenteritis,vomiting,numbness,diarrhea,weight loss,sinus pressure,nausea after meals,nasal congestion
+Gastroenteritis,burning urination,bloating,yellowing skin,low mood,,,
+Gastroenteritis,diarrhea,chest pain,loss of interest,acid reflux,excessive thirst,facial pain,
+Gastroenteritis,hearing loss,wheezing,itchy skin,bloating,abdominal pain,,
+Gastroenteritis,runny nose,vomiting blood,vomiting,body aches,weight loss,irritability,
+Gastroenteritis,ear pain,pelvic pain,heartburn,diarrhea,vomiting blood,wheezing,low mood
+Gastroenteritis,severe headache,productive cough,vomiting,dry skin,,,
+Gastroesophageal Reflux Disease,puffy eyes,tooth pain,blood in urine,,,,
+Gastroesophageal Reflux Disease,bloating,abdominal pain,nasal congestion,diarrhea,frequent urination,eye redness,nausea
+Gastroesophageal Reflux Disease,low mood,confusion,vomiting,diarrhea,,,
+Gastroesophageal Reflux Disease,balance issues,sore eyes,neck stiffness,,,,
+Gastroesophageal Reflux Disease,wheezing,fatigue,high fever,,,,
+Gastroesophageal Reflux Disease,memory issues,vomiting blood,tremor,easy bleeding,blurred vision,sneezing,eye pain
+Gastroesophageal Reflux Disease,abdominal pain,eye pain,dry skin,heartburn,low mood,,
+Gastroesophageal Reflux Disease,productive cough,headache,yellowing skin,severe headache,,,
+Gastroesophageal Reflux Disease,burning urination,puffy eyes,tooth pain,post nasal drip,frequent urination,,
+Gastroesophageal Reflux Disease,malaise,blurred vision,dry cough,yellowing eyes,irritability,ear ringing,vomiting
+Heart Failure,runny nose,blood in urine,headache,tremor,hearing loss,loss of interest,productive cough
+Heart Failure,constipation,skin bruising,ear ringing,itchy skin,,,
+Heart Failure,skin bruising,easy bleeding,loss of interest,hoarseness,appetite changes,,
+Heart Failure,chest pain,eye pain,night sweats,,,,
+Heart Failure,calf pain,palpitations,ear ringing,cloudy urine,tooth pain,nausea after meals,
+Heart Failure,burning urination,ear pain,yellowing skin,,,,
+Heart Failure,mouth ulcers,fatigue,itchy eyes,,,,
+Heart Failure,sore throat,nausea,increased appetite,pelvic pain,burning urination,joint pain,
+Heart Failure,anxiety,dry mouth,mild fever,chest pain,irritability,productive cough,frequent urination
+Heart Failure,dry skin,heartburn,tooth pain,,,,
+Hypertension,bad breath,ear ringing,neck stiffness,black stools,constipation,,
+Hypertension,sensitivity to light,mild fever,chills,eye pain,,,
+Hypertension,sleep problems,palpitations,ear ringing,pelvic pain,post nasal drip,,
+Hypertension,leg swelling,facial pain,calf pain,,,,
+Hypertension,joint pain,frequent urination,irritability,eye redness,,,
+Hypertension,blood in urine,chills,difficulty swallowing,constipation,,,
+Hypertension,nasal congestion,sneezing,joint pain,joint swelling,loss of interest,scaling,blurred vision
+Hypertension,varicose veins,body aches,calf pain,acid reflux,fever,post nasal drip,
+Hypertension,skin bruising,tingling,mild fever,runny nose,,,
+Hypertension,cloudy urine,easy bleeding,runny nose,body aches,calf pain,,
+Hyperthyroidism,pelvic pain,excessive thirst,cough,wheezing,,,
+Hyperthyroidism,pelvic pain,shortness of breath,bloating,sensitivity to sound,runny nose,back pain,
+Hyperthyroidism,appetite changes,night sweats,malaise,,,,
+Hyperthyroidism,calf pain,dry skin,bitter taste,palpitations,sensitivity to light,shortness of breath,
+Hyperthyroidism,cough,vomiting,cold intolerance,fever,blood in urine,sweating,weight gain
+Hyperthyroidism,fatigue,cloudy urine,itchy eyes,restlessness,double vision,malaise,blurred vision
+Hyperthyroidism,sensitivity to light,itchy eyes,puffy eyes,weight loss,cold intolerance,restlessness,abdominal pain
+Hyperthyroidism,weakness,vomiting blood,sore throat,,,,
+Hyperthyroidism,fatigue,memory issues,heat intolerance,weight loss,cold intolerance,facial pain,
+Hyperthyroidism,hair loss,itchy eyes,gas,sensitivity to sound,excessive thirst,high fever,
+Hypothyroidism,chest tightness,sensitivity to light,productive cough,leg swelling,back pain,eye redness,calf pain
+Hypothyroidism,heat intolerance,runny nose,pelvic pain,sweating,diarrhea,,
+Hypothyroidism,easy bleeding,swollen lymph nodes,confusion,black stools,sore throat,high fever,
+Hypothyroidism,cold intolerance,yellowing skin,increased appetite,body aches,heartburn,,
+Hypothyroidism,calf pain,frequent urination,productive cough,,,,
+Hypothyroidism,restlessness,varicose veins,cold intolerance,,,,
+Hypothyroidism,wheezing,facial pain,memory issues,yellowing eyes,calf pain,,
+Hypothyroidism,red patches,ear ringing,puffy eyes,low mood,dry skin,sinus pressure,
+Hypothyroidism,fatigue,palpitations,weight loss,yellowing eyes,increased appetite,chest tightness,
+Hypothyroidism,body aches,dry mouth,increased appetite,nausea,chest tightness,blurred vision,
+Idiopathic Colitis Condition,sleep problems,hives,acid reflux,,,,
+Idiopathic Colitis Condition,facial pain,night sweats,body aches,muscle pain,,,
+Idiopathic Colitis Condition,restlessness,nausea,hoarseness,,,,
+Idiopathic Colitis Condition,sensitivity to sound,cloudy urine,nausea,heat intolerance,diarrhea,easy bleeding,
+Idiopathic Colitis Condition,joint pain,weakness,acid reflux,headache,varicose veins,fatigue,dry mouth
+Idiopathic Colitis Condition,headache,acid reflux,chills,neck stiffness,sensitivity to sound,tingling,
+Idiopathic Colitis Condition,high fever,blood in urine,post nasal drip,hives,,,
+Idiopathic Colitis Condition,lightheadedness,high fever,joint swelling,,,,
+Idiopathic Colitis Condition,lightheadedness,heartburn,sore throat,increased appetite,eye redness,hives,weight loss
+Idiopathic Colitis Condition,neck stiffness,runny nose,difficulty swallowing,appetite changes,low mood,bloating,facial pain
+Idiopathic Cystitis Type A,appetite changes,tearing,excessive thirst,blood in urine,facial pain,fever,fatigue
+Idiopathic Cystitis Type A,cough,neck stiffness,memory issues,tremor,,,
+Idiopathic Cystitis Type A,sweating,blood in urine,chills,,,,
+Idiopathic Cystitis Type A,ear ringing,high fever,sore throat,low mood,tooth pain,diarrhea,pelvic pain
+Idiopathic Cystitis Type A,anxiety,ear pain,low mood,ear ringing,blood in urine,itchy eyes,post nasal drip
+Idiopathic Cystitis Type A,easy bleeding,irritability,runny nose,ear ringing,,,
+Idiopathic Cystitis Type A,dry mouth,weight loss,cloudy urine,nausea after meals,wheezing,black stools,sneezing
+Idiopathic Cystitis Type A,double vision,bad breath,yellowing skin,gas,,,
+Idiopathic Cystitis Type A,nasal congestion,weight gain,post nasal drip,loss of interest,,,
+Idiopathic Cystitis Type A,easy bleeding,bitter taste,severe headache,hives,cloudy urine,shortness of breath,night sweats
+Idiopathic Hepatitis Disorder,itchy skin,ear ringing,numbness,excessive thirst,hearing loss,,
+Idiopathic Hepatitis Disorder,nausea,high fever,sensitivity to light,cloudy urine,acid reflux,,
+Idiopathic Hepatitis Disorder,sweating,malaise,cough,weight loss,red patches,hives,vomiting
+Idiopathic Hepatitis Disorder,sinus pressure,sore throat,tremor,vomiting blood,productive cough,balance issues,constipation
+Idiopathic Hepatitis Disorder,chest pain,chest tightness,post nasal drip,easy bleeding,high fever,eye redness,
+Idiopathic Hepatitis Disorder,nausea after meals,sore eyes,dry cough,,,,
+Idiopathic Hepatitis Disorder,neck stiffness,double vision,mouth ulcers,hair loss,blurred vision,,
+Idiopathic Hepatitis Disorder,anxiety,shortness of breath,excessive thirst,irritability,,,
+Idiopathic Hepatitis Disorder,hearing loss,tremor,constipation,dry skin,anxiety,severe headache,
+Idiopathic Hepatitis Disorder,night sweats,cloudy urine,sore throat,weight loss,increased appetite,,
+Idiopathic Laryngitis Type A,bad breath,tooth pain,excessive thirst,,,,
+Idiopathic Laryngitis Type A,sweating,tooth pain,hair loss,fatigue,night sweats,,
+Idiopathic Laryngitis Type A,hair loss,sore eyes,sneezing,,,,
+Idiopathic Laryngitis Type A,blurred vision,restlessness,vomiting blood,joint pain,,,
+Idiopathic Laryngitis Type A,weakness,varicose veins,double vision,swollen lymph nodes,difficulty swallowing,body aches,severe headache
+Idiopathic Laryngitis Type A,sneezing,red patches,shortness of breath,rash,vomiting blood,,
+Idiopathic Laryngitis Type A,chest pain,cold intolerance,weight loss,high fever,,,
+Idiopathic Laryngitis Type A,sweating,bad breath,leg swelling,productive cough,body aches,,
+Idiopathic Laryngitis Type A,hearing loss,pelvic pain,weight loss,swollen lymph nodes,vomiting,facial pain,productive cough
+Idiopathic Laryngitis Type A,anxiety,weight loss,muscle pain,sneezing,night sweats,,
+Idiopathic Myopathy Disorder,post nasal drip,severe headache,difficulty swallowing,,,,
+Idiopathic Myopathy Disorder,gas,neck stiffness,productive cough,tremor,palpitations,joint swelling,diarrhea
+Idiopathic Myopathy Disorder,gum bleeding,tremor,gas,wheezing,double vision,bloating,
+Idiopathic Myopathy Disorder,ear ringing,sweating,chest tightness,high fever,,,
+Idiopathic Myopathy Disorder,tearing,scaling,hair loss,appetite changes,sweating,,
+Idiopathic Myopathy Disorder,hoarseness,headache,sore eyes,puffy eyes,tearing,sinus pressure,
+Idiopathic Myopathy Disorder,productive cough,itchy skin,facial pain,muscle pain,,,
+Idiopathic Myopathy Disorder,restlessness,high fever,anxiety,balance issues,neck stiffness,nausea,sinus pressure
+Idiopathic Myopathy Disorder,abdominal pain,cough,excessive thirst,mild fever,,,
+Idiopathic Myopathy Disorder,chest tightness,joint swelling,weight loss,,,,
+Idiopathic Myopathy Type B,sore eyes,pelvic pain,severe headache,easy bleeding,,,
+Idiopathic Myopathy Type B,swollen lymph nodes,calf pain,cold intolerance,mouth ulcers,eye redness,ear pain,
+Idiopathic Myopathy Type B,headache,cold intolerance,tearing,,,,
+Idiopathic Myopathy Type B,diarrhea,weakness,varicose veins,nausea after meals,muscle pain,tingling,wheezing
+Idiopathic Myopathy Type B,dry cough,sore throat,bad breath,nasal congestion,,,
+Idiopathic Myopathy Type B,dry cough,bloating,gas,weakness,body aches,rash,high fever
+Idiopathic Myopathy Type B,sleep problems,irritability,diarrhea,confusion,weakness,sinus pressure,
+Idiopathic Myopathy Type B,ear pain,itchy eyes,burning urination,sweating,muscle pain,,
+Idiopathic Myopathy Type B,red patches,cold intolerance,cloudy urine,shortness of breath,anxiety,,
+Idiopathic Myopathy Type B,difficulty swallowing,hives,double vision,mouth ulcers,numbness,,
+Idiopathic Nephropathy Syndrome,acid reflux,burning urination,excessive thirst,,,,
+Idiopathic Nephropathy Syndrome,pelvic pain,productive cough,palpitations,red patches,constipation,blood in urine,
+Idiopathic Nephropathy Syndrome,bad breath,vomiting,high fever,,,,
+Idiopathic Nephropathy Syndrome,yellowing skin,vomiting,weight gain,malaise,puffy eyes,,
+Idiopathic Nephropathy Syndrome,abdominal pain,itchy eyes,fatigue,,,,
+Idiopathic Nephropathy Syndrome,numbness,body aches,tearing,back pain,chills,chest tightness,
+Idiopathic Nephropathy Syndrome,vomiting,sweating,body aches,ear pain,joint pain,burning urination,
+Idiopathic Nephropathy Syndrome,dry skin,wheezing,increased appetite,,,,
+Idiopathic Nephropathy Syndrome,red patches,varicose veins,dizziness,sweating,mild fever,,
+Idiopathic Nephropathy Syndrome,itchy eyes,headache,calf pain,rash,increased appetite,,
+Idiopathic Pharyngitis Disorder,loss of interest,varicose veins,nausea after meals,heartburn,,,
+Idiopathic Pharyngitis Disorder,chest pain,dizziness,appetite changes,dry skin,,,
+Idiopathic Pharyngitis Disorder,heat intolerance,yellowing skin,varicose veins,back pain,fatigue,productive cough,
+Idiopathic Pharyngitis Disorder,hives,blurred vision,rash,chest tightness,fatigue,cough,
+Idiopathic Pharyngitis Disorder,cold intolerance,chills,joint pain,ear pain,tingling,,
+Idiopathic Pharyngitis Disorder,cough,yellowing skin,abdominal pain,scaling,cold intolerance,tremor,dry cough
+Idiopathic Pharyngitis Disorder,palpitations,tingling,anxiety,pelvic pain,numbness,gas,
+Idiopathic Pharyngitis Disorder,vomiting,blurred vision,eye pain,anxiety,hoarseness,puffy eyes,irritability
+Idiopathic Pharyngitis Disorder,mild fever,abdominal pain,weight loss,night sweats,vomiting blood,,
+Idiopathic Pharyngitis Disorder,weakness,yellowing skin,tingling,sensitivity to sound,burning urination,,
+Idiopathic Pneumonitis Type A,sleep problems,ear pain,skin bruising,,,,
+Idiopathic Pneumonitis Type A,mild fever,nausea after meals,blurred vision,,,,
+Idiopathic Pneumonitis Type A,cold intolerance,wheezing,sore throat,blood in urine,sneezing,,
+Idiopathic Pneumonitis Type A,headache,heartburn,post nasal drip,weight loss,,,
+Idiopathic Pneumonitis Type A,calf pain,leg swelling,hives,sneezing,,,
+Idiopathic Pneumonitis Type A,tremor,nausea after meals,frequent urination,blurred vision,gum bleeding,,
+Idiopathic Pneumonitis Type A,joint swelling,tingling,itchy skin,nasal congestion,,,
+Idiopathic Pneumonitis Type A,blurred vision,hives,gum bleeding,constipation,pelvic pain,blood in urine,
+Idiopathic Pneumonitis Type A,fatigue,itchy skin,cough,runny nose,chest pain,loss of interest,pelvic pain
+Idiopathic Pneumonitis Type A,blood in urine,itchy skin,bloating,sneezing,easy bleeding,yellowing eyes,rash
+Idiopathic Rhinitis Condition,sneezing,joint swelling,excessive thirst,bad breath,bloating,,
+Idiopathic Rhinitis Condition,joint swelling,joint pain,high fever,,,,
+Idiopathic Rhinitis Condition,pelvic pain,memory issues,dry mouth,dry skin,bloating,joint pain,
+Idiopathic Rhinitis Condition,runny nose,increased appetite,shortness of breath,,,,
+Idiopathic Rhinitis Condition,bad breath,hives,rash,eye redness,runny nose,sensitivity to sound,
+Idiopathic Rhinitis Condition,neck stiffness,ear pain,weight loss,sore throat,confusion,constipation,
+Idiopathic Rhinitis Condition,ear pain,productive cough,hives,acid reflux,heartburn,anxiety,post nasal drip
+Idiopathic Rhinitis Condition,rash,sweating,weight loss,mild fever,irritability,nasal congestion,
+Idiopathic Rhinitis Condition,gum bleeding,productive cough,rash,hearing loss,excessive thirst,burning urination,acid reflux
+Idiopathic Rhinitis Condition,skin bruising,rash,constipation,,,,
+Idiopathic Rhinitis Disorder,difficulty swallowing,palpitations,pelvic pain,,,,
+Idiopathic Rhinitis Disorder,sneezing,sore eyes,leg swelling,bloating,runny nose,chest tightness,
+Idiopathic Rhinitis Disorder,anxiety,confusion,cloudy urine,rash,weight loss,itchy eyes,
+Idiopathic Rhinitis Disorder,mouth ulcers,diarrhea,memory issues,sneezing,bad breath,abdominal pain,
+Idiopathic Rhinitis Disorder,wheezing,sneezing,rash,malaise,joint swelling,ear ringing,
+Idiopathic Rhinitis Disorder,heat intolerance,leg swelling,restlessness,vomiting,tingling,sore eyes,
+Idiopathic Rhinitis Disorder,rash,joint swelling,high fever,eye redness,,,
+Idiopathic Rhinitis Disorder,ear ringing,palpitations,tearing,,,,
+Idiopathic Rhinitis Disorder,itchy skin,vomiting,frequent urination,,,,
+Idiopathic Rhinitis Disorder,anxiety,eye pain,cough,gum bleeding,dry cough,double vision,
+Idiopathic Rhinitis Type A,tremor,sneezing,rash,hoarseness,swollen lymph nodes,,
+Idiopathic Rhinitis Type A,weight gain,sleep problems,pelvic pain,restlessness,severe headache,sensitivity to sound,
+Idiopathic Rhinitis Type A,neck stiffness,easy bleeding,runny nose,pelvic pain,,,
+Idiopathic Rhinitis Type A,confusion,chills,joint pain,shortness of breath,,,
+Idiopathic Rhinitis Type A,eye redness,difficulty swallowing,bad breath,anxiety,swollen lymph nodes,headache,
+Idiopathic Rhinitis Type A,confusion,sore eyes,joint pain,sinus pressure,,,
+Idiopathic Rhinitis Type A,hives,neck stiffness,burning urination,dizziness,ear pain,,
+Idiopathic Rhinitis Type A,severe headache,scaling,runny nose,lightheadedness,tingling,,
+Idiopathic Rhinitis Type A,nausea,blurred vision,bad breath,vomiting blood,shortness of breath,weight gain,runny nose
+Idiopathic Rhinitis Type A,sensitivity to sound,nausea,sore eyes,,,,
+Idiopathic Rhinitis Type B,sleep problems,back pain,burning urination,,,,
+Idiopathic Rhinitis Type B,sweating,tooth pain,chills,,,,
+Idiopathic Rhinitis Type B,rash,sensitivity to light,itchy eyes,sweating,chest tightness,,
+Idiopathic Rhinitis Type B,fever,chest pain,sneezing,hives,heat intolerance,,
+Idiopathic Rhinitis Type B,dry mouth,skin bruising,frequent urination,,,,
+Idiopathic Rhinitis Type B,cold intolerance,ear ringing,red patches,hives,numbness,dry cough,sensitivity to light
+Idiopathic Rhinitis Type B,hives,dizziness,sinus pressure,heat intolerance,high fever,itchy eyes,sore throat
+Idiopathic Rhinitis Type B,vomiting blood,hives,sensitivity to light,rash,joint pain,,
+Idiopathic Rhinitis Type B,bloating,fatigue,wheezing,,,,
+Idiopathic Rhinitis Type B,hives,hearing loss,back pain,varicose veins,,,
+Inflammatory Arthropathy Type B,tooth pain,balance issues,nausea,puffy eyes,,,
+Inflammatory Arthropathy Type B,wheezing,hearing loss,tearing,post nasal drip,sweating,productive cough,ear ringing
+Inflammatory Arthropathy Type B,abdominal pain,ear pain,leg swelling,varicose veins,productive cough,,
+Inflammatory Arthropathy Type B,neck stiffness,tingling,muscle pain,mouth ulcers,heartburn,eye pain,
+Inflammatory Arthropathy Type B,sensitivity to sound,tearing,black stools,leg swelling,gas,puffy eyes,
+Inflammatory Arthropathy Type B,joint swelling,lightheadedness,cough,itchy skin,,,
+Inflammatory Arthropathy Type B,joint swelling,scaling,chest tightness,anxiety,sinus pressure,,
+Inflammatory Arthropathy Type B,dry cough,sneezing,easy bleeding,heartburn,joint pain,red patches,sore throat
+Inflammatory Arthropathy Type B,nausea,fatigue,back pain,numbness,burning urination,,
+Inflammatory Arthropathy Type B,malaise,abdominal pain,facial pain,dizziness,scaling,,
+Inflammatory Bronchitis Disorder,nasal congestion,tooth pain,palpitations,loss of interest,nausea after meals,facial pain,dry mouth
+Inflammatory Bronchitis Disorder,rash,runny nose,lightheadedness,difficulty swallowing,eye redness,nasal congestion,sore throat
+Inflammatory Bronchitis Disorder,irritability,chest pain,hoarseness,high fever,blood in urine,,
+Inflammatory Bronchitis Disorder,tingling,itchy skin,hoarseness,frequent urination,memory issues,nausea,
+Inflammatory Bronchitis Disorder,sinus pressure,swollen lymph nodes,nasal congestion,palpitations,yellowing skin,red patches,weight gain
+Inflammatory Bronchitis Disorder,sneezing,chest pain,calf pain,runny nose,chest tightness,red patches,
+Inflammatory Bronchitis Disorder,calf pain,cough,joint swelling,shortness of breath,weight gain,gum bleeding,weight loss
+Inflammatory Bronchitis Disorder,sore throat,burning urination,gas,ear pain,low mood,calf pain,excessive thirst
+Inflammatory Bronchitis Disorder,easy bleeding,joint swelling,skin bruising,chest pain,nausea after meals,,
+Inflammatory Bronchitis Disorder,weakness,easy bleeding,ear pain,,,,
+Inflammatory Cardiomyopathy Type A,sinus pressure,itchy eyes,burning urination,fatigue,,,
+Inflammatory Cardiomyopathy Type A,hearing loss,malaise,low mood,,,,
+Inflammatory Cardiomyopathy Type A,sensitivity to sound,increased appetite,puffy eyes,mouth ulcers,scaling,,
+Inflammatory Cardiomyopathy Type A,nausea after meals,scaling,palpitations,chest pain,red patches,bloating,muscle pain
+Inflammatory Cardiomyopathy Type A,headache,difficulty swallowing,hair loss,loss of interest,weight gain,swollen lymph nodes,rash
+Inflammatory Cardiomyopathy Type A,sore throat,post nasal drip,low mood,,,,
+Inflammatory Cardiomyopathy Type A,low mood,calf pain,loss of interest,confusion,nausea after meals,,
+Inflammatory Cardiomyopathy Type A,runny nose,weight gain,joint swelling,red patches,itchy eyes,anxiety,night sweats
+Inflammatory Cardiomyopathy Type A,cloudy urine,anxiety,severe headache,dry cough,productive cough,tearing,high fever
+Inflammatory Cardiomyopathy Type A,muscle pain,hair loss,bad breath,sore throat,anxiety,high fever,hearing loss
+Inflammatory Conjunctivitis Type A,excessive thirst,dry cough,blurred vision,blood in urine,cold intolerance,chest tightness,ear pain
+Inflammatory Conjunctivitis Type A,chest tightness,weakness,palpitations,,,,
+Inflammatory Conjunctivitis Type A,nasal congestion,eye pain,anxiety,,,,
+Inflammatory Conjunctivitis Type A,ear ringing,blood in urine,chest pain,,,,
+Inflammatory Conjunctivitis Type A,dry cough,vomiting blood,tingling,bad breath,dizziness,,
+Inflammatory Conjunctivitis Type A,mild fever,irritability,scaling,frequent urination,blurred vision,balance issues,hoarseness
+Inflammatory Conjunctivitis Type A,balance issues,appetite changes,nausea after meals,varicose veins,acid reflux,loss of interest,
+Inflammatory Conjunctivitis Type A,palpitations,dizziness,loss of interest,severe headache,easy bleeding,headache,black stools
+Inflammatory Conjunctivitis Type A,constipation,weight loss,frequent urination,yellowing eyes,sensitivity to light,leg swelling,hearing loss
+Inflammatory Conjunctivitis Type A,high fever,abdominal pain,increased appetite,sneezing,ear pain,wheezing,acid reflux
+Inflammatory Cystitis Type B,dizziness,cough,pelvic pain,yellowing skin,sleep problems,cloudy urine,
+Inflammatory Cystitis Type B,double vision,calf pain,joint swelling,bitter taste,blood in urine,post nasal drip,sneezing
+Inflammatory Cystitis Type B,yellowing skin,sweating,cloudy urine,itchy eyes,sensitivity to sound,swollen lymph nodes,vomiting blood
+Inflammatory Cystitis Type B,wheezing,pelvic pain,difficulty swallowing,nausea after meals,dry skin,,
+Inflammatory Cystitis Type B,heat intolerance,mild fever,acid reflux,pelvic pain,,,
+Inflammatory Cystitis Type B,mouth ulcers,abdominal pain,anxiety,,,,
+Inflammatory Cystitis Type B,gum bleeding,tingling,pelvic pain,runny nose,,,
+Inflammatory Cystitis Type B,bloating,swollen lymph nodes,nausea after meals,joint pain,tingling,severe headache,headache
+Inflammatory Cystitis Type B,eye pain,shortness of breath,skin bruising,,,,
+Inflammatory Cystitis Type B,fever,sleep problems,severe headache,yellowing eyes,blurred vision,,
+Inflammatory Encephalopathy Syndrome,vomiting,heat intolerance,difficulty swallowing,anxiety,ear pain,,
+Inflammatory Encephalopathy Syndrome,confusion,skin bruising,night sweats,shortness of breath,dizziness,,
+Inflammatory Encephalopathy Syndrome,weight loss,back pain,itchy skin,rash,nausea,abdominal pain,
+Inflammatory Encephalopathy Syndrome,burning urination,ear pain,joint swelling,confusion,difficulty swallowing,sensitivity to light,
+Inflammatory Encephalopathy Syndrome,memory issues,bitter taste,chest tightness,black stools,dry skin,muscle pain,dizziness
+Inflammatory Encephalopathy Syndrome,runny nose,dry mouth,sore throat,anxiety,weight loss,palpitations,nausea
+Inflammatory Encephalopathy Syndrome,tearing,abdominal pain,heartburn,pelvic pain,numbness,sore throat,excessive thirst
+Inflammatory Encephalopathy Syndrome,dry mouth,post nasal drip,increased appetite,frequent urination,sensitivity to sound,tingling,
+Inflammatory Encephalopathy Syndrome,bad breath,tremor,lightheadedness,eye pain,,,
+Inflammatory Encephalopathy Syndrome,constipation,bloating,mouth ulcers,anxiety,sensitivity to light,wheezing,
+Inflammatory Gastritis Condition,weakness,tremor,chills,ear pain,appetite changes,muscle pain,
+Inflammatory Gastritis Condition,heat intolerance,shortness of breath,malaise,,,,
+Inflammatory Gastritis Condition,sneezing,constipation,heat intolerance,weight gain,skin bruising,,
+Inflammatory Gastritis Condition,irritability,constipation,back pain,mouth ulcers,hearing loss,,
+Inflammatory Gastritis Condition,muscle pain,loss of interest,balance issues,,,,
+Inflammatory Gastritis Condition,varicose veins,eye redness,tearing,,,,
+Inflammatory Gastritis Condition,sensitivity to light,appetite changes,shortness of breath,,,,
+Inflammatory Gastritis Condition,double vision,muscle pain,appetite changes,,,,
+Inflammatory Gastritis Condition,leg swelling,dizziness,facial pain,,,,
+Inflammatory Gastritis Condition,mouth ulcers,frequent urination,sweating,,,,
+Inflammatory Laryngitis Syndrome,acid reflux,gum bleeding,shortness of breath,tearing,nasal congestion,eye redness,vomiting blood
+Inflammatory Laryngitis Syndrome,hives,eye pain,confusion,,,,
+Inflammatory Laryngitis Syndrome,acid reflux,puffy eyes,mild fever,,,,
+Inflammatory Laryngitis Syndrome,tooth pain,burning urination,itchy skin,fatigue,,,
+Inflammatory Laryngitis Syndrome,rash,heat intolerance,dizziness,sinus pressure,balance issues,excessive thirst,
+Inflammatory Laryngitis Syndrome,joint pain,night sweats,fatigue,mild fever,lightheadedness,calf pain,
+Inflammatory Laryngitis Syndrome,easy bleeding,fatigue,gas,abdominal pain,mouth ulcers,post nasal drip,
+Inflammatory Laryngitis Syndrome,dizziness,sleep problems,low mood,,,,
+Inflammatory Laryngitis Syndrome,hearing loss,confusion,constipation,,,,
+Inflammatory Laryngitis Syndrome,severe headache,eye redness,numbness,post nasal drip,,,
+Inflammatory Myopathy Type B,mouth ulcers,eye pain,memory issues,weight loss,nasal congestion,headache,
+Inflammatory Myopathy Type B,blurred vision,swollen lymph nodes,tremor,itchy eyes,,,
+Inflammatory Myopathy Type B,nausea after meals,post nasal drip,hives,,,,
+Inflammatory Myopathy Type B,dizziness,restlessness,weight gain,eye redness,,,
+Inflammatory Myopathy Type B,constipation,cold intolerance,yellowing eyes,frequent urination,bitter taste,appetite changes,
+Inflammatory Myopathy Type B,chest pain,high fever,nausea after meals,,,,
+Inflammatory Myopathy Type B,back pain,appetite changes,cough,cold intolerance,tingling,,
+Inflammatory Myopathy Type B,facial pain,low mood,cloudy urine,anxiety,,,
+Inflammatory Myopathy Type B,tremor,anxiety,palpitations,gas,severe headache,,
+Inflammatory Myopathy Type B,eye redness,cough,hoarseness,,,,
+Inflammatory Neuropathy Disorder,sinus pressure,numbness,vomiting blood,wheezing,yellowing skin,,
+Inflammatory Neuropathy Disorder,tearing,bitter taste,cloudy urine,varicose veins,severe headache,constipation,
+Inflammatory Neuropathy Disorder,puffy eyes,excessive thirst,heartburn,numbness,tremor,sensitivity to sound,
+Inflammatory Neuropathy Disorder,confusion,low mood,severe headache,facial pain,bad breath,sinus pressure,tingling
+Inflammatory Neuropathy Disorder,weight loss,tearing,cough,bloating,increased appetite,palpitations,bitter taste
+Inflammatory Neuropathy Disorder,hair loss,tingling,scaling,frequent urination,joint swelling,confusion,rash
+Inflammatory Neuropathy Disorder,puffy eyes,restlessness,itchy eyes,dry cough,headache,varicose veins,muscle pain
+Inflammatory Neuropathy Disorder,cough,tingling,high fever,,,,
+Inflammatory Neuropathy Disorder,headache,ear ringing,tingling,mild fever,,,
+Inflammatory Neuropathy Disorder,double vision,blood in urine,sensitivity to light,ear ringing,leg swelling,,
+Inflammatory Pneumonitis Condition,nasal congestion,irritability,palpitations,heartburn,,,
+Inflammatory Pneumonitis Condition,hives,gas,lightheadedness,dry mouth,anxiety,irritability,
+Inflammatory Pneumonitis Condition,pelvic pain,frequent urination,bloating,sore throat,lightheadedness,,
+Inflammatory Pneumonitis Condition,sinus pressure,vomiting blood,blurred vision,,,,
+Inflammatory Pneumonitis Condition,frequent urination,mouth ulcers,facial pain,,,,
+Inflammatory Pneumonitis Condition,double vision,severe headache,shortness of breath,sore throat,cold intolerance,,
+Inflammatory Pneumonitis Condition,yellowing skin,yellowing eyes,sensitivity to sound,scaling,tooth pain,abdominal pain,ear ringing
+Inflammatory Pneumonitis Condition,sinus pressure,hearing loss,heartburn,nasal congestion,puffy eyes,,
+Inflammatory Pneumonitis Condition,post nasal drip,yellowing eyes,weight gain,sore throat,cough,runny nose,
+Inflammatory Pneumonitis Condition,itchy skin,low mood,skin bruising,shortness of breath,,,
+Inflammatory Rhinitis Type A,frequent urination,bloating,sneezing,hives,vomiting blood,heat intolerance,
+Inflammatory Rhinitis Type A,increased appetite,memory issues,hair loss,muscle pain,calf pain,vomiting blood,
+Inflammatory Rhinitis Type A,itchy skin,pelvic pain,gas,,,,
+Inflammatory Rhinitis Type A,hives,rash,hearing loss,severe headache,,,
+Inflammatory Rhinitis Type A,eye pain,muscle pain,memory issues,appetite changes,chest tightness,wheezing,yellowing skin
+Inflammatory Rhinitis Type A,night sweats,nasal congestion,nausea,sore throat,wheezing,cough,headache
+Inflammatory Rhinitis Type A,hearing loss,itchy eyes,facial pain,weight gain,palpitations,excessive thirst,cloudy urine
+Inflammatory Rhinitis Type A,confusion,sneezing,muscle pain,anxiety,diarrhea,tremor,hearing loss
+Inflammatory Rhinitis Type A,dry cough,pelvic pain,bitter taste,balance issues,,,
+Inflammatory Rhinitis Type A,acid reflux,fever,tooth pain,heat intolerance,yellowing eyes,chest pain,hives
+Inflammatory Urticaria Disorder,heartburn,tingling,diarrhea,,,,
+Inflammatory Urticaria Disorder,eye redness,sleep problems,pelvic pain,chills,,,
+Inflammatory Urticaria Disorder,vomiting,mouth ulcers,itchy skin,puffy eyes,ear pain,abdominal pain,chest tightness
+Inflammatory Urticaria Disorder,sleep problems,nasal congestion,dry mouth,,,,
+Inflammatory Urticaria Disorder,tooth pain,sweating,increased appetite,mild fever,restlessness,,
+Inflammatory Urticaria Disorder,numbness,tremor,frequent urination,sneezing,sensitivity to light,,
+Inflammatory Urticaria Disorder,nausea after meals,skin bruising,cold intolerance,dry skin,tingling,restlessness,
+Inflammatory Urticaria Disorder,hearing loss,pelvic pain,rash,blood in urine,puffy eyes,back pain,
+Inflammatory Urticaria Disorder,ear ringing,night sweats,eye pain,tremor,,,
+Inflammatory Urticaria Disorder,tooth pain,high fever,runny nose,burning urination,,,
+Influenza,black stools,body aches,sensitivity to light,eye redness,hives,,
+Influenza,constipation,back pain,anxiety,neck stiffness,pelvic pain,,
+Influenza,gas,runny nose,sweating,gum bleeding,acid reflux,body aches,
+Influenza,eye pain,runny nose,irritability,bitter taste,,,
+Influenza,night sweats,puffy eyes,heartburn,hoarseness,dry mouth,chest tightness,sore eyes
+Influenza,blood in urine,ear ringing,lightheadedness,hair loss,bitter taste,sensitivity to sound,pelvic pain
+Influenza,heat intolerance,cloudy urine,rash,tingling,,,
+Influenza,cough,productive cough,sneezing,sinus pressure,nausea,puffy eyes,tooth pain
+Influenza,post nasal drip,heat intolerance,mouth ulcers,bad breath,frequent urination,constipation,
+Influenza,frequent urination,dizziness,bloating,heat intolerance,,,
+Irritable Bowel Syndrome,eye redness,confusion,palpitations,,,,
+Irritable Bowel Syndrome,weight gain,blood in urine,sleep problems,night sweats,,,
+Irritable Bowel Syndrome,back pain,joint pain,skin bruising,eye pain,,,
+Irritable Bowel Syndrome,nausea,vomiting blood,gum bleeding,heartburn,,,
+Irritable Bowel Syndrome,cough,fever,cloudy urine,hearing loss,,,
+Irritable Bowel Syndrome,acid reflux,diarrhea,difficulty swallowing,numbness,ear ringing,,
+Irritable Bowel Syndrome,frequent urination,bitter taste,diarrhea,excessive thirst,nasal congestion,yellowing eyes,blurred vision
+Irritable Bowel Syndrome,severe headache,varicose veins,low mood,dizziness,bloating,eye pain,nausea after meals
+Irritable Bowel Syndrome,palpitations,wheezing,post nasal drip,eye pain,nasal congestion,tearing,
+Irritable Bowel Syndrome,wheezing,night sweats,bitter taste,acid reflux,tremor,,
+Ischemic Cardiomyopathy Syndrome,gas,neck stiffness,difficulty swallowing,mild fever,yellowing eyes,diarrhea,
+Ischemic Cardiomyopathy Syndrome,scaling,calf pain,dizziness,heat intolerance,dry cough,black stools,chest pain
+Ischemic Cardiomyopathy Syndrome,easy bleeding,chest pain,diarrhea,back pain,varicose veins,nasal congestion,
+Ischemic Cardiomyopathy Syndrome,red patches,eye redness,dry skin,neck stiffness,sensitivity to light,joint swelling,
+Ischemic Cardiomyopathy Syndrome,night sweats,ear ringing,anxiety,sneezing,fatigue,dizziness,
+Ischemic Cardiomyopathy Syndrome,balance issues,tremor,yellowing eyes,severe headache,palpitations,diarrhea,sore throat
+Ischemic Cardiomyopathy Syndrome,eye redness,high fever,abdominal pain,sweating,black stools,constipation,neck stiffness
+Ischemic Cardiomyopathy Syndrome,vomiting,calf pain,cloudy urine,loss of interest,,,
+Ischemic Cardiomyopathy Syndrome,dizziness,black stools,rash,eye redness,,,
+Ischemic Cardiomyopathy Syndrome,double vision,cloudy urine,dry mouth,excessive thirst,,,
+Ischemic Cardiomyopathy Type B,weight loss,constipation,sore eyes,irritability,vomiting blood,fatigue,
+Ischemic Cardiomyopathy Type B,chills,high fever,joint swelling,restlessness,sensitivity to light,sinus pressure,
+Ischemic Cardiomyopathy Type B,anxiety,gas,sore eyes,runny nose,varicose veins,mild fever,
+Ischemic Cardiomyopathy Type B,loss of interest,cloudy urine,gas,excessive thirst,,,
+Ischemic Cardiomyopathy Type B,frequent urination,muscle pain,black stools,chest pain,itchy eyes,,
+Ischemic Cardiomyopathy Type B,tremor,abdominal pain,sore eyes,puffy eyes,,,
+Ischemic Cardiomyopathy Type B,itchy skin,varicose veins,vomiting blood,weight loss,fatigue,,
+Ischemic Cardiomyopathy Type B,excessive thirst,yellowing eyes,black stools,swollen lymph nodes,yellowing skin,calf pain,
+Ischemic Cardiomyopathy Type B,chest tightness,scaling,weight gain,sensitivity to light,red patches,fatigue,pelvic pain
+Ischemic Cardiomyopathy Type B,pelvic pain,neck stiffness,varicose veins,red patches,dizziness,,
+Ischemic Colitis Condition,vomiting,excessive thirst,numbness,,,,
+Ischemic Colitis Condition,palpitations,nausea,cough,,,,
+Ischemic Colitis Condition,vomiting blood,blurred vision,cough,loss of interest,nausea after meals,burning urination,
+Ischemic Colitis Condition,scaling,nasal congestion,vomiting,,,,
+Ischemic Colitis Condition,pelvic pain,weight loss,bad breath,tremor,sweating,calf pain,
+Ischemic Colitis Condition,cough,dry cough,weight loss,nausea,facial pain,double vision,
+Ischemic Colitis Condition,red patches,vomiting,sore eyes,black stools,joint swelling,scaling,
+Ischemic Colitis Condition,diarrhea,cloudy urine,restlessness,palpitations,,,
+Ischemic Colitis Condition,yellowing eyes,shortness of breath,abdominal pain,,,,
+Ischemic Colitis Condition,scaling,gas,gum bleeding,,,,
+Ischemic Gastritis Type B,puffy eyes,calf pain,eye redness,palpitations,cloudy urine,,
+Ischemic Gastritis Type B,hoarseness,bloating,loss of interest,constipation,,,
+Ischemic Gastritis Type B,appetite changes,chills,runny nose,diarrhea,,,
+Ischemic Gastritis Type B,headache,varicose veins,bloating,nausea,bad breath,balance issues,
+Ischemic Gastritis Type B,diarrhea,excessive thirst,memory issues,,,,
+Ischemic Gastritis Type B,high fever,runny nose,abdominal pain,difficulty swallowing,weakness,nausea after meals,
+Ischemic Gastritis Type B,bitter taste,itchy eyes,abdominal pain,,,,
+Ischemic Gastritis Type B,irritability,weight gain,diarrhea,high fever,restlessness,mild fever,ear ringing
+Ischemic Gastritis Type B,yellowing skin,shortness of breath,vomiting,nasal congestion,excessive thirst,,
+Ischemic Gastritis Type B,weight loss,sweating,sensitivity to sound,,,,
+Ischemic Gastrointestinal Complex,heartburn,pelvic pain,puffy eyes,,,,
+Ischemic Gastrointestinal Complex,acid reflux,blurred vision,joint pain,weakness,,,
+Ischemic Gastrointestinal Complex,eye pain,mouth ulcers,nausea after meals,heartburn,,,
+Ischemic Gastrointestinal Complex,nausea,abdominal pain,nasal congestion,vomiting blood,dry skin,mouth ulcers,
+Ischemic Gastrointestinal Complex,weight loss,puffy eyes,nausea after meals,,,,
+Ischemic Gastrointestinal Complex,mild fever,fever,mouth ulcers,bad breath,,,
+Ischemic Gastrointestinal Complex,vomiting,vomiting blood,heartburn,nausea,numbness,bitter taste,
+Ischemic Gastrointestinal Complex,dizziness,chills,blurred vision,itchy eyes,low mood,sweating,
+Ischemic Gastrointestinal Complex,acid reflux,increased appetite,bloating,sneezing,yellowing skin,wheezing,heat intolerance
+Ischemic Gastrointestinal Complex,weakness,heat intolerance,itchy skin,constipation,burning urination,vomiting,
+Ischemic Rhinitis Type B,body aches,yellowing skin,appetite changes,,,,
+Ischemic Rhinitis Type B,tingling,scaling,dizziness,ear pain,itchy eyes,,
+Ischemic Rhinitis Type B,post nasal drip,varicose veins,neck stiffness,,,,
+Ischemic Rhinitis Type B,blood in urine,rash,sweating,vomiting,scaling,mild fever,
+Ischemic Rhinitis Type B,headache,red patches,runny nose,hair loss,neck stiffness,,
+Ischemic Rhinitis Type B,weight loss,hives,double vision,dry skin,eye pain,body aches,gas
+Ischemic Rhinitis Type B,vomiting,runny nose,burning urination,gum bleeding,sneezing,weight gain,low mood
+Ischemic Rhinitis Type B,facial pain,muscle pain,constipation,,,,
+Ischemic Rhinitis Type B,wheezing,facial pain,hair loss,productive cough,shortness of breath,joint swelling,
+Ischemic Rhinitis Type B,muscle pain,body aches,acid reflux,sore eyes,fatigue,skin bruising,eye pain
+Ischemic Sinusitis Condition,itchy eyes,high fever,muscle pain,chest pain,,,
+Ischemic Sinusitis Condition,mouth ulcers,easy bleeding,yellowing eyes,,,,
+Ischemic Sinusitis Condition,dry mouth,sore throat,malaise,,,,
+Ischemic Sinusitis Condition,itchy eyes,productive cough,frequent urination,yellowing eyes,,,
+Ischemic Sinusitis Condition,chest tightness,rash,sore throat,vomiting blood,diarrhea,,
+Ischemic Sinusitis Condition,varicose veins,sensitivity to light,sore throat,,,,
+Ischemic Sinusitis Condition,ear ringing,skin bruising,tremor,chest tightness,anxiety,hair loss,
+Ischemic Sinusitis Condition,palpitations,yellowing eyes,runny nose,gas,joint pain,dry mouth,
+Ischemic Sinusitis Condition,productive cough,lightheadedness,blood in urine,eye pain,,,
+Ischemic Sinusitis Condition,sweating,bad breath,vomiting blood,easy bleeding,neck stiffness,malaise,heat intolerance
+Ischemic Sinusitis Disorder,ear pain,chest pain,diarrhea,scaling,restlessness,abdominal pain,
+Ischemic Sinusitis Disorder,blood in urine,severe headache,sweating,frequent urination,yellowing eyes,numbness,chills
+Ischemic Sinusitis Disorder,blood in urine,wheezing,cold intolerance,,,,
+Ischemic Sinusitis Disorder,body aches,joint swelling,facial pain,,,,
+Ischemic Sinusitis Disorder,weight loss,nasal congestion,hair loss,appetite changes,dizziness,itchy eyes,
+Ischemic Sinusitis Disorder,weight gain,neck stiffness,frequent urination,post nasal drip,shortness of breath,nausea after meals,sensitivity to light
+Ischemic Sinusitis Disorder,dry skin,night sweats,frequent urination,body aches,black stools,itchy skin,
+Ischemic Sinusitis Disorder,diarrhea,mild fever,yellowing eyes,increased appetite,post nasal drip,bloating,mouth ulcers
+Ischemic Sinusitis Disorder,irritability,neck stiffness,heartburn,malaise,blood in urine,balance issues,
+Ischemic Sinusitis Disorder,cold intolerance,skin bruising,anxiety,low mood,leg swelling,sleep problems,increased appetite
+Laryngitis,sneezing,leg swelling,skin bruising,neck stiffness,restlessness,confusion,nausea after meals
+Laryngitis,cold intolerance,mouth ulcers,cloudy urine,,,,
+Laryngitis,high fever,excessive thirst,back pain,mild fever,numbness,bloating,dry cough
+Laryngitis,black stools,calf pain,excessive thirst,,,,
+Laryngitis,cloudy urine,wheezing,night sweats,double vision,back pain,vomiting blood,tingling
+Laryngitis,night sweats,heat intolerance,memory issues,productive cough,joint pain,,
+Laryngitis,muscle pain,itchy skin,post nasal drip,numbness,back pain,,
+Laryngitis,cold intolerance,easy bleeding,sneezing,,,,
+Laryngitis,mouth ulcers,cough,fever,burning urination,,,
+Laryngitis,hearing loss,loss of interest,dry cough,night sweats,chest tightness,hoarseness,weakness
+Major Depression,vomiting blood,chest pain,cough,nausea,dry skin,nausea after meals,
+Major Depression,puffy eyes,low mood,neck stiffness,itchy eyes,,,
+Major Depression,hearing loss,chest tightness,yellowing skin,heat intolerance,,,
+Major Depression,weight loss,dizziness,dry skin,,,,
+Major Depression,blurred vision,loss of interest,balance issues,neck stiffness,frequent urination,eye redness,dry skin
+Major Depression,dry skin,blood in urine,wheezing,diarrhea,,,
+Major Depression,sensitivity to sound,body aches,joint swelling,,,,
+Major Depression,mild fever,sinus pressure,bloating,facial pain,malaise,,
+Major Depression,loss of interest,muscle pain,tooth pain,chills,weakness,,
+Major Depression,cold intolerance,sinus pressure,palpitations,severe headache,lightheadedness,tingling,
+Metabolic Arthropathy Disorder,high fever,chest pain,acid reflux,itchy skin,cold intolerance,chest tightness,
+Metabolic Arthropathy Disorder,loss of interest,dry skin,weakness,nausea,fatigue,severe headache,
+Metabolic Arthropathy Disorder,hair loss,heat intolerance,headache,facial pain,hoarseness,ear pain,weight loss
+Metabolic Arthropathy Disorder,weight gain,tearing,shortness of breath,excessive thirst,sore throat,weight loss,frequent urination
+Metabolic Arthropathy Disorder,sweating,nasal congestion,bloating,dry cough,blurred vision,,
+Metabolic Arthropathy Disorder,balance issues,runny nose,leg swelling,hives,tooth pain,weight loss,gas
+Metabolic Arthropathy Disorder,weight gain,chest pain,hives,numbness,night sweats,itchy eyes,burning urination
+Metabolic Arthropathy Disorder,mouth ulcers,vomiting blood,runny nose,,,,
+Metabolic Arthropathy Disorder,productive cough,scaling,double vision,restlessness,weight loss,sleep problems,
+Metabolic Arthropathy Disorder,pelvic pain,bad breath,heartburn,cold intolerance,weight gain,scaling,tremor
+Metabolic Conjunctivitis Condition,bloating,sore throat,irritability,weight loss,,,
+Metabolic Conjunctivitis Condition,hoarseness,cold intolerance,weight loss,fatigue,palpitations,sneezing,
+Metabolic Conjunctivitis Condition,easy bleeding,hives,dry skin,,,,
+Metabolic Conjunctivitis Condition,restlessness,lightheadedness,diarrhea,,,,
+Metabolic Conjunctivitis Condition,weight gain,weight loss,hives,sweating,tremor,,
+Metabolic Conjunctivitis Condition,sweating,balance issues,abdominal pain,heat intolerance,excessive thirst,burning urination,fever
+Metabolic Conjunctivitis Condition,gas,acid reflux,hearing loss,cough,,,
+Metabolic Conjunctivitis Condition,irritability,cloudy urine,calf pain,hoarseness,cold intolerance,palpitations,dry mouth
+Metabolic Conjunctivitis Condition,fever,fatigue,varicose veins,joint swelling,dry mouth,yellowing eyes,
+Metabolic Conjunctivitis Condition,cold intolerance,fever,heat intolerance,fatigue,tooth pain,cough,
+Metabolic Cystitis Complex,dry mouth,burning urination,hair loss,eye pain,,,
+Metabolic Cystitis Complex,chest tightness,cold intolerance,high fever,,,,
+Metabolic Cystitis Complex,burning urination,hives,hoarseness,pelvic pain,calf pain,,
+Metabolic Cystitis Complex,hives,weakness,sore eyes,fatigue,blurred vision,body aches,
+Metabolic Cystitis Complex,burning urination,facial pain,acid reflux,,,,
+Metabolic Cystitis Complex,balance issues,sneezing,gum bleeding,malaise,,,
+Metabolic Cystitis Complex,gum bleeding,dry mouth,high fever,,,,
+Metabolic Cystitis Complex,diarrhea,chest pain,increased appetite,dizziness,sensitivity to light,tearing,
+Metabolic Cystitis Complex,night sweats,gas,heat intolerance,severe headache,,,
+Metabolic Cystitis Complex,pelvic pain,heat intolerance,cloudy urine,,,,
+Metabolic Encephalopathy Syndrome,neck stiffness,cold intolerance,chest pain,headache,easy bleeding,difficulty swallowing,confusion
+Metabolic Encephalopathy Syndrome,nausea,body aches,balance issues,,,,
+Metabolic Encephalopathy Syndrome,joint pain,rash,wheezing,dizziness,headache,bitter taste,
+Metabolic Encephalopathy Syndrome,numbness,excessive thirst,dry mouth,ear pain,frequent urination,heartburn,
+Metabolic Encephalopathy Syndrome,tooth pain,confusion,abdominal pain,palpitations,fatigue,,
+Metabolic Encephalopathy Syndrome,high fever,varicose veins,burning urination,constipation,weight gain,,
+Metabolic Encephalopathy Syndrome,facial pain,calf pain,pelvic pain,productive cough,severe headache,,
+Metabolic Encephalopathy Syndrome,facial pain,sensitivity to light,fatigue,severe headache,,,
+Metabolic Encephalopathy Syndrome,nasal congestion,dizziness,easy bleeding,mouth ulcers,blurred vision,calf pain,numbness
+Metabolic Encephalopathy Syndrome,chest tightness,mouth ulcers,vomiting,numbness,constipation,red patches,weakness
+Metabolic Enteritis Disorder,weight gain,malaise,dry cough,,,,
+Metabolic Enteritis Disorder,yellowing eyes,cold intolerance,productive cough,acid reflux,constipation,joint swelling,
+Metabolic Enteritis Disorder,varicose veins,restlessness,sore throat,itchy eyes,excessive thirst,,
+Metabolic Enteritis Disorder,hair loss,post nasal drip,vomiting,back pain,frequent urination,,
+Metabolic Enteritis Disorder,severe headache,chest tightness,dizziness,weight loss,dry cough,weight gain,appetite changes
+Metabolic Enteritis Disorder,rash,fatigue,night sweats,tooth pain,,,
+Metabolic Enteritis Disorder,chest tightness,restlessness,fatigue,,,,
+Metabolic Enteritis Disorder,fever,difficulty swallowing,cloudy urine,chest pain,constipation,pelvic pain,
+Metabolic Enteritis Disorder,headache,pelvic pain,hoarseness,dry mouth,constipation,productive cough,joint pain
+Metabolic Enteritis Disorder,constipation,irritability,dry skin,nausea,,,
+Metabolic Nephropathy Disorder,weakness,double vision,sensitivity to sound,nasal congestion,cough,,
+Metabolic Nephropathy Disorder,itchy eyes,abdominal pain,eye pain,mild fever,,,
+Metabolic Nephropathy Disorder,excessive thirst,weight gain,swollen lymph nodes,diarrhea,burning urination,,
+Metabolic Nephropathy Disorder,dry skin,yellowing eyes,mouth ulcers,acid reflux,facial pain,puffy eyes,dry cough
+Metabolic Nephropathy Disorder,weight loss,irritability,wheezing,restlessness,runny nose,,
+Metabolic Nephropathy Disorder,productive cough,palpitations,weight gain,,,,
+Metabolic Nephropathy Disorder,tearing,muscle pain,itchy skin,skin bruising,cold intolerance,,
+Metabolic Nephropathy Disorder,cold intolerance,nasal congestion,swollen lymph nodes,frequent urination,heartburn,,
+Metabolic Nephropathy Disorder,fatigue,varicose veins,blood in urine,cloudy urine,cold intolerance,tearing,
+Metabolic Nephropathy Disorder,leg swelling,weight gain,cloudy urine,dry skin,,,
+Metabolic Neuropathy Condition,cold intolerance,cough,headache,neck stiffness,black stools,,
+Metabolic Neuropathy Condition,headache,heat intolerance,numbness,,,,
+Metabolic Neuropathy Condition,burning urination,joint swelling,runny nose,skin bruising,muscle pain,frequent urination,
+Metabolic Neuropathy Condition,calf pain,acid reflux,sore eyes,,,,
+Metabolic Neuropathy Condition,chills,severe headache,dry skin,,,,
+Metabolic Neuropathy Condition,acid reflux,weight loss,weight gain,calf pain,rash,facial pain,pelvic pain
+Metabolic Neuropathy Condition,cloudy urine,sensitivity to sound,tooth pain,skin bruising,,,
+Metabolic Neuropathy Condition,facial pain,cold intolerance,bitter taste,rash,night sweats,,
+Metabolic Neuropathy Condition,anxiety,balance issues,lightheadedness,,,,
+Metabolic Neuropathy Condition,itchy eyes,sore throat,cloudy urine,,,,
+Metabolic Neuropathy Type A,appetite changes,headache,cold intolerance,pelvic pain,,,
+Metabolic Neuropathy Type A,vomiting blood,post nasal drip,pelvic pain,red patches,,,
+Metabolic Neuropathy Type A,hoarseness,yellowing eyes,dizziness,,,,
+Metabolic Neuropathy Type A,fatigue,nausea after meals,chest pain,weakness,vomiting,,
+Metabolic Neuropathy Type A,nasal congestion,confusion,joint swelling,,,,
+Metabolic Neuropathy Type A,confusion,hearing loss,tremor,productive cough,nausea after meals,excessive thirst,tingling
+Metabolic Neuropathy Type A,vomiting,numbness,weight gain,severe headache,post nasal drip,,
+Metabolic Neuropathy Type A,severe headache,tearing,wheezing,,,,
+Metabolic Neuropathy Type A,eye pain,gas,runny nose,severe headache,,,
+Metabolic Neuropathy Type A,sleep problems,chest pain,headache,runny nose,cold intolerance,facial pain,
+Migraine,confusion,headache,eye redness,hives,,,
+Migraine,nausea,numbness,chest tightness,vomiting blood,tremor,gas,
+Migraine,itchy skin,loss of interest,lightheadedness,sleep problems,gas,muscle pain,headache
+Migraine,severe headache,sinus pressure,diarrhea,blood in urine,frequent urination,constipation,sweating
+Migraine,memory issues,weakness,tooth pain,balance issues,fatigue,,
+Migraine,ear ringing,chills,sore throat,weight loss,,,
+Migraine,dizziness,sleep problems,balance issues,chest tightness,weight gain,rash,
+Migraine,runny nose,productive cough,hearing loss,balance issues,burning urination,mouth ulcers,
+Migraine,sneezing,swollen lymph nodes,appetite changes,frequent urination,blood in urine,bloating,
+Migraine,sleep problems,headache,sensitivity to light,increased appetite,chest pain,lightheadedness,weakness
+Neurologic Arthropathy Complex,headache,eye redness,severe headache,productive cough,dry mouth,chills,
+Neurologic Arthropathy Complex,nausea,confusion,cloudy urine,,,,
+Neurologic Arthropathy Complex,sleep problems,pelvic pain,tearing,loss of interest,skin bruising,tremor,
+Neurologic Arthropathy Complex,easy bleeding,dizziness,vomiting,ear pain,blood in urine,headache,weakness
+Neurologic Arthropathy Complex,headache,balance issues,hair loss,sleep problems,,,
+Neurologic Arthropathy Complex,nausea,bloating,puffy eyes,increased appetite,numbness,hair loss,frequent urination
+Neurologic Arthropathy Complex,shortness of breath,numbness,confusion,,,,
+Neurologic Arthropathy Complex,body aches,gas,severe headache,,,,
+Neurologic Arthropathy Complex,appetite changes,ear pain,low mood,black stools,nausea after meals,,
+Neurologic Arthropathy Complex,confusion,difficulty swallowing,varicose veins,dry cough,bloating,,
+Neurologic Bronchitis Syndrome,nasal congestion,muscle pain,skin bruising,bad breath,excessive thirst,weakness,acid reflux
+Neurologic Bronchitis Syndrome,severe headache,weight loss,leg swelling,excessive thirst,headache,,
+Neurologic Bronchitis Syndrome,wheezing,runny nose,body aches,headache,sensitivity to sound,,
+Neurologic Bronchitis Syndrome,loss of interest,shortness of breath,appetite changes,,,,
+Neurologic Bronchitis Syndrome,joint pain,swollen lymph nodes,bad breath,confusion,runny nose,blurred vision,
+Neurologic Bronchitis Syndrome,weight gain,dizziness,cough,,,,
+Neurologic Bronchitis Syndrome,shortness of breath,cold intolerance,wheezing,lightheadedness,,,
+Neurologic Bronchitis Syndrome,productive cough,vomiting,fatigue,shortness of breath,facial pain,gas,sore throat
+Neurologic Bronchitis Syndrome,bad breath,sensitivity to light,red patches,dizziness,yellowing skin,night sweats,
+Neurologic Bronchitis Syndrome,nasal congestion,yellowing skin,body aches,acid reflux,,,
+Neurologic Cardiomyopathy Syndrome,low mood,weight gain,severe headache,blood in urine,body aches,,
+Neurologic Cardiomyopathy Syndrome,confusion,eye pain,black stools,nasal congestion,gas,,
+Neurologic Cardiomyopathy Syndrome,confusion,severe headache,dry mouth,,,,
+Neurologic Cardiomyopathy Syndrome,wheezing,sensitivity to light,heartburn,tooth pain,varicose veins,weight gain,
+Neurologic Cardiomyopathy Syndrome,bad breath,sore eyes,headache,sore throat,tooth pain,chest pain,
+Neurologic Cardiomyopathy Syndrome,leg swelling,numbness,easy bleeding,blood in urine,headache,,
+Neurologic Cardiomyopathy Syndrome,dry mouth,sweating,pelvic pain,nausea after meals,numbness,sensitivity to light,
+Neurologic Cardiomyopathy Syndrome,productive cough,malaise,chills,burning urination,,,
+Neurologic Cardiomyopathy Syndrome,cloudy urine,headache,bloating,hair loss,itchy skin,body aches,
+Neurologic Cardiomyopathy Syndrome,increased appetite,loss of interest,shortness of breath,burning urination,confusion,calf pain,
+Neurologic Conjunctivitis Type A,sensitivity to sound,constipation,eye redness,eye pain,yellowing skin,itchy eyes,
+Neurologic Conjunctivitis Type A,burning urination,hoarseness,malaise,vomiting blood,chills,difficulty swallowing,
+Neurologic Conjunctivitis Type A,appetite changes,nausea,gum bleeding,vomiting,fever,heat intolerance,irritability
+Neurologic Conjunctivitis Type A,diarrhea,anxiety,sensitivity to light,,,,
+Neurologic Conjunctivitis Type A,dry mouth,numbness,bloating,bitter taste,headache,easy bleeding,
+Neurologic Conjunctivitis Type A,swollen lymph nodes,leg swelling,pelvic pain,double vision,sleep problems,blood in urine,
+Neurologic Conjunctivitis Type A,fatigue,sensitivity to light,cold intolerance,fever,hearing loss,irritability,
+Neurologic Conjunctivitis Type A,weight gain,heartburn,tingling,malaise,,,
+Neurologic Conjunctivitis Type A,memory issues,tingling,constipation,,,,
+Neurologic Conjunctivitis Type A,nausea after meals,eye pain,yellowing eyes,varicose veins,scaling,restlessness,easy bleeding
+Neurologic Gastrointestinal Complex,tingling,vomiting,heat intolerance,double vision,,,
+Neurologic Gastrointestinal Complex,diarrhea,red patches,yellowing eyes,vomiting,sleep problems,nasal congestion,
+Neurologic Gastrointestinal Complex,bloating,cough,wheezing,headache,loss of interest,cloudy urine,fever
+Neurologic Gastrointestinal Complex,confusion,cold intolerance,palpitations,weakness,fever,,
+Neurologic Gastrointestinal Complex,abdominal pain,tingling,increased appetite,sore eyes,palpitations,,
+Neurologic Gastrointestinal Complex,hair loss,excessive thirst,skin bruising,headache,weight loss,dry skin,
+Neurologic Gastrointestinal Complex,heartburn,eye redness,loss of interest,chest pain,,,
+Neurologic Gastrointestinal Complex,fatigue,sore eyes,palpitations,headache,difficulty swallowing,nausea,
+Neurologic Gastrointestinal Complex,yellowing skin,severe headache,bloating,,,,
+Neurologic Gastrointestinal Complex,nasal congestion,gum bleeding,hoarseness,,,,
+Neurologic Hepatitis Type A,varicose veins,blurred vision,high fever,muscle pain,appetite changes,ear ringing,hearing loss
+Neurologic Hepatitis Type A,severe headache,loss of interest,burning urination,sweating,,,
+Neurologic Hepatitis Type A,fever,severe headache,hives,,,,
+Neurologic Hepatitis Type A,abdominal pain,gum bleeding,dizziness,easy bleeding,tingling,dry skin,
+Neurologic Hepatitis Type A,pelvic pain,abdominal pain,tooth pain,back pain,bad breath,severe headache,
+Neurologic Hepatitis Type A,skin bruising,nasal congestion,eye redness,weight gain,yellowing skin,dizziness,weight loss
+Neurologic Hepatitis Type A,nausea after meals,hair loss,balance issues,vomiting,,,
+Neurologic Hepatitis Type A,chest pain,numbness,wheezing,confusion,tingling,joint pain,
+Neurologic Hepatitis Type A,dizziness,restlessness,calf pain,burning urination,muscle pain,headache,
+Neurologic Hepatitis Type A,sneezing,cloudy urine,eye redness,blood in urine,anxiety,,
+Neurologic Laryngitis Type B,night sweats,muscle pain,appetite changes,,,,
+Neurologic Laryngitis Type B,tremor,bloating,hair loss,scaling,chest tightness,hoarseness,night sweats
+Neurologic Laryngitis Type B,confusion,palpitations,dizziness,cough,sore throat,,
+Neurologic Laryngitis Type B,sensitivity to sound,numbness,dry cough,vomiting,nausea,neck stiffness,
+Neurologic Laryngitis Type B,swollen lymph nodes,burning urination,varicose veins,chest pain,cloudy urine,dry skin,constipation
+Neurologic Laryngitis Type B,itchy skin,frequent urination,sneezing,,,,
+Neurologic Laryngitis Type B,body aches,severe headache,headache,itchy eyes,night sweats,cough,
+Neurologic Laryngitis Type B,gum bleeding,excessive thirst,tooth pain,shortness of breath,confusion,acid reflux,
+Neurologic Laryngitis Type B,palpitations,night sweats,sore throat,burning urination,,,
+Neurologic Laryngitis Type B,yellowing skin,irritability,nausea after meals,loss of interest,cloudy urine,,
+Neurologic Nephropathy Complex,tremor,cloudy urine,appetite changes,anxiety,joint swelling,,
+Neurologic Nephropathy Complex,confusion,fever,tingling,appetite changes,,,
+Neurologic Nephropathy Complex,confusion,red patches,vomiting,dizziness,,,
+Neurologic Nephropathy Complex,cold intolerance,blood in urine,puffy eyes,numbness,hives,sinus pressure,
+Neurologic Nephropathy Complex,itchy skin,gas,cloudy urine,chills,post nasal drip,tingling,
+Neurologic Nephropathy Complex,weight gain,blurred vision,sensitivity to sound,mild fever,chills,,
+Neurologic Nephropathy Complex,weakness,hoarseness,swollen lymph nodes,hair loss,,,
+Neurologic Nephropathy Complex,shortness of breath,nausea after meals,muscle pain,headache,malaise,,
+Neurologic Nephropathy Complex,tingling,severe headache,headache,sweating,weight gain,,
+Neurologic Nephropathy Complex,mouth ulcers,dry cough,skin bruising,numbness,weight gain,,
+Neurologic Neuropathy Condition,headache,burning urination,sinus pressure,high fever,confusion,,
+Neurologic Neuropathy Condition,black stools,palpitations,gas,severe headache,,,
+Neurologic Neuropathy Condition,acid reflux,productive cough,restlessness,,,,
+Neurologic Neuropathy Condition,hoarseness,severe headache,tingling,loss of interest,,,
+Neurologic Neuropathy Condition,ear pain,diarrhea,difficulty swallowing,mild fever,runny nose,vomiting blood,
+Neurologic Neuropathy Condition,mild fever,numbness,puffy eyes,,,,
+Neurologic Neuropathy Condition,eye pain,eye redness,constipation,shortness of breath,joint pain,yellowing eyes,
+Neurologic Neuropathy Condition,calf pain,hives,nausea,nasal congestion,dizziness,anxiety,
+Neurologic Neuropathy Condition,numbness,sweating,yellowing eyes,,,,
+Neurologic Neuropathy Condition,ear pain,sore eyes,headache,tingling,tremor,back pain,
+Neurologic Neuropathy Type B,black stools,body aches,shortness of breath,,,,
+Neurologic Neuropathy Type B,dry mouth,sensitivity to light,headache,malaise,easy bleeding,,
+Neurologic Neuropathy Type B,bad breath,easy bleeding,yellowing eyes,itchy skin,numbness,tingling,skin bruising
+Neurologic Neuropathy Type B,body aches,dizziness,sleep problems,chest tightness,yellowing skin,sweating,restlessness
+Neurologic Neuropathy Type B,confusion,diarrhea,tingling,gum bleeding,,,
+Neurologic Neuropathy Type B,yellowing eyes,varicose veins,sore throat,double vision,sensitivity to sound,body aches,vomiting
+Neurologic Neuropathy Type B,dry cough,productive cough,severe headache,,,,
+Neurologic Neuropathy Type B,dry mouth,confusion,chest pain,irritability,calf pain,swollen lymph nodes,
+Neurologic Neuropathy Type B,tingling,weight loss,headache,high fever,burning urination,lightheadedness,mouth ulcers
+Neurologic Neuropathy Type B,wheezing,eye pain,runny nose,difficulty swallowing,dry cough,easy bleeding,
+Neurologic Rhinitis Condition,gum bleeding,sneezing,double vision,,,,
+Neurologic Rhinitis Condition,rash,bloating,itchy skin,dizziness,,,
+Neurologic Rhinitis Condition,itchy eyes,headache,leg swelling,fatigue,,,
+Neurologic Rhinitis Condition,sensitivity to light,joint swelling,eye redness,vomiting blood,rash,numbness,sore eyes
+Neurologic Rhinitis Condition,tingling,dizziness,headache,,,,
+Neurologic Rhinitis Condition,sore throat,leg swelling,sensitivity to sound,constipation,easy bleeding,confusion,
+Neurologic Rhinitis Condition,vomiting blood,muscle pain,burning urination,irritability,calf pain,,
+Neurologic Rhinitis Condition,dry cough,tingling,constipation,,,,
+Neurologic Rhinitis Condition,itchy eyes,malaise,gas,,,,
+Neurologic Rhinitis Condition,tremor,blood in urine,hives,,,,
+Neurologic Sinusitis Complex,headache,high fever,eye pain,hoarseness,,,
+Neurologic Sinusitis Complex,blurred vision,numbness,scaling,headache,dry skin,,
+Neurologic Sinusitis Complex,confusion,ear ringing,neck stiffness,lightheadedness,body aches,bad breath,
+Neurologic Sinusitis Complex,weight gain,difficulty swallowing,balance issues,back pain,,,
+Neurologic Sinusitis Complex,dizziness,low mood,ear pain,tingling,puffy eyes,,
+Neurologic Sinusitis Complex,headache,blurred vision,sensitivity to light,tingling,double vision,constipation,
+Neurologic Sinusitis Complex,fatigue,ear pain,nausea,scaling,,,
+Neurologic Sinusitis Complex,confusion,tooth pain,night sweats,,,,
+Neurologic Sinusitis Complex,sore throat,post nasal drip,confusion,productive cough,cloudy urine,,
+Neurologic Sinusitis Complex,tingling,chest tightness,acid reflux,increased appetite,facial pain,,
+Obstructive Cardiomyopathy Disorder,wheezing,sweating,chills,restlessness,,,
+Obstructive Cardiomyopathy Disorder,mild fever,weight loss,malaise,,,,
+Obstructive Cardiomyopathy Disorder,sweating,increased appetite,bad breath,acid reflux,palpitations,ear ringing,
+Obstructive Cardiomyopathy Disorder,leg swelling,chest tightness,chest pain,blood in urine,,,
+Obstructive Cardiomyopathy Disorder,shortness of breath,eye redness,irritability,fatigue,lightheadedness,,
+Obstructive Cardiomyopathy Disorder,dry cough,hoarseness,skin bruising,excessive thirst,fatigue,leg swelling,
+Obstructive Cardiomyopathy Disorder,itchy eyes,dry skin,leg swelling,numbness,chest pain,headache,difficulty swallowing
+Obstructive Cardiomyopathy Disorder,fatigue,appetite changes,mild fever,productive cough,,,
+Obstructive Cardiomyopathy Disorder,fatigue,runny nose,cold intolerance,weakness,neck stiffness,weight loss,
+Obstructive Cardiomyopathy Disorder,tingling,high fever,weight gain,leg swelling,dry cough,palpitations,swollen lymph nodes
+Obstructive Dermatitis Syndrome,mouth ulcers,vomiting blood,ear pain,constipation,mild fever,rash,
+Obstructive Dermatitis Syndrome,calf pain,sensitivity to sound,malaise,sensitivity to light,fever,body aches,abdominal pain
+Obstructive Dermatitis Syndrome,irritability,chills,weight loss,nausea after meals,,,
+Obstructive Dermatitis Syndrome,excessive thirst,ear ringing,sensitivity to sound,acid reflux,,,
+Obstructive Dermatitis Syndrome,dizziness,sinus pressure,calf pain,,,,
+Obstructive Dermatitis Syndrome,eye pain,hives,post nasal drip,abdominal pain,dry skin,gum bleeding,
+Obstructive Dermatitis Syndrome,scaling,itchy skin,weight gain,low mood,vomiting blood,,
+Obstructive Dermatitis Syndrome,chest tightness,red patches,hives,tremor,ear pain,,
+Obstructive Dermatitis Syndrome,irritability,frequent urination,shortness of breath,,,,
+Obstructive Dermatitis Syndrome,high fever,weight loss,blurred vision,dry skin,eye redness,fatigue,
+Obstructive Dermatitis Type A,hives,sweating,sensitivity to sound,chest pain,runny nose,dry mouth,heartburn
+Obstructive Dermatitis Type A,excessive thirst,blood in urine,memory issues,night sweats,,,
+Obstructive Dermatitis Type A,constipation,scaling,sleep problems,blood in urine,joint pain,productive cough,itchy skin
+Obstructive Dermatitis Type A,irritability,hives,heartburn,hearing loss,appetite changes,,
+Obstructive Dermatitis Type A,appetite changes,scaling,blurred vision,chills,tooth pain,sensitivity to light,malaise
+Obstructive Dermatitis Type A,chest pain,loss of interest,memory issues,easy bleeding,scaling,,
+Obstructive Dermatitis Type A,calf pain,post nasal drip,increased appetite,scaling,joint pain,sneezing,
+Obstructive Dermatitis Type A,balance issues,skin bruising,numbness,,,,
+Obstructive Dermatitis Type A,muscle pain,sinus pressure,low mood,puffy eyes,sore throat,,
+Obstructive Dermatitis Type A,red patches,palpitations,restlessness,,,,
+Obstructive Enteritis Condition,palpitations,increased appetite,leg swelling,,,,
+Obstructive Enteritis Condition,blood in urine,tooth pain,nasal congestion,burning urination,muscle pain,productive cough,
+Obstructive Enteritis Condition,shortness of breath,mouth ulcers,cloudy urine,,,,
+Obstructive Enteritis Condition,abdominal pain,mild fever,blurred vision,,,,
+Obstructive Enteritis Condition,cough,black stools,abdominal pain,,,,
+Obstructive Enteritis Condition,hearing loss,anxiety,bloating,gum bleeding,wheezing,skin bruising,sneezing
+Obstructive Enteritis Condition,diarrhea,mouth ulcers,hearing loss,neck stiffness,bloating,burning urination,abdominal pain
+Obstructive Enteritis Condition,sinus pressure,nausea,calf pain,rash,,,
+Obstructive Enteritis Condition,cloudy urine,high fever,dizziness,bitter taste,memory issues,eye redness,diarrhea
+Obstructive Enteritis Condition,palpitations,black stools,gum bleeding,hair loss,acid reflux,heat intolerance,
+Obstructive Gastritis Condition,fatigue,low mood,acid reflux,nausea after meals,neck stiffness,heartburn,varicose veins
+Obstructive Gastritis Condition,weight gain,heartburn,productive cough,diarrhea,wheezing,,
+Obstructive Gastritis Condition,hoarseness,sweating,cold intolerance,tremor,irritability,,
+Obstructive Gastritis Condition,appetite changes,nausea,easy bleeding,puffy eyes,ear pain,productive cough,severe headache
+Obstructive Gastritis Condition,sensitivity to light,nausea,vomiting,appetite changes,skin bruising,,
+Obstructive Gastritis Condition,eye redness,heat intolerance,nausea after meals,loss of interest,vomiting,runny nose,
+Obstructive Gastritis Condition,diarrhea,pelvic pain,malaise,loss of interest,low mood,sneezing,appetite changes
+Obstructive Gastritis Condition,sore eyes,burning urination,bitter taste,,,,
+Obstructive Gastritis Condition,hives,night sweats,dry mouth,,,,
+Obstructive Gastritis Condition,wheezing,severe headache,post nasal drip,constipation,,,
+Obstructive Gastritis Type B,productive cough,facial pain,weight loss,varicose veins,,,
+Obstructive Gastritis Type B,mild fever,bloating,sore eyes,,,,
+Obstructive Gastritis Type B,headache,eye redness,nasal congestion,,,,
+Obstructive Gastritis Type B,vomiting,dry mouth,night sweats,,,,
+Obstructive Gastritis Type B,blood in urine,nausea,joint pain,chills,heat intolerance,palpitations,
+Obstructive Gastritis Type B,cloudy urine,burning urination,sinus pressure,shortness of breath,,,
+Obstructive Gastritis Type B,balance issues,abdominal pain,weight gain,bloating,,,
+Obstructive Gastritis Type B,shortness of breath,tooth pain,excessive thirst,,,,
+Obstructive Gastritis Type B,lightheadedness,sweating,ear pain,night sweats,weight gain,productive cough,
+Obstructive Gastritis Type B,hives,sleep problems,lightheadedness,heartburn,ear pain,nasal congestion,leg swelling
+Obstructive Hepatitis Condition,shortness of breath,heat intolerance,nausea,tearing,,,
+Obstructive Hepatitis Condition,black stools,severe headache,easy bleeding,burning urination,dizziness,muscle pain,fatigue
+Obstructive Hepatitis Condition,sleep problems,ear pain,sneezing,gum bleeding,,,
+Obstructive Hepatitis Condition,bitter taste,swollen lymph nodes,weight loss,black stools,malaise,,
+Obstructive Hepatitis Condition,vomiting,itchy eyes,gum bleeding,bad breath,productive cough,body aches,increased appetite
+Obstructive Hepatitis Condition,night sweats,appetite changes,hearing loss,constipation,tingling,,
+Obstructive Hepatitis Condition,calf pain,loss of interest,restlessness,,,,
+Obstructive Hepatitis Condition,difficulty swallowing,bitter taste,weakness,,,,
+Obstructive Hepatitis Condition,productive cough,sensitivity to light,appetite changes,yellowing eyes,vomiting blood,memory issues,mouth ulcers
+Obstructive Hepatitis Condition,tingling,increased appetite,burning urination,,,,
+Obstructive Laryngitis Condition,blurred vision,itchy skin,difficulty swallowing,,,,
+Obstructive Laryngitis Condition,heartburn,ear ringing,sore throat,wheezing,anxiety,,
+Obstructive Laryngitis Condition,anxiety,severe headache,constipation,,,,
+Obstructive Laryngitis Condition,sweating,palpitations,red patches,leg swelling,bad breath,sensitivity to light,pelvic pain
+Obstructive Laryngitis Condition,productive cough,lightheadedness,body aches,burning urination,nasal congestion,tremor,
+Obstructive Laryngitis Condition,confusion,heat intolerance,balance issues,dizziness,muscle pain,,
+Obstructive Laryngitis Condition,headache,scaling,skin bruising,leg swelling,,,
+Obstructive Laryngitis Condition,yellowing skin,acid reflux,puffy eyes,,,,
+Obstructive Laryngitis Condition,black stools,calf pain,confusion,,,,
+Obstructive Laryngitis Condition,excessive thirst,muscle pain,tingling,,,,
+Obstructive Myopathy Syndrome,burning urination,hair loss,numbness,night sweats,bitter taste,,
+Obstructive Myopathy Syndrome,constipation,puffy eyes,skin bruising,tooth pain,sore throat,heartburn,ear ringing
+Obstructive Myopathy Syndrome,sensitivity to sound,ear pain,neck stiffness,joint swelling,dry cough,,
+Obstructive Myopathy Syndrome,itchy skin,bad breath,tooth pain,productive cough,nasal congestion,dry skin,constipation
+Obstructive Myopathy Syndrome,sore eyes,joint pain,ear ringing,loss of interest,,,
+Obstructive Myopathy Syndrome,frequent urination,skin bruising,calf pain,,,,
+Obstructive Myopathy Syndrome,productive cough,neck stiffness,high fever,blurred vision,,,
+Obstructive Myopathy Syndrome,sneezing,dry mouth,mild fever,ear ringing,weight loss,balance issues,
+Obstructive Myopathy Syndrome,gas,acid reflux,gum bleeding,hives,diarrhea,hair loss,palpitations
+Obstructive Myopathy Syndrome,bad breath,excessive thirst,loss of interest,fatigue,anxiety,nausea,tooth pain
+Obstructive Neuropathy Condition,sinus pressure,muscle pain,sensitivity to light,eye redness,sneezing,,
+Obstructive Neuropathy Condition,sweating,severe headache,varicose veins,restlessness,shortness of breath,leg swelling,
+Obstructive Neuropathy Condition,sweating,vomiting,hives,memory issues,malaise,,
+Obstructive Neuropathy Condition,dry cough,weight gain,increased appetite,yellowing skin,dizziness,tingling,ear pain
+Obstructive Neuropathy Condition,blood in urine,double vision,malaise,fatigue,headache,,
+Obstructive Neuropathy Condition,dry mouth,dry cough,dizziness,pelvic pain,severe headache,acid reflux,eye redness
+Obstructive Neuropathy Condition,sneezing,sore eyes,heat intolerance,anxiety,acid reflux,,
+Obstructive Neuropathy Condition,weight gain,irritability,sneezing,,,,
+Obstructive Neuropathy Condition,headache,muscle pain,bloating,tingling,,,
+Obstructive Neuropathy Condition,excessive thirst,bitter taste,confusion,severe headache,ear pain,tearing,calf pain
+Obstructive Otitis Syndrome,chest pain,nasal congestion,bad breath,body aches,,,
+Obstructive Otitis Syndrome,cold intolerance,joint pain,heat intolerance,,,,
+Obstructive Otitis Syndrome,back pain,rash,bitter taste,puffy eyes,dry mouth,,
+Obstructive Otitis Syndrome,acid reflux,sore eyes,sore throat,leg swelling,bad breath,,
+Obstructive Otitis Syndrome,fatigue,black stools,hives,joint swelling,,,
+Obstructive Otitis Syndrome,constipation,malaise,sneezing,pelvic pain,,,
+Obstructive Otitis Syndrome,neck stiffness,swollen lymph nodes,calf pain,,,,
+Obstructive Otitis Syndrome,muscle pain,fatigue,wheezing,tingling,frequent urination,,
+Obstructive Otitis Syndrome,nasal congestion,chest tightness,back pain,vomiting,tremor,,
+Obstructive Otitis Syndrome,blurred vision,diarrhea,eye pain,,,,
+Obstructive Otitis Type A,severe headache,productive cough,vomiting blood,frequent urination,malaise,neck stiffness,chest pain
+Obstructive Otitis Type A,weight gain,weakness,yellowing skin,,,,
+Obstructive Otitis Type A,itchy skin,memory issues,loss of interest,headache,restlessness,sore throat,joint pain
+Obstructive Otitis Type A,muscle pain,numbness,joint pain,,,,
+Obstructive Otitis Type A,dry mouth,sneezing,ear ringing,dizziness,difficulty swallowing,,
+Obstructive Otitis Type A,difficulty swallowing,eye pain,wheezing,post nasal drip,high fever,,
+Obstructive Otitis Type A,fever,facial pain,joint pain,varicose veins,night sweats,muscle pain,
+Obstructive Otitis Type A,severe headache,difficulty swallowing,sneezing,yellowing eyes,varicose veins,dizziness,
+Obstructive Otitis Type A,palpitations,night sweats,mild fever,shortness of breath,eye pain,blurred vision,
+Obstructive Otitis Type A,hearing loss,yellowing eyes,malaise,nausea after meals,sensitivity to light,tingling,
+Obstructive Sinusitis Disorder,acid reflux,burning urination,dry skin,malaise,vomiting,runny nose,
+Obstructive Sinusitis Disorder,swollen lymph nodes,sleep problems,anxiety,cloudy urine,,,
+Obstructive Sinusitis Disorder,calf pain,swollen lymph nodes,varicose veins,,,,
+Obstructive Sinusitis Disorder,fatigue,headache,low mood,rash,body aches,tooth pain,
+Obstructive Sinusitis Disorder,mild fever,nasal congestion,yellowing skin,back pain,restlessness,,
+Obstructive Sinusitis Disorder,weakness,tooth pain,nasal congestion,red patches,hearing loss,,
+Obstructive Sinusitis Disorder,productive cough,restlessness,rash,malaise,sleep problems,irritability,
+Obstructive Sinusitis Disorder,tingling,mild fever,fever,neck stiffness,,,
+Obstructive Sinusitis Disorder,excessive thirst,cloudy urine,red patches,dry skin,sensitivity to sound,difficulty swallowing,
+Obstructive Sinusitis Disorder,facial pain,malaise,tooth pain,memory issues,sore eyes,hearing loss,
+Obstructive Urticaria Condition,hearing loss,scaling,weakness,back pain,vomiting,,
+Obstructive Urticaria Condition,hives,ear ringing,swollen lymph nodes,eye redness,,,
+Obstructive Urticaria Condition,excessive thirst,burning urination,easy bleeding,increased appetite,tearing,,
+Obstructive Urticaria Condition,vomiting,dry skin,nausea,blurred vision,double vision,,
+Obstructive Urticaria Condition,chest tightness,difficulty swallowing,sneezing,runny nose,anxiety,,
+Obstructive Urticaria Condition,weight gain,loss of interest,shortness of breath,,,,
+Obstructive Urticaria Condition,itchy eyes,sleep problems,gum bleeding,,,,
+Obstructive Urticaria Condition,vomiting blood,memory issues,restlessness,joint pain,sneezing,,
+Obstructive Urticaria Condition,tremor,rash,tooth pain,burning urination,sweating,,
+Obstructive Urticaria Condition,ear pain,sore throat,yellowing skin,red patches,burning urination,gum bleeding,
+Otitis Media,restlessness,diarrhea,bitter taste,,,,
+Otitis Media,itchy skin,dry mouth,nausea after meals,joint pain,,,
+Otitis Media,productive cough,excessive thirst,vomiting,,,,
+Otitis Media,blood in urine,puffy eyes,joint swelling,confusion,low mood,sore eyes,
+Otitis Media,weakness,nasal congestion,dizziness,,,,
+Otitis Media,frequent urination,weakness,palpitations,dry cough,chest pain,skin bruising,red patches
+Otitis Media,burning urination,nausea after meals,bloating,joint swelling,red patches,,
+Otitis Media,abdominal pain,black stools,malaise,diarrhea,,,
+Otitis Media,back pain,post nasal drip,muscle pain,nausea,,,
+Otitis Media,nausea after meals,increased appetite,numbness,cloudy urine,,,
+Pharyngitis,sore eyes,swollen lymph nodes,night sweats,increased appetite,nasal congestion,,
+Pharyngitis,fatigue,irritability,blood in urine,body aches,tearing,scaling,ear pain
+Pharyngitis,eye pain,numbness,body aches,hoarseness,excessive thirst,blurred vision,
+Pharyngitis,productive cough,sensitivity to sound,increased appetite,sinus pressure,hoarseness,gum bleeding,
+Pharyngitis,appetite changes,dry skin,diarrhea,sore throat,,,
+Pharyngitis,balance issues,sensitivity to sound,dry mouth,eye pain,hair loss,hives,
+Pharyngitis,dry cough,bad breath,itchy eyes,diarrhea,neck stiffness,back pain,
+Pharyngitis,headache,memory issues,chills,cough,nausea after meals,weakness,
+Pharyngitis,muscle pain,burning urination,lightheadedness,weakness,anxiety,gas,severe headache
+Pharyngitis,tremor,scaling,lightheadedness,neck stiffness,itchy eyes,,
+Pneumonia,memory issues,yellowing eyes,sore eyes,headache,runny nose,,
+Pneumonia,sleep problems,varicose veins,eye redness,cough,sensitivity to light,,
+Pneumonia,back pain,anxiety,weakness,,,,
+Pneumonia,lightheadedness,skin bruising,bad breath,,,,
+Pneumonia,easy bleeding,diarrhea,shortness of breath,dizziness,dry skin,,
+Pneumonia,sneezing,gas,hearing loss,,,,
+Pneumonia,sweating,bloating,lightheadedness,runny nose,sensitivity to light,,
+Pneumonia,acid reflux,sore eyes,nausea after meals,,,,
+Pneumonia,blurred vision,nausea,headache,sore eyes,,,
+Pneumonia,sinus pressure,high fever,sensitivity to sound,ear ringing,itchy eyes,,
+Psoriasis,dry skin,pelvic pain,itchy eyes,,,,
+Psoriasis,hives,dizziness,heartburn,ear pain,ear ringing,,
+Psoriasis,itchy skin,gum bleeding,yellowing skin,red patches,vomiting blood,scaling,post nasal drip
+Psoriasis,double vision,wheezing,heartburn,dry cough,hair loss,memory issues,
+Psoriasis,fatigue,severe headache,wheezing,blood in urine,confusion,,
+Psoriasis,muscle pain,bloating,heartburn,sleep problems,joint swelling,skin bruising,
+Psoriasis,balance issues,itchy skin,heartburn,restlessness,,,
+Psoriasis,back pain,puffy eyes,muscle pain,sweating,,,
+Psoriasis,puffy eyes,runny nose,sensitivity to sound,leg swelling,excessive thirst,,
+Psoriasis,eye redness,rash,itchy skin,sore throat,,,
+Rheumatoid Arthritis,varicose veins,hearing loss,black stools,,,,
+Rheumatoid Arthritis,scaling,chills,restlessness,cloudy urine,,,
+Rheumatoid Arthritis,swollen lymph nodes,blurred vision,tingling,itchy eyes,nasal congestion,joint pain,
+Rheumatoid Arthritis,runny nose,lightheadedness,gum bleeding,ear pain,,,
+Rheumatoid Arthritis,yellowing skin,puffy eyes,swollen lymph nodes,dry cough,excessive thirst,tearing,
+Rheumatoid Arthritis,neck stiffness,calf pain,joint swelling,cough,nasal congestion,red patches,itchy skin
+Rheumatoid Arthritis,increased appetite,cough,eye redness,runny nose,yellowing skin,,
+Rheumatoid Arthritis,chills,rash,increased appetite,excessive thirst,,,
+Rheumatoid Arthritis,chest pain,bitter taste,wheezing,eye pain,,,
+Rheumatoid Arthritis,constipation,bloating,hoarseness,blood in urine,,,
+Sinusitis,hoarseness,chest tightness,fatigue,malaise,difficulty swallowing,neck stiffness,vomiting
+Sinusitis,ear pain,tremor,heartburn,red patches,fever,,
+Sinusitis,vomiting blood,loss of interest,nausea after meals,confusion,mild fever,blood in urine,
+Sinusitis,dry skin,dry cough,blood in urine,sinus pressure,,,
+Sinusitis,neck stiffness,gas,malaise,sore throat,mouth ulcers,weight loss,red patches
+Sinusitis,numbness,hoarseness,chills,severe headache,yellowing eyes,bloating,sinus pressure
+Sinusitis,chest pain,increased appetite,abdominal pain,bloating,,,
+Sinusitis,calf pain,sinus pressure,heartburn,,,,
+Sinusitis,eye pain,itchy skin,body aches,malaise,gas,gum bleeding,
+Sinusitis,fatigue,sore eyes,easy bleeding,black stools,muscle pain,cough,
+Urinary Tract Infection,weakness,sleep problems,post nasal drip,sneezing,,,
+Urinary Tract Infection,heat intolerance,post nasal drip,double vision,body aches,tooth pain,neck stiffness,cloudy urine
+Urinary Tract Infection,sore throat,scaling,eye redness,hearing loss,muscle pain,,
+Urinary Tract Infection,gas,cloudy urine,runny nose,acid reflux,,,
+Urinary Tract Infection,fever,confusion,mild fever,eye pain,tremor,varicose veins,
+Urinary Tract Infection,varicose veins,mouth ulcers,appetite changes,dry skin,increased appetite,bad breath,productive cough
+Urinary Tract Infection,dry skin,balance issues,memory issues,appetite changes,red patches,,
+Urinary Tract Infection,yellowing skin,nausea,increased appetite,hives,swollen lymph nodes,restlessness,
+Urinary Tract Infection,back pain,appetite changes,tooth pain,,,,
+Urinary Tract Infection,productive cough,cloudy urine,sore throat,black stools,,,
+Viral Arthropathy Complex,bad breath,nausea after meals,bitter taste,,,,
+Viral Arthropathy Complex,sore throat,dry skin,sore eyes,,,,
+Viral Arthropathy Complex,restlessness,eye pain,numbness,tooth pain,tingling,chills,yellowing eyes
+Viral Arthropathy Complex,joint pain,vomiting blood,gum bleeding,sneezing,numbness,,
+Viral Arthropathy Complex,confusion,scaling,chest pain,,,,
+Viral Arthropathy Complex,black stools,high fever,dry skin,constipation,joint swelling,,
+Viral Arthropathy Complex,nausea after meals,sore eyes,vomiting blood,easy bleeding,,,
+Viral Arthropathy Complex,fatigue,eye redness,memory issues,productive cough,low mood,hives,blurred vision
+Viral Arthropathy Complex,cold intolerance,bloating,eye redness,,,,
+Viral Arthropathy Complex,sensitivity to light,severe headache,cough,,,,
+Viral Arthropathy Condition,hives,tearing,weakness,ear ringing,palpitations,,
+Viral Arthropathy Condition,runny nose,red patches,easy bleeding,gas,,,
+Viral Arthropathy Condition,cloudy urine,calf pain,eye pain,dizziness,constipation,,
+Viral Arthropathy Condition,cloudy urine,ear ringing,productive cough,dry mouth,,,
+Viral Arthropathy Condition,fatigue,frequent urination,sensitivity to sound,joint swelling,sneezing,pelvic pain,
+Viral Arthropathy Condition,appetite changes,sneezing,gum bleeding,lightheadedness,,,
+Viral Arthropathy Condition,yellowing skin,heartburn,neck stiffness,pelvic pain,,,
+Viral Arthropathy Condition,constipation,productive cough,itchy skin,sneezing,shortness of breath,,
+Viral Arthropathy Condition,joint pain,cough,diarrhea,,,,
+Viral Arthropathy Condition,appetite changes,burning urination,numbness,constipation,chest tightness,,
+Viral Arthropathy Syndrome,eye pain,malaise,numbness,tooth pain,easy bleeding,blood in urine,fever
+Viral Arthropathy Syndrome,chest tightness,increased appetite,facial pain,,,,
+Viral Arthropathy Syndrome,cold intolerance,fever,chest tightness,,,,
+Viral Arthropathy Syndrome,cold intolerance,anxiety,skin bruising,hoarseness,memory issues,heartburn,gum bleeding
+Viral Arthropathy Syndrome,double vision,gas,facial pain,pelvic pain,,,
+Viral Arthropathy Syndrome,back pain,vomiting,dizziness,vomiting blood,tremor,,
+Viral Arthropathy Syndrome,hearing loss,sensitivity to sound,weight gain,,,,
+Viral Arthropathy Syndrome,mild fever,chills,cloudy urine,easy bleeding,muscle pain,puffy eyes,
+Viral Arthropathy Syndrome,constipation,wheezing,runny nose,burning urination,eye redness,weakness,weight loss
+Viral Arthropathy Syndrome,shortness of breath,calf pain,facial pain,hair loss,hoarseness,,
+Viral Cystitis Condition,cloudy urine,chest pain,ear ringing,chills,,,
+Viral Cystitis Condition,headache,productive cough,burning urination,loss of interest,,,
+Viral Cystitis Condition,abdominal pain,chest pain,blood in urine,loss of interest,gum bleeding,,
+Viral Cystitis Condition,tremor,night sweats,skin bruising,pelvic pain,,,
+Viral Cystitis Condition,fever,dry skin,vomiting,,,,
+Viral Cystitis Condition,scaling,tingling,shortness of breath,post nasal drip,gas,facial pain,
+Viral Cystitis Condition,excessive thirst,numbness,weight loss,,,,
+Viral Cystitis Condition,cold intolerance,mouth ulcers,runny nose,,,,
+Viral Cystitis Condition,eye redness,irritability,abdominal pain,mouth ulcers,frequent urination,,
+Viral Cystitis Condition,nausea after meals,burning urination,cloudy urine,,,,
+Viral Dermatitis Disorder,excessive thirst,blood in urine,hearing loss,constipation,,,
+Viral Dermatitis Disorder,ear ringing,hearing loss,sinus pressure,back pain,,,
+Viral Dermatitis Disorder,constipation,heartburn,leg swelling,body aches,severe headache,frequent urination,
+Viral Dermatitis Disorder,palpitations,heartburn,severe headache,,,,
+Viral Dermatitis Disorder,eye redness,mild fever,headache,increased appetite,,,
+Viral Dermatitis Disorder,palpitations,post nasal drip,high fever,balance issues,hives,runny nose,
+Viral Dermatitis Disorder,nasal congestion,sensitivity to sound,hives,,,,
+Viral Dermatitis Disorder,scaling,puffy eyes,sneezing,weight loss,body aches,,
+Viral Dermatitis Disorder,wheezing,leg swelling,hair loss,post nasal drip,,,
+Viral Dermatitis Disorder,abdominal pain,vomiting blood,rash,dry skin,,,
+Viral Dermatitis Type A,severe headache,red patches,hives,bad breath,dry skin,calf pain,itchy skin
+Viral Dermatitis Type A,bad breath,nasal congestion,gum bleeding,hives,puffy eyes,,
+Viral Dermatitis Type A,loss of interest,confusion,gas,,,,
+Viral Dermatitis Type A,hives,easy bleeding,back pain,,,,
+Viral Dermatitis Type A,gas,back pain,red patches,,,,
+Viral Dermatitis Type A,confusion,lightheadedness,calf pain,chills,,,
+Viral Dermatitis Type A,hives,dry skin,weight loss,rash,double vision,skin bruising,
+Viral Dermatitis Type A,memory issues,back pain,facial pain,bad breath,nausea after meals,red patches,sinus pressure
+Viral Dermatitis Type A,headache,wheezing,bloating,,,,
+Viral Dermatitis Type A,high fever,anxiety,weakness,dry skin,pelvic pain,,
+Viral Encephalopathy Syndrome,sneezing,heartburn,burning urination,,,,
+Viral Encephalopathy Syndrome,mild fever,yellowing skin,nausea after meals,lightheadedness,,,
+Viral Encephalopathy Syndrome,puffy eyes,bad breath,mild fever,difficulty swallowing,,,
+Viral Encephalopathy Syndrome,dry mouth,productive cough,confusion,joint swelling,bad breath,hearing loss,
+Viral Encephalopathy Syndrome,post nasal drip,dry mouth,headache,anxiety,,,
+Viral Encephalopathy Syndrome,numbness,dry mouth,hives,severe headache,nausea after meals,blood in urine,
+Viral Encephalopathy Syndrome,anxiety,eye redness,black stools,ear ringing,,,
+Viral Encephalopathy Syndrome,sleep problems,mouth ulcers,night sweats,eye pain,hair loss,varicose veins,acid reflux
+Viral Encephalopathy Syndrome,eye pain,skin bruising,chills,sore throat,itchy skin,,
+Viral Encephalopathy Syndrome,puffy eyes,pelvic pain,double vision,appetite changes,sore throat,weight loss,nausea after meals
+Viral Enteritis Syndrome,yellowing eyes,balance issues,rash,itchy eyes,double vision,red patches,hearing loss
+Viral Enteritis Syndrome,acid reflux,nasal congestion,chest tightness,eye redness,heartburn,yellowing skin,
+Viral Enteritis Syndrome,red patches,difficulty swallowing,rash,,,,
+Viral Enteritis Syndrome,eye redness,joint pain,facial pain,vomiting blood,,,
+Viral Enteritis Syndrome,bitter taste,constipation,yellowing skin,,,,
+Viral Enteritis Syndrome,dizziness,sweating,runny nose,yellowing eyes,weight loss,itchy skin,ear ringing
+Viral Enteritis Syndrome,gum bleeding,memory issues,dry mouth,eye pain,,,
+Viral Enteritis Syndrome,nausea after meals,numbness,mouth ulcers,,,,
+Viral Enteritis Syndrome,hoarseness,itchy skin,constipation,gas,runny nose,,
+Viral Enteritis Syndrome,skin bruising,hearing loss,vomiting,calf pain,difficulty swallowing,,
+Viral Gastritis Disorder,sleep problems,restlessness,nausea,neck stiffness,bitter taste,joint swelling,fever
+Viral Gastritis Disorder,gas,nausea,mild fever,blood in urine,memory issues,yellowing skin,
+Viral Gastritis Disorder,lightheadedness,frequent urination,abdominal pain,muscle pain,chest tightness,nausea,pelvic pain
+Viral Gastritis Disorder,abdominal pain,mild fever,severe headache,fever,irritability,,
+Viral Gastritis Disorder,sore eyes,burning urination,eye redness,tearing,,,
+Viral Gastritis Disorder,heartburn,post nasal drip,chills,bloating,,,
+Viral Gastritis Disorder,tooth pain,cold intolerance,heartburn,,,,
+Viral Gastritis Disorder,night sweats,headache,constipation,calf pain,,,
+Viral Gastritis Disorder,hoarseness,bloating,mouth ulcers,ear ringing,vomiting,calf pain,
+Viral Gastritis Disorder,productive cough,back pain,red patches,neck stiffness,fever,increased appetite,
+Viral Laryngitis Syndrome,sweating,bitter taste,hearing loss,dry cough,rash,burning urination,
+Viral Laryngitis Syndrome,neck stiffness,leg swelling,anxiety,increased appetite,restlessness,ear pain,gum bleeding
+Viral Laryngitis Syndrome,fever,rash,joint pain,,,,
+Viral Laryngitis Syndrome,heartburn,burning urination,chest tightness,dry skin,sneezing,scaling,
+Viral Laryngitis Syndrome,rash,fever,night sweats,,,,
+Viral Laryngitis Syndrome,tremor,severe headache,constipation,blood in urine,,,
+Viral Laryngitis Syndrome,hives,puffy eyes,scaling,,,,
+Viral Laryngitis Syndrome,facial pain,post nasal drip,eye pain,hives,double vision,,
+Viral Laryngitis Syndrome,mouth ulcers,scaling,chest pain,ear pain,diarrhea,,
+Viral Laryngitis Syndrome,low mood,puffy eyes,ear ringing,rash,loss of interest,,
+Viral Laryngitis Type A,increased appetite,heat intolerance,ear pain,runny nose,post nasal drip,,
+Viral Laryngitis Type A,muscle pain,sweating,double vision,diarrhea,,,
+Viral Laryngitis Type A,memory issues,chest pain,acid reflux,frequent urination,,,
+Viral Laryngitis Type A,runny nose,yellowing skin,hair loss,muscle pain,chills,eye redness,chest pain
+Viral Laryngitis Type A,excessive thirst,gas,swollen lymph nodes,irritability,chills,lightheadedness,cloudy urine
+Viral Laryngitis Type A,acid reflux,weakness,facial pain,easy bleeding,diarrhea,ear pain,
+Viral Laryngitis Type A,neck stiffness,fatigue,hives,,,,
+Viral Laryngitis Type A,sore eyes,sneezing,sensitivity to light,,,,
+Viral Laryngitis Type A,tooth pain,red patches,fatigue,appetite changes,nasal congestion,weight gain,itchy eyes
+Viral Laryngitis Type A,loss of interest,leg swelling,runny nose,swollen lymph nodes,weight loss,,
+Viral Nephropathy Condition,hearing loss,joint pain,constipation,,,,
+Viral Nephropathy Condition,pelvic pain,nausea,confusion,palpitations,,,
+Viral Nephropathy Condition,chest tightness,wheezing,difficulty swallowing,double vision,rash,productive cough,
+Viral Nephropathy Condition,tooth pain,body aches,dry mouth,,,,
+Viral Nephropathy Condition,cold intolerance,memory issues,malaise,heat intolerance,,,
+Viral Nephropathy Condition,swollen lymph nodes,bad breath,sensitivity to light,bloating,hives,hearing loss,hoarseness
+Viral Nephropathy Condition,joint swelling,cloudy urine,increased appetite,,,,
+Viral Nephropathy Condition,acid reflux,headache,tooth pain,post nasal drip,hearing loss,nausea after meals,malaise
+Viral Nephropathy Condition,restlessness,yellowing skin,cough,gas,difficulty swallowing,nasal congestion,ear ringing
+Viral Nephropathy Condition,itchy eyes,weakness,dry cough,sore throat,constipation,dizziness,
+Viral Nephropathy Disorder,irritability,nasal congestion,blood in urine,runny nose,cloudy urine,abdominal pain,tingling
+Viral Nephropathy Disorder,high fever,calf pain,bitter taste,headache,dry skin,varicose veins,heartburn
+Viral Nephropathy Disorder,sinus pressure,chills,blood in urine,diarrhea,easy bleeding,ear ringing,scaling
+Viral Nephropathy Disorder,blood in urine,ear pain,nasal congestion,malaise,chest pain,chest tightness,
+Viral Nephropathy Disorder,sensitivity to light,sore eyes,mild fever,burning urination,weight gain,wheezing,
+Viral Nephropathy Disorder,sensitivity to light,scaling,difficulty swallowing,vomiting,heat intolerance,sore eyes,dry cough
+Viral Nephropathy Disorder,dry mouth,puffy eyes,skin bruising,ear pain,,,
+Viral Nephropathy Disorder,hair loss,fever,gum bleeding,runny nose,frequent urination,,
+Viral Nephropathy Disorder,eye pain,shortness of breath,wheezing,restlessness,anxiety,pelvic pain,
+Viral Nephropathy Disorder,night sweats,cough,sleep problems,anxiety,,,
+Viral Neuropathy Disorder,severe headache,eye pain,low mood,confusion,dizziness,joint swelling,
+Viral Neuropathy Disorder,body aches,dizziness,fatigue,joint pain,scaling,,
+Viral Neuropathy Disorder,weakness,vomiting,sensitivity to sound,gum bleeding,weight gain,productive cough,
+Viral Neuropathy Disorder,dry skin,nausea after meals,gum bleeding,blurred vision,,,
+Viral Neuropathy Disorder,dry skin,gas,tremor,body aches,chest tightness,,
+Viral Neuropathy Disorder,eye pain,severe headache,headache,,,,
+Viral Neuropathy Disorder,swollen lymph nodes,muscle pain,memory issues,low mood,,,
+Viral Neuropathy Disorder,dizziness,muscle pain,sensitivity to sound,dry mouth,loss of interest,easy bleeding,
+Viral Neuropathy Disorder,chest tightness,sensitivity to sound,swollen lymph nodes,,,,
+Viral Neuropathy Disorder,weakness,fever,sensitivity to sound,scaling,cough,,
+Viral Otitis Disorder,hoarseness,hives,eye pain,pelvic pain,puffy eyes,,
+Viral Otitis Disorder,mouth ulcers,vomiting,calf pain,neck stiffness,hearing loss,,
+Viral Otitis Disorder,shortness of breath,sneezing,balance issues,yellowing eyes,frequent urination,low mood,
+Viral Otitis Disorder,weight gain,sweating,eye pain,,,,
+Viral Otitis Disorder,itchy eyes,memory issues,nausea after meals,restlessness,loss of interest,wheezing,severe headache
+Viral Otitis Disorder,chest tightness,joint pain,sore throat,memory issues,hives,night sweats,confusion
+Viral Otitis Disorder,sensitivity to light,heartburn,dry mouth,,,,
+Viral Otitis Disorder,tingling,yellowing skin,chest pain,eye redness,cold intolerance,memory issues,
+Viral Otitis Disorder,joint swelling,post nasal drip,sleep problems,hearing loss,anxiety,memory issues,
+Viral Otitis Disorder,nausea,gas,abdominal pain,,,,
+Viral Pharyngitis Complex,heartburn,dry cough,diarrhea,pelvic pain,eye redness,,
+Viral Pharyngitis Complex,night sweats,constipation,sleep problems,vomiting,tingling,productive cough,
+Viral Pharyngitis Complex,chest tightness,sensitivity to sound,cough,cold intolerance,anxiety,muscle pain,sore throat
+Viral Pharyngitis Complex,lightheadedness,weight gain,eye pain,easy bleeding,,,
+Viral Pharyngitis Complex,night sweats,constipation,chest tightness,yellowing skin,,,
+Viral Pharyngitis Complex,vomiting blood,cough,fatigue,calf pain,,,
+Viral Pharyngitis Complex,burning urination,weakness,anxiety,sweating,sore eyes,diarrhea,
+Viral Pharyngitis Complex,high fever,gum bleeding,constipation,,,,
+Viral Pharyngitis Complex,mild fever,burning urination,weight loss,itchy skin,malaise,joint pain,
+Viral Pharyngitis Complex,scaling,body aches,irritability,muscle pain,,,
+Viral Pharyngitis Syndrome,hearing loss,cough,bloating,joint swelling,irritability,,
+Viral Pharyngitis Syndrome,blurred vision,hives,abdominal pain,sinus pressure,hair loss,sweating,fatigue
+Viral Pharyngitis Syndrome,sneezing,heartburn,sore throat,ear pain,yellowing skin,,
+Viral Pharyngitis Syndrome,neck stiffness,skin bruising,tearing,,,,
+Viral Pharyngitis Syndrome,weakness,dry mouth,neck stiffness,,,,
+Viral Pharyngitis Syndrome,back pain,sore eyes,cold intolerance,abdominal pain,joint swelling,,
+Viral Pharyngitis Syndrome,post nasal drip,sensitivity to light,balance issues,sinus pressure,,,
+Viral Pharyngitis Syndrome,frequent urination,hearing loss,chest tightness,cloudy urine,vomiting blood,,
+Viral Pharyngitis Syndrome,restlessness,skin bruising,cloudy urine,tearing,,,
+Viral Pharyngitis Syndrome,severe headache,appetite changes,cough,,,,
+Viral Pharyngitis Type B,nausea,tremor,dry cough,eye pain,sensitivity to sound,eye redness,
+Viral Pharyngitis Type B,appetite changes,swollen lymph nodes,varicose veins,bad breath,gas,mouth ulcers,
+Viral Pharyngitis Type B,chills,blood in urine,fever,difficulty swallowing,heat intolerance,balance issues,weight loss
+Viral Pharyngitis Type B,yellowing eyes,sore eyes,joint swelling,burning urination,mouth ulcers,nausea after meals,
+Viral Pharyngitis Type B,increased appetite,tooth pain,double vision,eye pain,loss of interest,,
+Viral Pharyngitis Type B,numbness,blood in urine,itchy eyes,sneezing,malaise,burning urination,joint pain
+Viral Pharyngitis Type B,diarrhea,black stools,blood in urine,hearing loss,,,
+Viral Pharyngitis Type B,blurred vision,difficulty swallowing,confusion,numbness,facial pain,wheezing,palpitations
+Viral Pharyngitis Type B,joint pain,yellowing eyes,dry cough,tingling,eye pain,frequent urination,calf pain
+Viral Pharyngitis Type B,runny nose,shortness of breath,nasal congestion,,,,
+Viral Pneumonitis Syndrome,wheezing,acid reflux,night sweats,sneezing,,,
+Viral Pneumonitis Syndrome,chills,facial pain,nasal congestion,joint pain,,,
+Viral Pneumonitis Syndrome,confusion,swollen lymph nodes,wheezing,hearing loss,yellowing skin,,
+Viral Pneumonitis Syndrome,night sweats,mild fever,calf pain,ear pain,shortness of breath,vomiting blood,
+Viral Pneumonitis Syndrome,yellowing skin,confusion,fatigue,sweating,shortness of breath,,
+Viral Pneumonitis Syndrome,productive cough,puffy eyes,fatigue,loss of interest,bitter taste,gas,
+Viral Pneumonitis Syndrome,wheezing,chest pain,dizziness,,,,
+Viral Pneumonitis Syndrome,sore eyes,calf pain,runny nose,chest pain,frequent urination,itchy eyes,
+Viral Pneumonitis Syndrome,yellowing eyes,blood in urine,sweating,lightheadedness,headache,weakness,yellowing skin
+Viral Pneumonitis Syndrome,chest pain,red patches,sinus pressure,cough,,,
+Viral Respiratory Complex,malaise,sinus pressure,muscle pain,low mood,bad breath,,
+Viral Respiratory Complex,gas,diarrhea,weight gain,memory issues,hair loss,blurred vision,cloudy urine
+Viral Respiratory Complex,diarrhea,vomiting blood,runny nose,malaise,weight loss,heartburn,constipation
+Viral Respiratory Complex,wheezing,vomiting,ear pain,,,,
+Viral Respiratory Complex,wheezing,swollen lymph nodes,irritability,chest pain,varicose veins,abdominal pain,dry mouth
+Viral Respiratory Complex,puffy eyes,cough,sensitivity to sound,nausea,bitter taste,shortness of breath,chest pain
+Viral Respiratory Complex,sneezing,sensitivity to sound,skin bruising,weight loss,difficulty swallowing,shortness of breath,
+Viral Respiratory Complex,headache,constipation,sore throat,black stools,wheezing,dry skin,
+Viral Respiratory Complex,chest pain,severe headache,weight gain,cloudy urine,irritability,rash,
+Viral Respiratory Complex,acid reflux,chest pain,facial pain,burning urination,pelvic pain,,
+Viral Sinusitis Type B,difficulty swallowing,high fever,sleep problems,lightheadedness,nasal congestion,chest pain,
+Viral Sinusitis Type B,swollen lymph nodes,weakness,back pain,sleep problems,dry cough,,
+Viral Sinusitis Type B,heartburn,chills,puffy eyes,swollen lymph nodes,irritability,ear pain,
+Viral Sinusitis Type B,blood in urine,yellowing skin,mouth ulcers,mild fever,fatigue,sweating,numbness
+Viral Sinusitis Type B,hearing loss,nausea after meals,sweating,dry mouth,rash,dry cough,
+Viral Sinusitis Type B,nausea after meals,eye pain,palpitations,dizziness,fever,,
+Viral Sinusitis Type B,blood in urine,sinus pressure,double vision,,,,
+Viral Sinusitis Type B,diarrhea,heat intolerance,dry mouth,yellowing skin,sleep problems,itchy eyes,
+Viral Sinusitis Type B,sneezing,frequent urination,joint pain,vomiting,gas,mouth ulcers,mild fever
+Viral Sinusitis Type B,memory issues,body aches,sensitivity to light,,,,

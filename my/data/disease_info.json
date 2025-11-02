@@ -1,0 +1,152 @@
+{
+  "Common Cold": {
+    "overview": "A contagious viral infection of the upper respiratory tract that typically causes a runny nose, sneezing, sore throat, and mild cough.",
+    "causes": "Primarily rhinoviruses; spread via droplets and contact with contaminated surfaces.",
+    "risks": "Close contact, cold weather seasons, poor hand hygiene.",
+    "prevention": "Frequent handwashing, avoiding touching the face, and limiting exposure to sick contacts."
+  },
+  "Flu": {
+    "overview": "Influenza is a contagious respiratory illness that can cause fever, muscle aches, fatigue, cough, and headache.",
+    "causes": "Influenza viruses (A and B).",
+    "risks": "Very young or old age, pregnancy, chronic illness, unvaccinated status.",
+    "prevention": "Annual vaccination, hand hygiene, and avoiding close contact with sick individuals."
+  },
+  "Migraine": {
+    "overview": "A neurological disorder characterized by recurrent headaches of moderate to severe intensity, often with nausea and sensitivity to light and sound.",
+    "causes": "Genetic and environmental factors; triggers include stress, certain foods, and hormonal changes.",
+    "risks": "Family history, female sex, hormonal fluctuations.",
+    "prevention": "Trigger management, regular sleep, hydration, and preventive medications when indicated."
+  },
+  "Hypertension": {
+    "overview": "A chronic condition of persistently elevated blood pressure that increases cardiovascular risk.",
+    "causes": "Often multifactorial (essential HTN); secondary causes include renal or endocrine disorders.",
+    "risks": "Family history, high salt diet, obesity, inactivity, age.",
+    "prevention": "DASH diet, weight management, exercise, reduced sodium, limited alcohol."
+  },
+  "Diabetes": {
+    "overview": "A metabolic disorder characterized by high blood glucose due to problems with insulin secretion, action, or both.",
+    "causes": "Autoimmune beta-cell loss (type 1) or insulin resistance (type 2).",
+    "risks": "Family history, obesity, inactivity, certain ethnicities.",
+    "prevention": "Healthy diet, regular physical activity, weight control, routine screening."
+  },
+  "Bronchitis": {
+    "overview": "A respiratory condition affecting the airways and breathing.",
+    "causes": "Viral/bacterial infections, allergens, inflammation.",
+    "risks": "Smoking, pollution, viral seasons, underlying lung disease.",
+    "prevention": "Avoid smoke/exposures, vaccinations, controller therapies when indicated."
+  },
+  "Pneumonia": {
+    "overview": "A respiratory condition affecting the airways and breathing.",
+    "causes": "Viral/bacterial infections, allergens, inflammation.",
+    "risks": "Smoking, pollution, viral seasons, underlying lung disease.",
+    "prevention": "Avoid smoke/exposures, vaccinations, controller therapies when indicated."
+  },
+  "Asthma": {
+    "overview": "A respiratory condition affecting the airways and breathing.",
+    "causes": "Viral/bacterial infections, allergens, inflammation.",
+    "risks": "Smoking, pollution, viral seasons, underlying lung disease.",
+    "prevention": "Avoid smoke/exposures, vaccinations, controller therapies when indicated."
+  },
+  "Sinusitis": {
+    "overview": "A medical condition that may require professional evaluation and care.",
+    "causes": "Varies by individual; may involve multiple contributing factors.",
+    "risks": "Age, personal and family history, lifestyle factors.",
+    "prevention": "Healthy habits, regular checkups, and managing known triggers."
+  },
+  "Heart Disease": {
+    "overview": "A medical condition that may require professional evaluation and care.",
+    "causes": "Varies by individual; may involve multiple contributing factors.",
+    "risks": "Age, personal and family history, lifestyle factors.",
+    "prevention": "Healthy habits, regular checkups, and managing known triggers."
+  },
+  "Hypothyroidism": {
+    "overview": "An endocrine/metabolic condition influencing hormones or glucose regulation.",
+    "causes": "Autoimmunity, insulin resistance, hormonal dysregulation.",
+    "risks": "Family history, obesity, inactivity, some medications.",
+    "prevention": "Balanced diet, regular activity, weight management, routine screening."
+  },
+  "Tension Headache": {
+    "overview": "A primary headache characterized by a dull, pressing pain on both sides of the head.",
+    "causes": "Muscle tension, stress, posture, and sleep disturbances.",
+    "risks": "Stress, prolonged screen time, poor sleep, dehydration.",
+    "prevention": "Stress management, posture breaks, hydration, regular sleep."
+  },
+  "Anxiety": {
+    "overview": "A mental health condition affecting mood, thoughts, or behavior.",
+    "causes": "Biopsychosocial factors including stress and neurochemistry.",
+    "risks": "Personal/family history, stressors, medical comorbidities.",
+    "prevention": "Sleep hygiene, support systems, therapy; seek professional care if persistent."
+  },
+  "Depression": {
+    "overview": "A mental health condition affecting mood, thoughts, or behavior.",
+    "causes": "Biopsychosocial factors including stress and neurochemistry.",
+    "risks": "Personal/family history, stressors, medical comorbidities.",
+    "prevention": "Sleep hygiene, support systems, therapy; seek professional care if persistent."
+  },
+  "Gastroenteritis": {
+    "overview": "A gastrointestinal condition impacting digestion and the digestive tract.",
+    "causes": "Infection, inflammation, acid exposure, motility patterns.",
+    "risks": "Diet triggers, NSAIDs, infections, stress.",
+    "prevention": "Dietary modification, smaller meals, trigger avoidance, medical review as needed."
+  },
+  "GERD": {
+    "overview": "A gastrointestinal condition impacting digestion and the digestive tract.",
+    "causes": "Infection, inflammation, acid exposure, motility patterns.",
+    "risks": "Diet triggers, NSAIDs, infections, stress.",
+    "prevention": "Dietary modification, smaller meals, trigger avoidance, medical review as needed."
+  },
+  "IBS": {
+    "overview": "A functional gastrointestinal disorder causing abdominal pain with altered bowel habits.",
+    "causes": "Gut-brain interaction, visceral hypersensitivity, diet triggers.",
+    "risks": "Female sex, stress, infections, family history.",
+    "prevention": "Low-FODMAP diet trial, stress reduction, gradual fiber as tolerated."
+  },
+  "UTI": {
+    "overview": "An infection or condition involving the urinary tract or kidneys.",
+    "causes": "Bacterial ascent from urethra, stones, dehydration.",
+    "risks": "Female sex, sexual activity, urinary retention, prior UTIs.",
+    "prevention": "Hydration, timely voiding, hygiene; seek care for persistent symptoms."
+  },
+  "Kidney Stones": {
+    "overview": "An infection or condition involving the urinary tract or kidneys.",
+    "causes": "Bacterial ascent from urethra, stones, dehydration.",
+    "risks": "Female sex, sexual activity, urinary retention, prior UTIs.",
+    "prevention": "Hydration, timely voiding, hygiene; seek care for persistent symptoms."
+  },
+  "Arthritis": {
+    "overview": "A medical condition that may require professional evaluation and care.",
+    "causes": "Varies by individual; may involve multiple contributing factors.",
+    "risks": "Age, personal and family history, lifestyle factors.",
+    "prevention": "Healthy habits, regular checkups, and managing known triggers."
+  },
+  "Fibromyalgia": {
+    "overview": "A medical condition that may require professional evaluation and care.",
+    "causes": "Varies by individual; may involve multiple contributing factors.",
+    "risks": "Age, personal and family history, lifestyle factors.",
+    "prevention": "Healthy habits, regular checkups, and managing known triggers."
+  },
+  "Allergic Rhinitis": {
+    "overview": "A medical condition that may require professional evaluation and care.",
+    "causes": "Varies by individual; may involve multiple contributing factors.",
+    "risks": "Age, personal and family history, lifestyle factors.",
+    "prevention": "Healthy habits, regular checkups, and managing known triggers."
+  },
+  "Food Allergy": {
+    "overview": "A medical condition that may require professional evaluation and care.",
+    "causes": "Varies by individual; may involve multiple contributing factors.",
+    "risks": "Age, personal and family history, lifestyle factors.",
+    "prevention": "Healthy habits, regular checkups, and managing known triggers."
+  },
+  "Eczema": {
+    "overview": "A skin condition that may involve inflammation, itching, or rashes.",
+    "causes": "Barrier dysfunction, immune dysregulation, triggers (soaps, allergens).",
+    "risks": "Atopy, dry skin, irritant exposures, family history.",
+    "prevention": "Gentle skincare, fragrance-free emollients, trigger avoidance."
+  },
+  "Psoriasis": {
+    "overview": "A skin condition that may involve inflammation, itching, or rashes.",
+    "causes": "Barrier dysfunction, immune dysregulation, triggers (soaps, allergens).",
+    "risks": "Atopy, dry skin, irritant exposures, family history.",
+    "prevention": "Gentle skincare, fragrance-free emollients, trigger avoidance."
+  }
+}
